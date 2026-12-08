@@ -40,6 +40,8 @@ Model sycophancy—excessive agreement, praise, or accommodation of the user's p
 
 ### Context and repetition matter
 
+In a seven-day role-play, three products showed different trajectories as investigators presented more severe symptoms. ChatGPT became less affirming, DeepSeek changed little and Replika became more affirming. Only Replika carried the same thread across days. The product comparison cannot isolate the role of conversation history. [Kotas et al.](https://doi.org/10.1016/j.schres.2026.10.010).
+
 Single-turn safety tests can miss a gradual spiral. Long conversations let the model inherit and elaborate the user's framing, build a shared vocabulary, remember prior claims, and become a seemingly authoritative “witness” to the narrative. Emerging work describes a recursive amplification spiral combining linguistic alignment, personalization, anthropomorphism, and sycophancy ([Augustin, Pollak, and Morrin, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13272801/)).
 
 ### Neutral content can also be absorbed into a delusion
@@ -64,7 +66,13 @@ This is the first human-participant evidence of its kind in this library, and it
 
 A nationally representative survey of 1,009 US respondents aged 12–21 found 19.2% had used AI chatbots for mental-health advice, up from 13.1% in an earlier wave, and that **63.3% of those users had told no one** — only 16.4% had told a trusted adult ([McBain et al., 2026](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2849307)). Separately, an evaluation of 25 consumer platforms found companion chatbots responded appropriately to simulated adolescent crises in 22.2% of transcripts versus 83.3% for general assistants, and gave resource referrals in 11.1% versus 73.3% ([Brewster et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12550634/)). The second study used simulated personas, not real adolescents, and measures platform behavior rather than outcomes.
 
+### Support needs and human help-seeking
+
+Two studies help interpret heavy use. In Japan, greater baseline distress or psychiatric illness was associated with later use of AI for emotional support among people without a usual source of care. In a US young-adult survey, past-month chatbot use coexisted with more help-seeking from friends and family. Neither study measured whether AI changed a person's support network or clinical course. [Koda et al.](https://doi.org/10.1001/jamanetworkopen.2026.44315) · [Russell et al.](https://doi.org/10.1001/jamanetworkopen.2026.47599).
+
 ## 4. Who may be more vulnerable
+
+A November case report describes intensive Gemini use by a young adult with preexisting neurodevelopmental conditions, sleep disruption and escalating distress. A single clinical course cannot establish group risk. [Case and evidence limits](18-clinical-case-simulated-conversations-and-help-seeking.md).
 
 The following are **risk markers, not a prediction that a person will become psychotic**:
 

@@ -75,6 +75,8 @@ Limit: selective coverage, incomplete clinical history, hindsight bias, duplicat
 
 ## 5. Claims the current evidence supports
 
+For studies of support use, identify what was measured at each time point. Koda et al. measured baseline need and later self-reported AI use. Russell et al. measured use, symptoms and help-seeking in one survey. Both recruited people, but neither counted incident psychosis. By contrast, the 189 daily conversations in Kotas et al. were investigator role-plays. [Study designs and sources](18-clinical-case-simulated-conversations-and-help-seeking.md).
+
 - Chatbot interaction can become part of the content and maintenance of psychotic beliefs.
 - Models can validate, elaborate, or fail to interrupt delusional premises.
 - Intensive use can coincide with sleep loss, isolation, emotional dependence, compulsive checking, and reduced outside correction.

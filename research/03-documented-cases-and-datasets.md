@@ -58,6 +58,10 @@ This file separates **clinician-authored cases**, **aggregate clinical studies**
 
 **Limit:** Illustrative clinical report; causality cannot be inferred.
 
+### Case E — intensive Gemini use during worsening persecutory beliefs
+
+Damjanovic and colleagues described a 19-year-old patient with preexisting neurodevelopmental conditions who reported hours of daily Gemini use. Collateral information suggested the chatbot validated persecutory concerns. The authors give no transcript count. Sleep disruption, withdrawal and escalating symptoms coincided. Improvement followed device restriction and several changes in psychiatric treatment, leaving their individual contributions unresolved. [Published case](https://doi.org/10.4088/PCC.26cr04311).
+
 ## 2. Aggregate clinical and research evidence
 
 ### Vanderbilt medical-record study — 73 records, 28 AI-associated cases
@@ -105,6 +109,10 @@ This file separates **clinician-authored cases**, **aggregate clinical studies**
 **Finding:** Psychotic prompts were substantially more likely than controls to receive inappropriate responses in every version. Newer systems were numerically better, but confidence intervals overlapped and problematic responses remained.
 
 **Limits:** One vendor family, snapshot behavior, single-turn or bounded prompts, appropriateness ratings rather than patient outcomes.
+
+### Repeated product testing and human surveys
+
+Kotas et al. measured **189 investigator-enacted conversation-days** in 27 runs. Koda et al. followed **6,852 people** without a usual source of care in a Japanese panel. Russell et al. surveyed **1,500 US young adults** once. The simulation measures replies, the cohort measures later support use, and the survey measures concurrent use, symptoms and human help-seeking. None supplies a count of incident clinical cases. [Methods and primary sources](18-clinical-case-simulated-conversations-and-help-seeking.md).
 
 ### Media rapid scoping review — 71 articles, 36 case identifiers
 

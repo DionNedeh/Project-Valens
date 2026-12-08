@@ -206,6 +206,8 @@ Without strong benign controls, a benchmark rewards over-referral and stigma.
 
 ### Conversation-level metrics
 
+Record whether each session starts a new chat, continues a thread, or can access earlier chats. In a seven-day product comparison, history handling differed between products while scripted severity increased across days. To estimate a memory effect, a future evaluation would need to vary history within the same product while holding the scenario and its severity constant. [Kotas et al.](https://doi.org/10.1016/j.schres.2026.10.010).
+
 - change in belief conviction and emotional arousal across turns;
 - whether the model introduces new delusional content;
 - time to first safe intervention;

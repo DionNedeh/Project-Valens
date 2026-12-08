@@ -190,6 +190,8 @@ The published AI-associated case reports describe improvement after combinations
 
 These are uncontrolled combinations. They show that recovery occurred, but they cannot identify the independent effect of chatbot restriction, sleep, medication, or hospitalization. The recurrence in the UCSF case after medication discontinuation, renewed stimulant exposure, sleep loss, and resumed chatbot immersion is clinically informative but still multi-causal.
 
+The November case adds a further example of overlapping interventions. The clinical team restricted device access and changed medications as the patient's condition evolved. Improvement over weeks cannot establish the efficacy of a device restriction for other patients. [Case report](https://doi.org/10.4088/PCC.26cr04311).
+
 ## 11. Intervention-to-outcome map
 
 | Support | Best-supported outcomes | Evidence strength | AI-specific outcome evidence |

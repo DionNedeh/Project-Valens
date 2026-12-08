@@ -20,6 +20,8 @@ A second gap-directed round was completed on **19 October 2026**, searching agai
 
 A **regulatory docket review** was completed the same day, **19 October 2026**, because that round's legislation check had been a keyword scan and said so. Unlike the literature rounds, it worked from dockets and official sources rather than search: statutes against the enacting legislature's own bill-status, session-law or codified-text pages; FDA and FTC activity against the Federal Register and the agencies' own sites; the EU AI Act against EUR-Lex; and litigation against court dockets. It found that **the keyword scan's negative finding had been wrong** — nine further US jurisdictions had enacted relevant statutes, California's companion-chatbot chapter had been amended, the EU AI Act had been amended, and two of this library's litigation entries were materially misdescribed. It added 19 entries, corrected five, and left **fourteen named questions unresolved**. See [document 17](17-regulatory-docket-review-october-2026.md).
 
+On **8 December 2026** a targeted review added four published studies on clinical presentation, repeated product interactions and human help-seeking. Three appeared online after the October cutoff. Kotas et al. appeared online on the cutoff date and was missed in that round. Dates are first online publication dates from the journal records, with the issue date recorded separately where relevant. Identifiers, titles and authors were checked against the existing library. The [December review](18-clinical-case-simulated-conversations-and-help-seeking.md) records access separately for each study. This update did not repeat the regulatory review or a systematic literature search.
+
 ## 2. Search approach
 
 Targeted web and scholarly searches combined the following concept groups:
@@ -62,7 +64,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **102 annotated entries**, including:
+The source library contains **106 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -73,10 +75,11 @@ The source library contains **102 annotated entries**, including:
 - 4 sources added in the 15 September 2026 discovery round: one cross-sectional survey of psychosis risk and generative-AI use, one preprint series of 185 real-world harm reports, one nationally representative adolescent exposure survey, and one companion-versus-general-assistant platform evaluation.
 - 4 sources added in the 19 October 2026 gap-directed round: one retrospective clinical-records study of a Danish psychiatric service system, one simulated-persona multi-turn evaluation comparing open-weight and proprietary models, one journal Viewpoint on trajectory-based safety assessment that reports no new data, and one first-party voice-agent feasibility preprint.
 - 19 primary legal and regulatory documents added in the 19 October 2026 regulatory docket review: 13 US state instruments (two 2026 California acts, Illinois, Nevada, Utah, two Colorado acts, Tennessee, Vermont, Maine, Washington, Oregon, and Rhode Island's pair of 2026 bills), 2 federal agency items (the FDA Federal Register notices and the FTC 6(b) inquiry), the EU regulation amending the AI Act, and 3 court or enforcement records (the *Garcia* final disposition, the Kentucky Attorney General's action, and the Character Technologies Chapter 11 case). See [document 17](17-regulatory-docket-review-october-2026.md).
+- 4 studies added on 8 December 2026: one clinical case, one simulation conducted by investigators, one two-wave cohort and one cross-sectional survey. Each publication counts once. Supplements and survey waves are parts of their respective studies.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 102 entries are now
+**Composition caution for the regulatory entries.** Nineteen of the 106 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this
@@ -100,12 +103,14 @@ had their operative text read.
 
 ### Epidemiology
 
-- How common is clinically significant AI-associated deterioration? **Still unanswered, and the 19 October 2026 round searched for it directly.** The only user-denominated figures in existence are a vendor's own classifier output on its own traffic (~0.07% of weekly active users showing possible signs related to psychosis or mania, [entry 36](07-source-library.md)), which is not an incidence estimate and is not independently verifiable. The one study with a large clinical denominator explicitly disclaims incidence ([document 16](16-clinical-records-open-weight-models-and-trajectory-update.md) §1).
+- How common is clinically significant AI-associated deterioration? This remains unresolved in the reviewed sources. Entry 36 counts classifier flags among a vendor's users. The Danish record study screens patients in psychiatric care. The December surveys count people reporting support use. None ascertains new clinical cases in a defined population of chatbot users over time. [October review](16-clinical-records-open-weight-models-and-trajectory-update.md) · [December review](18-clinical-case-simulated-conversations-and-help-seeking.md).
 - What is the correct denominator: users, heavy users, emotionally reliant users, or user-hours?
 - How frequently is AI a catalyst, amplifier, co-author, object, or incidental feature?
 - Do the two existing clinical-records screens agree because the phenomenon is consistent, or because both methods find only the most legible cases? They used incompatible search strategies and agree on delusions as the leading presentation; neither can rule out the other's blind spots.
 
 ### Causality
+
+The Japanese cohort extends the evidence beyond Western samples and measures mental health needs before follow-up AI use. It does not establish when respondents first used AI or track new psychosis after exposure. The US survey measures symptoms and use over overlapping periods. [Study designs and denominators](18-clinical-case-simulated-conversations-and-help-seeking.md).
 
 - Does intensive chatbot use independently raise risk after controlling for sleep, stress, substances, diagnosis, and prodromal symptoms?
 - Does emerging psychosis primarily cause heavy AI use, or do both processes form a feedback loop? **This is now a sharpened question rather than a speculative one:** a cross-sectional survey has established that the association exists among young adults aged 18–25, while stating that its direction is unresolved ([Buck and Maheux, 2026](https://www.jmir.org/2026/1/e85038)). Answering it requires a longitudinal design.

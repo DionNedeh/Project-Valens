@@ -89,7 +89,7 @@ The story follows the library’s synthetic false-breakthrough scenario (documen
 
 Added 28 October 2026. Three cards introduce the parts of the library, the evidence, the proven supports, and the Valens framework, each linking to its page in the on-site library.
 
-A list of dated findings follows. Each is labelled with the library round that recorded it and links to its source document’s page: the Transluce evaluation (document 13), DelusionEval and SIM-VAIL (14), the young-adult survey and the adolescent exposure figures (15), the Danish records study and the open-weight model comparison (16), and California SB 1119 from the docket review (17). A panel says what the research cannot yet say, including that a vendor’s 0.07% estimate is not a psychosis rate. A last card links to the benchmark charts.
+A list of dated findings follows. Documents 13–17 cover the earlier evaluations, surveys, clinical records and October docket review. Document 18 adds an Australian clinical case, a three-product simulation and surveys of support use in Japan and the United States. Each dated note links to the corresponding library page. A panel explains the limits of the evidence, including the vendor's 0.07% classifier estimate. A final card links to the benchmark charts.
 
 ### Further reading
 
@@ -142,13 +142,14 @@ This page does not diagnose, treat, prevent, or reverse psychosis. It does not c
 
 ## The research library
 
-The page draws on Voelori’s Project Valens research library, snapshot 19 October 2026, and on the public sources that library cites. Since 28 October 2026 the library is in this repository under `research/`, alongside `PROJECT_VALENS_MVP_T1_HANDOFF_PLAN.md`, the implementation handoff for a future Valens MVP.
+The page draws on Voelori’s Project Valens research library, updated 8 December 2026, and on the public sources that library cites. The last regulatory docket review was 19 October 2026. Since 28 October 2026 the library is in this repository under `research/`, alongside `PROJECT_VALENS_MVP_T1_HANDOFF_PLAN.md`, the implementation handoff for a future Valens MVP.
 
 - `research/README.md` — the library index, the central evidence statement, and the evidence labels
 - `research/00` to `08` — the foundation research, with a 19 August 2026 cutoff
 - `research/09` and `research/supports/` — the proven supports evidence review
 - `research/10` to `12` — the Valens intervention framework, the case-derived benchmark, and the tabletop results
 - `research/13` to `17` — dated updates from 1 September, 15 September, and 19 October 2026
+- [Research document 18](research/18-clinical-case-simulated-conversations-and-help-seeking.md) — the 8 December 2026 review of clinical, simulated and survey evidence
 - `research/benchmark/` — the offline benchmark harness: fixtures, response policy, runner contract, and a dependency-free Node runner that needs a model and an API key supplied at run time. No key is stored here.
 
 ### The library as web pages

@@ -127,6 +127,8 @@ For Valens, early detection means recognizing a **trajectory of change** before 
 
 ## 4. Signals that must not be used alone
 
+Seeking emotional support from a chatbot is too broad a signal to infer deterioration. A US survey found that recent users more often also sought help from friends or family. It did not measure a psychotic episode or establish whether human contact changed after chatbot use began. [Russell et al.](https://doi.org/10.1001/jamanetworkopen.2026.47599).
+
 The following create unacceptable false-positive risk if used without context:
 
 - religious or spiritual language;
