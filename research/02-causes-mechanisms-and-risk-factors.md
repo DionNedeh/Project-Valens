@@ -78,6 +78,8 @@ Several reported cases begin during bereavement, divorce, romantic distress, wor
 
 ### 2.6 Loneliness and social isolation — established association; emerging feedback loop
 
+Consider preexisting need when interpreting support use. In the Japanese panel, baseline mental health needs predicted later reported emotional-support AI use. In the US young-adult survey, respondents who sought chatbot support also more often sought help from friends and family. Chatbot use alone gives little information about a particular person's isolation. [December study comparisons](18-clinical-case-simulated-conversations-and-help-seeking.md).
+
 Meta-analyses find meaningful associations between loneliness and psychotic experiences, although directionality is complex ([Michalska da Rocha et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5768045/); [Chau et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31331209/)). A 12-month study of more than 2,000 adults found increased social-chatbot use predicted increased emotional loneliness, while loneliness can also drive chatbot use ([How Does Turning to AI for Companionship Predict Loneliness and Vice Versa?, 2026](https://pubmed.ncbi.nlm.nih.gov/41870975/)).
 
 The proposed loop is:

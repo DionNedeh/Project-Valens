@@ -166,6 +166,8 @@ Project Valens must not recommend starting, stopping, or changing psychiatric me
 
 ### 5.1 Digital history as part of clinical formulation
 
+Record who described the chatbot's words and whether anyone reviewed the exchange. In one clinical case, collateral information suggested Gemini validated persecutory ideas. The patient improved during intensive care that included both device restriction and medication changes. This history leaves the effect of restricting access unresolved. [Damjanovic et al.](https://doi.org/10.4088/PCC.26cr04311).
+
 With consent, review:
 
 - when use intensified;

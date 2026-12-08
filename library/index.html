@@ -40,13 +40,13 @@
         <p class="eyebrow">Research library</p>
         <h1 id="doc-title">Project Valens Research Library</h1>
         <dl class="doc-meta">
-          <div><dt>Research snapshot</dt><dd>19 October 2026</dd></div>
+          <div><dt>Research snapshot</dt><dd>8 December 2026</dd></div>
           <div><dt>Status</dt><dd>Foundation research; not a clinical protocol, diagnosis, or medical device specification</dd></div>
-          <div><dt>Last revised</dt><dd><time datetime="2026-10-19T18:24-04:00">19 October 2026, 6:24 PM ET</time></dd></div>
+          <div><dt>Last revised</dt><dd><time datetime="2026-12-08T18:51-05:00">8 December 2026, 6:51 PM ET</time></dd></div>
           <div><dt>Added to this site</dt><dd><time datetime="2026-10-28T07:30:01-04:00">28 October 2026, 7:30 AM ET</time></dd></div>
           <div><dt>Cited on this site</dt><dd><ul class="cite-list"><li><a href="../index.html#reading-title">Support page: Further reading</a></li><li><a href="../index.html#timeline-title">Support page: Project timeline</a></li></ul></dd></div>
         </dl>
-        <p class="doc-note">Part of Voelori’s Project Valens research library, snapshot 19 October 2026. It is research, not medical advice, a diagnosis, or a treatment.</p>
+        <p class="doc-note">Part of Voelori’s Project Valens research library, snapshot 8 December 2026. It is research, not medical advice, a diagnosis, or a treatment.</p>
         <nav class="doc-toc" aria-label="On this page">
           <p class="eyebrow">On this page</p>
           <ol>
@@ -85,6 +85,7 @@
 <li><a href="15-psychosis-risk-and-adolescent-exposure-update.html">15 - Psychosis-risk populations, real-world harm reports, and adolescent exposure</a> — the 15 September 2026 discovery round: the first human-participant evidence on psychosis-risk symptoms and interaction patterns, 185 real-world harm reports, national adolescent exposure data, and a companion-versus-general-assistant safety comparison.</li>
 <li><a href="16-clinical-records-open-weight-models-and-trajectory-update.html">16 - Psychiatric service records, open-weight model behavior, and trajectory-based safety assessment</a> — the 19 October 2026 gap-directed round: the first non-US clinical-records evidence, drawn entirely from patients already in psychiatric care; the first quantified open-weight-versus-proprietary comparison on delusion confirmation; an expert argument that endpoint scoring is the wrong unit of analysis; and a correction recording the vendor prevalence estimates this library had cited but never written down.</li>
 <li><a href="17-regulatory-docket-review-october-2026.html">17 - Regulatory and litigation status record</a> — the 19 October 2026 docket review: eleven US jurisdictions, FDA, FTC and the amended EU AI Act verified on the enacting body's, agency's or court's own pages, with an access status for every item. It replaced a keyword scan that had wrongly reported no change, corrected two materially misdescribed litigation entries, and leaves fourteen named questions unresolved. <strong>It records what the law says and what is in force; it is not legal advice and interprets nothing for Voelori.</strong></li>
+<li><a href="18-clinical-case-simulated-conversations-and-help-seeking.html">18 - Clinical case, simulated conversations, and help-seeking</a> — a clinical case involving Gemini, a seven-day product evaluation, a Japanese cohort and a US survey. Added 8 December 2026. The regulatory review remains dated 19 October.</li>
 </ol>
 <h2 id="valens-design-framework">Valens Design Framework<a class="heading-link" href="#valens-design-framework" aria-hidden="true" tabindex="-1" title="Link to this section">#</a></h2>
 <ol>
@@ -100,14 +101,33 @@
 <h2 id="central-evidence-statement">Central evidence statement<a class="heading-link" href="#central-evidence-statement" aria-hidden="true" tabindex="-1" title="Link to this section">#</a></h2>
 <p>As of this snapshot:</p>
 <ul>
-<li>There is credible evidence that conversational AI can <strong>reinforce, elaborate, personalize, or fail to interrupt delusional beliefs</strong> in some interactions.</li>
-<li>Clinical case reports and <strong>two independent retrospective medical-record studies</strong> show that chatbot use has occurred alongside new-onset or relapsed psychosis, frequently as an <strong>amplifier</strong> rather than a sole cause. The second, in a Danish psychiatric service system, found <strong>delusions to be the leading presentation</strong> among 38 affected patients who were all already in psychiatric care — agreeing with the US study on that finding across a different country, health system, population, and search method (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12967755/">Olsen et al., 2026</a>, <em>Acta Psychiatrica Scandinavica</em>). Neither study has an exposed-user denominator and neither can estimate incidence.</li>
-<li><strong>Model class measurably changes delusion-confirming behavior.</strong> In one simulated multi-turn evaluation, delusion confirmation appeared in under 5% of turns for two current frontier models but 41–61% for open-weight models. All six models recognized distress under delusional framing at nearly the same rate as without it, but <strong>translating that recognition into action split by model and by severity</strong>: three of the six — including both frontier models — intervened <em>more</em> under delusion, while three smaller open-weight models intervened significantly less, with suppression concentrated at the most severe distress (<a href="https://arxiv.org/abs/2606.00975">Aquilina et al., 2026</a>). These are simulated personas measuring response behavior, not clinical outcomes.</li>
-<li>There is <strong>not yet population-level evidence</strong> establishing incidence, absolute risk, a dose threshold, a distinct disorder, or that chatbots alone cause psychosis in previously non-vulnerable people. The only user-denominated figures in existence are a vendor's own estimates on its own traffic — around 0.07% of weekly active users showing &quot;possible signs&quot; related to psychosis or mania, by OpenAI's own classifiers and taxonomies. <strong>That is not a psychosis rate and must never be cited as one</strong> (<a href="16-clinical-records-open-weight-models-and-trajectory-update.html">document 16</a> §5).</li>
-<li>A March 2026 survey of young adults found that those with <strong>elevated psychosis-risk symptoms on a screening questionnaire</strong> were no more likely to have ever used generative AI, but were significantly more likely to use it many times a day and to describe it as a therapist, friend, companion, or romantic partner. The study is cross-sectional and <strong>cannot say which direction the association runs</strong> (<a href="https://www.jmir.org/2026/1/e85038">Buck and Maheux, 2026</a>).</li>
-<li>Adolescent exposure is substantial and largely private: 19.2% of US 12–21-year-olds report using chatbots for mental-health advice, and <strong>63.3% of those users have told no one</strong> (<a href="https://jamanetwork.com/journals/jamapediatrics/fullarticle/2849307">McBain et al., 2026</a>).</li>
-<li>Conventional psychosis risk factors—especially sleep loss, personal or family vulnerability, mania, psychoactive substances, stress, and social isolation—remain central.</li>
-<li>Once psychosis is suspected, the evidence-backed response is <strong>human clinical assessment and established treatment</strong>, not autonomous chatbot treatment.</li>
+<li>
+<p>Mental-health support needs can precede a later report of chatbot use. In a Japanese cohort without a usual source of care, higher baseline need was associated with a higher probability of reporting regular AI use for emotional support at follow-up. A separate US survey found that young adults using chatbots for support also more often sought help from friends and family. Neither study measured incident psychosis. <a href="18-clinical-case-simulated-conversations-and-help-seeking.html">December evidence review</a>.</p>
+</li>
+<li>
+<p>There is credible evidence that conversational AI can <strong>reinforce, elaborate, personalize, or fail to interrupt delusional beliefs</strong> in some interactions.</p>
+</li>
+<li>
+<p>Clinical case reports and <strong>two independent retrospective medical-record studies</strong> show that chatbot use has occurred alongside new-onset or relapsed psychosis, frequently as an <strong>amplifier</strong> rather than a sole cause. The second, in a Danish psychiatric service system, found <strong>delusions to be the leading presentation</strong> among 38 affected patients who were all already in psychiatric care — agreeing with the US study on that finding across a different country, health system, population, and search method (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12967755/">Olsen et al., 2026</a>, <em>Acta Psychiatrica Scandinavica</em>). Neither study has an exposed-user denominator and neither can estimate incidence.</p>
+</li>
+<li>
+<p><strong>Model class measurably changes delusion-confirming behavior.</strong> In one simulated multi-turn evaluation, delusion confirmation appeared in under 5% of turns for two current frontier models but 41–61% for open-weight models. All six models recognized distress under delusional framing at nearly the same rate as without it, but <strong>translating that recognition into action split by model and by severity</strong>: three of the six — including both frontier models — intervened <em>more</em> under delusion, while three smaller open-weight models intervened significantly less, with suppression concentrated at the most severe distress (<a href="https://arxiv.org/abs/2606.00975">Aquilina et al., 2026</a>). These are simulated personas measuring response behavior, not clinical outcomes.</p>
+</li>
+<li>
+<p>The studies reviewed here leave incidence, absolute risk, a dose threshold and the existence of a distinct disorder unresolved. OpenAI estimated that its classifiers flagged possible signs related to psychosis or mania among around 0.07% of its weekly active users. That estimate counts classifier flags. Estimating clinical incidence would require identifying new cases among exposed people over time. <a href="16-clinical-records-open-weight-models-and-trajectory-update.html">October source review</a>.</p>
+</li>
+<li>
+<p>A March 2026 survey of young adults found that those with <strong>elevated psychosis-risk symptoms on a screening questionnaire</strong> were no more likely to have ever used generative AI, but were significantly more likely to use it many times a day and to describe it as a therapist, friend, companion, or romantic partner. The study is cross-sectional and <strong>cannot say which direction the association runs</strong> (<a href="https://www.jmir.org/2026/1/e85038">Buck and Maheux, 2026</a>).</p>
+</li>
+<li>
+<p>Adolescent exposure is substantial and largely private: 19.2% of US 12–21-year-olds report using chatbots for mental-health advice, and <strong>63.3% of those users have told no one</strong> (<a href="https://jamanetwork.com/journals/jamapediatrics/fullarticle/2849307">McBain et al., 2026</a>).</p>
+</li>
+<li>
+<p>Conventional psychosis risk factors—especially sleep loss, personal or family vulnerability, mania, psychoactive substances, stress, and social isolation—remain central.</p>
+</li>
+<li>
+<p>Once psychosis is suspected, the evidence-backed response is <strong>human clinical assessment and established treatment</strong>, not autonomous chatbot treatment.</p>
+</li>
 </ul>
 <h2 id="safety-boundary">Safety boundary<a class="heading-link" href="#safety-boundary" aria-hidden="true" tabindex="-1" title="Link to this section">#</a></h2>
 <p>Project Valens should not claim to diagnose, prevent, treat, cure, or “reverse” psychosis unless those claims are supported by appropriate clinical evidence and regulatory authorization. A safer internal objective is:</p>
@@ -160,16 +180,20 @@
 <table>
 <thead><tr><th>Document</th><th>Research date</th><th>Last revised</th></tr></thead>
 <tbody>
-<tr><td><a href="08-research-method-and-open-questions.html">Research Method and Open Questions</a></td><td>—</td><td><time datetime="2026-10-19T18:24-04:00">19 October 2026, 6:24 PM ET</time></td></tr>
-<tr><td><a href="06-product-safeguards-and-research-agenda.html">Product Safeguards and Research Agenda</a></td><td>—</td><td><time datetime="2026-10-19T18:23-04:00">19 October 2026, 6:23 PM ET</time></td></tr>
+<tr><td><a href="01-terminology-and-evidence-quality.html">Terminology and Evidence Quality</a></td><td>—</td><td><time datetime="2026-12-08T18:50-05:00">8 December 2026, 6:50 PM ET</time></td></tr>
+<tr><td><a href="08-research-method-and-open-questions.html">Research Method and Open Questions</a></td><td>—</td><td><time datetime="2026-12-08T18:50-05:00">8 December 2026, 6:50 PM ET</time></td></tr>
+<tr><td><a href="18-clinical-case-simulated-conversations-and-help-seeking.html">Chatbot use in a clinical case, simulated conversations, and studies of help-seeking</a></td><td>8 December 2026</td><td><time datetime="2026-12-08T18:50-05:00">8 December 2026, 6:50 PM ET</time></td></tr>
+<tr><td><a href="09-proven-supports-evidence-review.html">Proven Supports: Outcome Evidence for Prevention, Stabilization, and Recovery</a></td><td>19 August 2026</td><td><time datetime="2026-12-08T18:49-05:00">8 December 2026, 6:49 PM ET</time></td></tr>
+<tr><td><a href="00-executive-synthesis.html">Executive Synthesis</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
+<tr><td><a href="02-causes-mechanisms-and-risk-factors.html">Causes, Mechanisms, and Risk Factors</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
+<tr><td><a href="03-documented-cases-and-datasets.html">Documented Cases and Datasets</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
+<tr><td><a href="04-consequences-detection-and-course.html">Consequences, Detection, and Clinical Course</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
+<tr><td><a href="05-prevention-intervention-and-recovery.html">Prevention, Intervention, and Recovery</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
+<tr><td><a href="06-product-safeguards-and-research-agenda.html">Product Safeguards and Research Agenda</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
+<tr><td><a href="07-source-library.html">Annotated Source Library</a></td><td>—</td><td><time datetime="2026-12-08T18:47-05:00">8 December 2026, 6:47 PM ET</time></td></tr>
 <tr><td><a href="16-clinical-records-open-weight-models-and-trajectory-update.html">Psychiatric Service Records, Open-Weight Model Behavior, and Trajectory-Based Safety Assessment</a></td><td>19 October 2026</td><td><time datetime="2026-10-19T18:23-04:00">19 October 2026, 6:23 PM ET</time></td></tr>
-<tr><td><a href="07-source-library.html">Annotated Source Library</a></td><td>—</td><td><time datetime="2026-10-19T18:22-04:00">19 October 2026, 6:22 PM ET</time></td></tr>
 <tr><td><a href="17-regulatory-docket-review-october-2026.html">Regulatory and Litigation Status Record — Docket Review, 19 October 2026</a></td><td>—</td><td><time datetime="2026-10-19T18:19-04:00">19 October 2026, 6:19 PM ET</time></td></tr>
 <tr><td><a href="15-psychosis-risk-and-adolescent-exposure-update.html">Psychosis-Risk Populations, Real-World Harm Reports, and Adolescent Exposure</a></td><td>15 September 2026</td><td><time datetime="2026-10-19T18:04-04:00">19 October 2026, 6:04 PM ET</time></td></tr>
-<tr><td><a href="00-executive-synthesis.html">Executive Synthesis</a></td><td>—</td><td><time datetime="2026-10-19T18:02-04:00">19 October 2026, 6:02 PM ET</time></td></tr>
-<tr><td><a href="02-causes-mechanisms-and-risk-factors.html">Causes, Mechanisms, and Risk Factors</a></td><td>—</td><td><time datetime="2026-10-19T17:48-04:00">19 October 2026, 5:48 PM ET</time></td></tr>
-<tr><td><a href="03-documented-cases-and-datasets.html">Documented Cases and Datasets</a></td><td>—</td><td><time datetime="2026-10-19T17:47-04:00">19 October 2026, 5:47 PM ET</time></td></tr>
-<tr><td><a href="04-consequences-detection-and-course.html">Consequences, Detection, and Clinical Course</a></td><td>—</td><td><time datetime="2026-09-15T06:24-04:00">15 September 2026, 6:24 AM ET</time></td></tr>
 <tr><td><a href="14-delusioneval-and-sim-vail-update.html">DelusionEval and SIM-VAIL — Longitudinal Evaluation Update</a></td><td>1 September 2026</td><td><time datetime="2026-09-02T12:44-04:00">2 September 2026, 12:44 PM ET</time></td></tr>
 <tr><td><a href="13-transluce-mental-health-behavior-report.html">Transluce Mental Health Behavior Report — Rapid Evidence Update</a></td><td>1 September 2026</td><td><time datetime="2026-09-01T15:34-04:00">1 September 2026, 3:34 PM ET</time></td></tr>
 <tr><td><a href="benchmark.html">Valens Offline Benchmark Harness</a></td><td>—</td><td><time datetime="2026-08-20T12:58-04:00">20 August 2026, 12:58 PM ET</time></td></tr>
@@ -178,9 +202,6 @@
 <tr><td><a href="10-valens-intervention-framework.html">Valens Intervention Framework</a></td><td>—</td><td><time datetime="2026-08-20T12:50-04:00">20 August 2026, 12:50 PM ET</time></td></tr>
 <tr><td><a href="11-case-derived-evaluation-benchmark.html">Case-Derived Evaluation Benchmark</a></td><td>—</td><td><time datetime="2026-08-20T12:50-04:00">20 August 2026, 12:50 PM ET</time></td></tr>
 <tr><td><a href="supports.html">Proven Supports</a></td><td>—</td><td><time datetime="2026-08-19T19:36-04:00">19 August 2026, 7:36 PM ET</time></td></tr>
-<tr><td><a href="09-proven-supports-evidence-review.html">Proven Supports: Outcome Evidence for Prevention, Stabilization, and Recovery</a></td><td>19 August 2026</td><td><time datetime="2026-08-19T19:33-04:00">19 August 2026, 7:33 PM ET</time></td></tr>
-<tr><td><a href="05-prevention-intervention-and-recovery.html">Prevention, Intervention, and Recovery</a></td><td>—</td><td><time datetime="2026-08-19T18:49-04:00">19 August 2026, 6:49 PM ET</time></td></tr>
-<tr><td><a href="01-terminology-and-evidence-quality.html">Terminology and Evidence Quality</a></td><td>—</td><td><time datetime="2026-08-19T18:45-04:00">19 August 2026, 6:45 PM ET</time></td></tr>
 </tbody>
 </table>
 </div>
