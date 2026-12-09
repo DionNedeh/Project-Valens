@@ -55,7 +55,7 @@ The original three paths are unchanged: talk with someone you trust, speak with 
 
 Added cards cover asking sooner for a professional conversation, protecting sleep, coming back to trusted people, how a friend or family member can stay close without pretending to agree, and staying with care a person already has. The page does not tell anyone to start, stop, or change a medication or treatment.
 
-The card for a friend or family member links to the short story further down the page.
+Three question links at the start of the section lead to the helper comparison, an example of what to say, and the supporter guide. All eight cards remain available. The card for a friend or family member links directly to immediate-danger guidance and to the short story.
 
 The helper comparison offers selectable conversation starters for speaking with a trusted person or a professional.
 
@@ -63,13 +63,13 @@ After the cards come two small tools: *Who can help with what*, and *If you are 
 
 ### A quiet pause
 
-The optional slow-breath guide is unchanged. It is not a treatment.
+The written breath count and all seven reflection questions can be read without JavaScript. The animated guide, answer controls, and sorter appear when their handlers are ready. The short story synopsis and support links work independently of those activities.
 
 A short note was added on sleep and stepping away: night-long chats can push sleep aside, a chatbot will not end the conversation, and pausing until morning is an option rather than a cure.
 
 The private self-check still begins with the original four yes-or-no questions. Three early-warning questions were added, about sleep, a sense of mission or a hidden message, and secrecy or pulling away. Answers stay in the browser tab. The reflection is still not a diagnosis. The original wording of the reflection is unchanged.
 
-The section ends with a link to the separate grounding game: five senses, no score, and nothing typed is saved.
+The section ends with a link to the separate five-senses noticing game. A written prompt is available before the game initializes. Finishing or stopping gives the reader a primary link back to the support section, with replay as an option. Restarting or leaving the page clears the optional memory text.
 
 ### A sorting game
 

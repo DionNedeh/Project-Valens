@@ -892,7 +892,6 @@
 
   sceneBox.appendChild(art);
   sceneBox.appendChild(spotButton);
-  root.classList.add("is-ready");
 
   var stepIndex = 0;
   var currentLook = null;
@@ -1648,6 +1647,7 @@
   });
 
   window.addEventListener("resize", measureBar);
-  measureBar();
   render(false);
+  root.classList.add("is-ready");
+  measureBar();
 })();

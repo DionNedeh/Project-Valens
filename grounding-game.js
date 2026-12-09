@@ -179,12 +179,16 @@
     document.getElementById("done-title").focus();
   }
 
-  function resetGame() {
+  function clearGame() {
     keptWords = "";
     memoryNote.value = "";
     doneMemory.textContent = "";
     doneMemory.hidden = true;
     show(intro);
+  }
+
+  function resetGame() {
+    clearGame();
     document.getElementById("game-title").focus();
   }
 
@@ -215,7 +219,10 @@
   });
 
   document.getElementById("again").addEventListener("click", resetGame);
+  window.addEventListener("pagehide", clearGame);
 
   document.getElementById("game-title").setAttribute("tabindex", "-1");
   document.getElementById("done-title").setAttribute("tabindex", "-1");
+  document.getElementById("choose-label").hidden = false;
+  document.getElementById("sense-choices").hidden = false;
 })();
