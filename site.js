@@ -120,6 +120,7 @@
     countEl.textContent = "Four slow breaths, whenever you want them.";
     toggle.textContent = "Start a quiet breath";
     showStop(false);
+    toggle.focus();
   }
 
   function answerCounts() {
@@ -187,8 +188,14 @@
     }
   });
 
+  document.getElementById("breath-guide").hidden = false;
+  document.getElementById("breath-actions").hidden = false;
+
   showReflection.addEventListener("click", showResult);
   clearCheck.addEventListener("click", clearAnswers);
+  checkRoot.querySelectorAll("[data-check-controls]").forEach(function (group) {
+    group.hidden = false;
+  });
 })();
 
 (function () {
@@ -355,4 +362,5 @@
   });
 
   stopButton.addEventListener("click", stop);
+  root.hidden = false;
 })();

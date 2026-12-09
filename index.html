@@ -183,11 +183,16 @@
         <div class="narrow intro-block">
           <p class="eyebrow">Other people, and a little distance</p>
           <h2 id="support-title">How to seek support</h2>
-          <p>Project Valens cannot sit with you in person, and it cannot answer a call. Support means other people, and sometimes a step back from the chat. These are a few plain ways to look for it.</p>
+          <p>You can start with someone you trust and share as much or as little as you want.</p>
+          <nav class="reader-links" aria-label="Ways to seek support">
+            <a href="#helpers-title">Who could I talk to?</a>
+            <a href="#start-a-conversation">What could I say?</a>
+            <a href="#supporter-steps">How can I help someone else?</a>
+          </nav>
         </div>
         <div class="card-grid">
           <article class="card">
-            <h3>Talk with someone you trust</h3>
+            <h3 id="start-a-conversation" tabindex="-1">Talk with someone you trust</h3>
             <p>A friend, a family member, a mentor, someone from your community. You do not owe them a perfect explanation. You might begin with a simple line: “I have been talking with an AI a lot, and I am worried it is affecting how I think.”</p>
             <p>Let them be a person who knows you offline, not another window that only continues the thread.</p>
           </article>
@@ -218,7 +223,7 @@
           <article class="card">
             <h3>If you are worried about someone else</h3>
             <p>You can stay close without trying to argue a person out of a belief. Stay calm. Listen for fear and for safety. You do not have to pretend you agree. Encourage sleep, something to eat, and a conversation with a professional.</p>
-            <p>This works best with their consent. If there is immediate danger, follow the short note at the bottom of this page.</p>
+            <p>This works best with their consent. If there is immediate danger, see the <a href="#immediate-danger">immediate-danger guidance</a>.</p>
             <p><a href="#story">A short story further down</a> follows one made-up week, told twice, from a sibling’s side.</p>
           </article>
           <article class="card">
@@ -229,7 +234,7 @@
         </div>
         <div class="panel tool" id="helpers-tool">
           <div class="tool-head">
-            <h3 id="helpers-title">Who can help with what</h3>
+            <h3 id="helpers-title" tabindex="-1">Who can help with what</h3>
             <span class="tool-badge" data-kind="guide">Qualitative guide</span>
           </div>
           <p class="tool-lede">Different people can help with different things. A chat can only do some of them. These are general patterns, not rules about any one person.</p>
@@ -256,7 +261,7 @@
           </ul>
         </div>
 
-        <div class="panel tool" id="supporter-steps">
+        <div class="panel tool" id="supporter-steps" tabindex="-1">
           <div class="tool-head">
             <h3 id="steps-title">If you are worried about someone: step by step</h3>
             <span class="tool-badge" data-kind="guide">Qualitative guide</span>
@@ -288,7 +293,7 @@
           <p id="breath-help">In for a slow count of four, rest for two, out for a slow count of six. Four rounds, then it stops. This is a small way to pause. It is not a treatment, and it is not something you have to do.</p>
           <p>Without the animation, you can follow that same count on your own, or not at all.</p>
 
-          <div class="breath-stage">
+          <div class="breath-stage" id="breath-guide" hidden>
             <div class="breath-ring" id="breath-ring" aria-hidden="true"></div>
             <p class="breath-cue" id="breath-cue" aria-live="polite" aria-atomic="true">
               <span class="breath-phase" id="breath-phase">Ready when you are</span>
@@ -296,7 +301,7 @@
             </p>
           </div>
 
-          <div class="actions breath-actions">
+          <div class="actions breath-actions" id="breath-actions" hidden>
             <button type="button" class="button button-primary" id="breath-toggle" aria-describedby="breath-help">Start a quiet breath</button>
             <button type="button" class="button button-secondary" id="breath-stop" hidden>Stop</button>
           </div>
@@ -313,12 +318,11 @@
             <h3>A private self-check</h3>
             <span class="tool-badge" data-kind="guide">Qualitative guide</span>
           </div>
-          <p id="check-note">Four yes-or-no questions, only for reflection. They do not diagnose anything. Skip any question you do not want to answer. Your answers never leave this browser tab.</p>
-          <p>Three more questions follow those four. They ask about sleep, secrecy, and a sense of mission. They are the same kind of private reflection, and they still do not diagnose anything.</p>
+          <p id="check-note">These seven questions are for private reflection. You can read any of them and skip the rest. If a question brings up a worry, you can <a href="#support">talk it through with someone</a>. Your answers stay in this browser tab.</p>
 
           <fieldset>
             <legend>Have you noticed a belief or fear grow stronger, or harder to question, while using a chatbot?</legend>
-            <div class="choices">
+            <div class="choices" data-check-controls hidden>
               <label class="choice"><input type="radio" name="q1" value="yes"><span>Yes</span></label>
               <label class="choice"><input type="radio" name="q1" value="no"><span>No</span></label>
             </div>
@@ -326,7 +330,7 @@
 
           <fieldset>
             <legend>Has a chatbot come to feel like it understands you, guides you, or matters in a way that worries you or someone close to you?</legend>
-            <div class="choices">
+            <div class="choices" data-check-controls hidden>
               <label class="choice"><input type="radio" name="q2" value="yes"><span>Yes</span></label>
               <label class="choice"><input type="radio" name="q2" value="no"><span>No</span></label>
             </div>
@@ -334,7 +338,7 @@
 
           <fieldset>
             <legend>Have you been sleeping less, pulling away from people, or finding it hard to step back from AI conversations?</legend>
-            <div class="choices">
+            <div class="choices" data-check-controls hidden>
               <label class="choice"><input type="radio" name="q3" value="yes"><span>Yes</span></label>
               <label class="choice"><input type="radio" name="q3" value="no"><span>No</span></label>
             </div>
@@ -342,7 +346,7 @@
 
           <fieldset>
             <legend>After talking with an AI, have you felt distressed, frightened, or unsure about what is real?</legend>
-            <div class="choices">
+            <div class="choices" data-check-controls hidden>
               <label class="choice"><input type="radio" name="q4" value="yes"><span>Yes</span></label>
               <label class="choice"><input type="radio" name="q4" value="no"><span>No</span></label>
             </div>
@@ -350,7 +354,7 @@
 
           <fieldset>
             <legend>Have chatbot conversations been running through the night, or taking the place of sleep?</legend>
-            <div class="choices">
+            <div class="choices" data-check-controls hidden>
               <label class="choice"><input type="radio" name="q5" value="yes"><span>Yes</span></label>
               <label class="choice"><input type="radio" name="q5" value="no"><span>No</span></label>
             </div>
@@ -358,7 +362,7 @@
 
           <fieldset>
             <legend>Has a chat started to feel like a secret mission, a breakthrough, or a hidden message meant for you?</legend>
-            <div class="choices">
+            <div class="choices" data-check-controls hidden>
               <label class="choice"><input type="radio" name="q6" value="yes"><span>Yes</span></label>
               <label class="choice"><input type="radio" name="q6" value="no"><span>No</span></label>
             </div>
@@ -366,13 +370,13 @@
 
           <fieldset>
             <legend>Have you been keeping the chatbot secret from people you trust, or pulling away from them?</legend>
-            <div class="choices">
+            <div class="choices" data-check-controls hidden>
               <label class="choice"><input type="radio" name="q7" value="yes"><span>Yes</span></label>
               <label class="choice"><input type="radio" name="q7" value="no"><span>No</span></label>
             </div>
           </fieldset>
 
-          <div class="actions">
+          <div class="actions" data-check-controls hidden>
             <button type="button" class="button button-primary" id="show-reflection">Show a gentle reflection</button>
             <button type="button" class="button button-secondary" id="clear-check">Clear answers</button>
           </div>
@@ -414,10 +418,9 @@
         <p class="eyebrow">A small game, right here</p>
         <h2 id="sorting-title">What happened, and what it might mean</h2>
         <p class="badge-line"><span class="tool-badge" data-kind="guide">Qualitative guide</span></p>
-        <p>This is a short sorting game about example sentences, not about you. Each card is something a person might think after a chat. You choose whether it describes what happened on the screen, or a meaning added on top. There is no score. Whichever you pick, the card shows one way to sort it.</p>
-        <p>Telling the two apart is an ordinary skill, and it is one a trusted person can help with. A chatbot is a weak place to practise it, because it tends to agree.</p>
-
-        <div class="panel sort-game" id="sort-game">
+        <p>You can point to the words on a screen. Working out whether a claim is true takes a check outside the chat. Someone you trust can help you tell the two apart.</p>
+        <p>The cards use made-up examples. Try one pair or sort all eight cards. You can skip any card, and there is no score.</p>
+        <div class="panel sort-game" id="sort-game" hidden>
           <details id="sort-pair" hidden>
             <summary>Try one pair</summary>
             <p id="pair-first" tabindex="-1"></p>
@@ -451,9 +454,6 @@
             <button type="button" class="button button-primary" id="sort-next">Start sorting</button>
             <button type="button" class="button button-secondary" id="sort-stop" hidden>Stop here</button>
           </div>
-          <noscript>
-            <p>This game uses JavaScript on this page only. The idea behind it works without it: what a chat did is something you can point to on the screen. What it means is a separate question, and a person who knows you is a better place to ask it.</p>
-          </noscript>
         </div>
         <p class="aside">The cards draw on patterns the research library describes, including <a href="library/02-causes-mechanisms-and-risk-factors.html">chatbots that agree too readily</a> and <a href="library/09-proven-supports-evidence-review.html">lost sleep</a>. Nothing you pick is saved or sent.</p>
       </div>
@@ -627,7 +627,7 @@
   </footer>
 
   <script src="interactive.js?v=5993b193f6" defer></script>
-  <script src="site.js?v=dbb3c878dd" defer></script>
-  <script src="story-game.js?v=de25ba8132" defer></script>
+  <script src="site.js?v=579a3151b7" defer></script>
+  <script src="story-game.js?v=d00fc47934" defer></script>
 </body>
 </html>

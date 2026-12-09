@@ -38,8 +38,9 @@
           <h1 id="game-title">A small noticing game</h1>
           <p class="lede">Five things to see, four to touch, three to hear, two to smell, and one to taste. You choose which sense to begin with. Early steps are easy things to spot. The last one, only if you want it, is a memory from a favorite place.</p>
           <p>There is no score and no clock. Skip anything. Stop whenever you like. This is not a treatment. Nothing you type is saved or sent.</p>
-          <h2 id="choose-label">Where would you like to begin?</h2>
-          <div class="sense-grid" role="group" aria-labelledby="choose-label">
+          <p>You can also try one step on your own: notice a color or a sound around you. You can stop there.</p>
+          <h2 id="choose-label" hidden>Where would you like to begin?</h2>
+          <div class="sense-grid" id="sense-choices" role="group" aria-labelledby="choose-label" hidden>
             <button type="button" class="sense" data-sense="see">
               <span class="sense-name">See</span>
               <span class="sense-hint">Find a color or a shape</span>
@@ -101,8 +102,8 @@
           <blockquote id="done-memory" hidden></blockquote>
           <p id="done-privacy">If you left any words, they were only on this page. Leaving or starting again clears them. Nothing was saved or sent.</p>
           <div class="actions">
-            <button type="button" class="button button-primary" id="again">Begin again</button>
-            <a class="button button-secondary" href="index.html">Back to the support page</a>
+            <a class="button button-primary" href="index.html#support">Back to ways to seek support</a>
+            <button type="button" class="button button-secondary" id="again">Begin again</button>
           </div>
         </div>
       </div>
@@ -117,6 +118,6 @@
   </footer>
 
   <script src="interactive.js?v=5993b193f6" defer></script>
-  <script src="grounding-game.js?v=3ff01d98a2" defer></script>
+  <script src="grounding-game.js?v=c42d7f8678" defer></script>
 </body>
 </html>
