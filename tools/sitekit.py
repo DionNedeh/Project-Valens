@@ -30,7 +30,8 @@ CRISIS_LINE = ("If you are in immediate danger, contact local emergency services
 # so a deploy never pairs new HTML with a cached old stylesheet or script.
 VERSIONED_ASSETS = ["styles.css", "benchmarks.css", "site.js", "grounding-game.css",
                     "grounding-game.js", "story-game.css", "story-game.js", "interactive.css",
-                    "interactive.js", "library/library.css"]
+                    "interactive.js", "library/library.css", "follow-the-echo.css",
+                    "follow-the-echo.js", "echo-garden.webp"]
 
 
 def esc(text):

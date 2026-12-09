@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3eee6">
+  <meta name="description" content="Trace a chatbot reply, an event listing, and a neighbor’s note back to their source in a short illustrated activity.">
+  <title>Follow the Echo — Project Valens</title>
+  <link rel="canonical" href="https://dionnedeh.github.io/Project-Valens/follow-the-echo.html">
+  <link rel="stylesheet" href="styles.css?v=42b6b7b286">
+  <link rel="stylesheet" href="follow-the-echo.css?v=229d242c78">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap wide header-inner">
+      <a class="wordmark" href="index.html"><span class="wordmark-name">Project Valens</span><span class="wordmark-note">A support resource</span></a>
+      <a href="index.html#support">Back to support</a>
+    </div>
+  </header>
+  <main class="echo-page" id="content">
+    <header class="echo-intro">
+      <div>
+        <p class="echo-setting">Saturday at the community garden</p>
+        <h1>Follow the Echo</h1>
+        <p>Imagine you’re heading to the garden. A chatbot, an event listing, and a neighbor all say the gate opens at nine.</p>
+        <p class="echo-question">How many people actually checked this Saturday’s hours?</p>
+      </div>
+      <figure class="echo-print">
+        <img src="echo-garden.webp?v=096ebc3dfc" width="1050" height="700" alt="A woodcut-style garden gate standing ajar among orange flowers.">
+      </figure>
+    </header>
+
+    <section class="echo-desk" aria-labelledby="trace-title">
+      <div class="echo-toolbar">
+        <div>
+          <h2 id="trace-title">Trace the three messages</h2>
+          <p>Open a card to see where its answer came from. Start anywhere.</p>
+        </div>
+        <button class="button button-secondary" type="button" id="show-trail" hidden>Show the whole trail</button>
+      </div>
+      <div class="echo-cards">
+        <details class="echo-card echo-chat">
+          <summary>
+            <span class="echo-source">Chatbot reply</span>
+            <span class="echo-quote">“You can go at nine on Saturday.”</span>
+            <span class="echo-cue"><span class="peek">Trace this reply</span><span class="fold">Close reply</span></span>
+          </summary>
+          <div class="echo-back"><strong>From the event listing</strong><p>The chatbot repeated the time it found on the local events page.</p></div>
+        </details>
+        <details class="echo-card echo-listing">
+          <summary>
+            <span class="echo-source">Event listing</span>
+            <span class="echo-quote">Community garden<br>Saturday · 9 am</span>
+            <span class="echo-cue"><span class="peek">Trace this listing</span><span class="fold">Close listing</span></span>
+          </summary>
+          <div class="echo-back"><strong>From the neighbor’s post</strong><p>The calendar editor copied the time from a post on the neighborhood board.</p></div>
+        </details>
+        <details class="echo-card echo-note">
+          <summary>
+            <span class="echo-source">Neighbor’s post</span>
+            <span class="echo-quote">“See you at the garden at nine!”</span>
+            <span class="echo-cue"><span class="peek">Trace this post</span><span class="fold">Close post</span></span>
+          </summary>
+          <div class="echo-back"><strong>From last year’s opening</strong><p>The neighbor remembered arriving at nine last spring. They hadn’t checked this year’s notice.</p></div>
+        </details>
+      </div>
+      <p class="visually-hidden" role="status" id="trail-status"></p>
+      <div id="gate-step">
+        <p class="echo-origin"><strong>Three messages lead back to one memory.</strong> So far, nobody in the chain has checked the hours for this Saturday.</p>
+        <details class="echo-gate" id="gate-card">
+          <summary>Look at the gate notice</summary>
+          <div class="echo-discovery">
+            <div class="echo-photo" role="img" aria-label="Illustration of the notice in a photo taken this Saturday. Community garden. Gates open at 9 am.">
+              <img src="echo-garden.webp?v=096ebc3dfc" width="1050" height="700" alt="">
+              <div class="echo-sign" aria-hidden="true">Community garden<strong>Gates open<br>at 9 am</strong>This Saturday</div>
+            </div>
+            <div><h3>The time was right.</h3>
+              <p>A gardener took a photo of this Saturday’s notice. It says nine, too. Now you have a reason to trust the time that stands on its own.</p>
+              <p>When several answers agree, one useful question is <strong>“Where did each one get that from?”</strong></p>
+            </div>
+          </div>
+        </details>
+        <div class="echo-exits"><a href="index.html#sorting">Back to the support page activities</a>
+          <button class="button button-secondary" type="button" id="reset-trail" hidden>Start again</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap narrow">
+    <p>This garden story is fictional. Project Valens is a written support resource. Nothing you open here is saved or sent.</p>
+    <p class="footer-quiet">If you are in immediate danger, contact local emergency services. In the United States, call or text 988. Elsewhere, <a href="https://findahelpline.com/">Find A Helpline</a> lists free, confidential support lines by country.</p>
+  </div></footer>
+  <script src="follow-the-echo.js?v=53214574aa" defer></script>
+</body>
+</html>
