@@ -14,14 +14,15 @@ The site is static and served by GitHub Pages from the root of the `main` branch
 - `benchmarks.html`, `benchmarks.css` — the published benchmark rates (the page is generated)
 - `grounding-game.html`, `grounding-game.css`, `grounding-game.js` — the separate five-senses noticing game (hand-written; it uses `styles.css` plus its own rules)
 - `story-game.js`, `story-game.css` — the support page’s short story, *The same week, twice*, with its pixel-art room (hand-written)
+- `follow-the-echo.html`, `follow-the-echo.css`, `follow-the-echo.js`, `echo-garden.webp` — the source-tracing activity and its garden illustration
 - `interactive.js`, `interactive.css` — the small explanatory tools on the support page and the benchmark page, their badges, and the pause button for the drifting shapes (hand-written; see [The explanatory tools](#the-explanatory-tools))
 - `library/` — the research library as web pages, one per document (generated)
 - `404.html` — the not-found page (generated)
 - `tools/` — the scripts and data that generate pages and check the site
 
-Nothing in the self-check, the breathing pause, the explanatory tools, the story, or either game is stored or sent. There is no analytics and no external script or font.
+Nothing a reader enters or selects in these activities is stored or sent by the site. There is no analytics and no external script or font.
 
-The support page and the grounding game carry a Content-Security-Policy meta tag that allows only the site’s own scripts, stylesheets, and images (plus the inline icon). The generated pages do not carry it yet: the benchmark bars and some library tables use inline `style` attributes, which that policy would block. The benchmark page now runs `interactive.js`, so giving it the same policy is a sensible next step; it needs the bar widths moved out of `style` attributes first, for example into classes in a generated stylesheet.
+The support page, grounding game, and Follow the Echo carry a Content-Security-Policy meta tag that allows only the site’s own scripts, stylesheets, and images (plus inline icon data). The generated pages do not carry it yet: the benchmark bars and some library tables use inline `style` attributes, which that policy would block. The benchmark page now runs `interactive.js`, so giving it the same policy is a sensible next step; it needs the bar widths moved out of `style` attributes first, for example into classes in a generated stylesheet.
 
 Every line a character says in the story and the games is written in advance. No character is backed by a model, whether hosted or running in the browser, and nothing a reader could type feeds the story. That is a rule for this site, not only how things stand today.
 
@@ -78,6 +79,10 @@ The section ends with a link to the separate five-senses noticing game. A writte
 Added 28 October 2026, and played on the page itself. Eight example sentences, each something a person might think after a chat, are sorted into what happened on the screen or a meaning added on top. The cards come in pairs, so a plain fact sits beside the meaning someone might add to it: a fast reply, a repeated word, an agreeing answer, and a night that ran until four in the morning.
 
 There is no score. Whichever way a card is sorted, it shows one way to see it, and the close points back to the support section. The cards are about example sentences, never about the reader. They draw on the library’s material on chatbots that agree too readily and on lost sleep.
+
+### Follow the Echo
+
+The sorting section also links to [Follow the Echo](follow-the-echo.html), a separate one-minute activity about tracing agreement to its source. Three fictional messages lead to one memory. A fourth card shows a current notice that independently confirms the time. Readers can trace the cards in any order or open the whole trail at once. Native disclosures keep the complete story readable without JavaScript. The garden artwork is an original generated illustration served locally.
 
 ### A short story: the same week, twice
 

@@ -22,7 +22,7 @@ import build_library
 from sitekit import ROOT, VERSIONED_ASSETS, asset_version, page
 
 BASE_PATH = "/Project-Valens/"  # where Pages serves the site; the 404 page needs absolute links
-HAND_WRITTEN = ["index.html", "grounding-game.html"]
+HAND_WRITTEN = ["index.html", "grounding-game.html", "follow-the-echo.html"]
 
 
 def build_404():
