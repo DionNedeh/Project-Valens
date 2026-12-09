@@ -4,6 +4,12 @@
 **Research snapshot:** 8 December 2026
 **Status:** Foundation research; not a clinical protocol, diagnosis, or medical device specification
 
+## Read by question
+
+- [What have clinicians observed?](03-documented-cases-and-datasets.md#1-peer-reviewed-clinical-cases) Read about individual patients, what clinicians documented, and where the cause remains uncertain.
+- [How do researchers test chatbot replies?](18-clinical-case-simulated-conversations-and-help-seeking.md#how-three-products-responded-over-seven-days) Follow a seven-day simulation and see how the researchers counted and rated conversations.
+- [Which supports have evidence of helping people with psychosis?](09-proven-supports-evidence-review.md#1-bottom-line) Explore findings from established psychosis care and their limits for AI-associated experiences.
+
 ## Purpose
 
 This folder is an evidence-first foundation for Project Valens: Voelori's effort to reduce the risk, severity, and duration of psychotic or delusion-like deterioration associated with recurring interaction with conversational AI.
