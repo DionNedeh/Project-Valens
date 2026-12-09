@@ -243,6 +243,8 @@
             </div>
           </fieldset>
           <p class="tool-summary" id="helpers-summary" aria-live="polite">Someone who knows you can notice changes a chat cannot, and can sit with you while you work out what is known. You can start with a small part of the story.</p>
+          <p id="opener-person"><strong>Words you could use</strong> · “I have been talking with an AI a lot, and I am worried it is affecting how I think.”</p>
+          <p id="opener-professional" hidden><strong>Words you could use</strong> · “I’m worried about how I’ve been feeling after using a chatbot. Could we talk about it?”</p>
           <noscript>
             <p>Without JavaScript, the cards below show one example: someone close to you. In short, a chat cannot see you and is not an independent check. A doctor or mental-health professional can assess your health. Someone qualified who has not seen the chat can check a factual claim.</p>
           </noscript>
@@ -416,6 +418,20 @@
         <p>Telling the two apart is an ordinary skill, and it is one a trusted person can help with. A chatbot is a weak place to practise it, because it tends to agree.</p>
 
         <div class="panel sort-game" id="sort-game">
+          <details id="sort-pair" hidden>
+            <summary>Try one pair</summary>
+            <p id="pair-first" tabindex="-1"></p>
+            <p id="pair-second"></p>
+            <details id="pair-answer">
+              <summary>Show one way to tell them apart</summary>
+              <p id="pair-observation"></p>
+              <p id="pair-meaning"></p>
+            </details>
+            <div class="actions">
+              <button type="button" class="button button-secondary" id="pair-stop">That’s enough for now</button>
+              <button type="button" class="text-button" id="pair-next">Try another pair</button>
+            </div>
+          </details>
           <p class="sort-progress" id="sort-progress">Eight cards. Skip any, and stop whenever you like.</p>
           <p class="sort-line" id="sort-line" tabindex="-1">Ready when you are.</p>
           <div class="actions" id="sort-choices" role="group" aria-label="Sort this card" hidden>
@@ -453,6 +469,12 @@
           <p>Rae is made up, and the story is about Rae, not about you. It touches on lost sleep and on an idea that grows more certain. There is no score. Nothing you pick is saved or sent, and you can stop whenever you like.</p>
         </div>
 
+        <details class="reading" id="story-short">
+          <summary>Read the short version</summary>
+          <p>Rae spends a week checking a maths idea with a chat assistant. In one version, the replies keep agreeing, the chats run past two in the morning, Rae misses work, and Rae stops answering texts. In the other, the replies are clear about what they cannot check, and Rae sleeps, goes to work, and shows the idea to a maths teacher.</p>
+          <p>The idea, and Rae’s excitement about it, were the same in both versions. Being excited about a big idea is not a warning sign on its own. What changed was sleep, work, how sure Rae became, and whether anyone outside the chat saw it. A reply is one part of a week; sleep, stress, and the people around someone matter too.</p>
+        </details>
+
         <div class="story" id="story-game" data-nosnippet>
           <div class="story-bar">
             <p class="story-bar-title" id="story-bar-title">The same week, twice</p>
@@ -471,8 +493,7 @@
             </div>
             <div class="story-side">
               <div class="story-panel" id="story-panel">
-                <p>The playable story has not loaded here; it needs JavaScript. In short: Rae spends a week checking a maths idea with a chat assistant. In one version, the replies keep agreeing, the chats run past two in the morning, Rae misses work, and Rae stops answering texts. In the other, the replies are clear about what they cannot check, and Rae sleeps, goes to work, and shows the idea to a maths teacher.</p>
-                <p>The idea, and Rae’s excitement about it, were the same in both versions. Being excited about a big idea is not a warning sign on its own. What changed was sleep, work, how sure Rae became, and whether anyone outside the chat saw it. A reply is one part of a week; sleep, stress, and the people around someone matter too.</p>
+                <p>The playable story uses JavaScript. You can read the short version above.</p>
               </div>
               <div class="story-actions">
                 <button type="button" class="button story-next" id="story-next">Start</button>
@@ -593,8 +614,8 @@
     </div>
   </footer>
 
-  <script src="interactive.js?v=46ddaece59" defer></script>
-  <script src="site.js?v=3638aae80f" defer></script>
+  <script src="interactive.js?v=5993b193f6" defer></script>
+  <script src="site.js?v=dbb3c878dd" defer></script>
   <script src="story-game.js?v=de25ba8132" defer></script>
 </body>
 </html>

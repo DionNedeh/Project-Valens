@@ -254,6 +254,35 @@
 
   var index = -1;
 
+  // Each adjacent pair in CARDS describes one observation and one interpretation.
+  var pair = document.getElementById("sort-pair");
+  var firstLine = document.getElementById("pair-first");
+  var pairIndex = 4; // The praise and agreement pair.
+
+  function showPair() {
+    var observation = CARDS[pairIndex];
+    var meaning = CARDS[pairIndex + 1];
+    firstLine.textContent = observation.text;
+    document.getElementById("pair-second").textContent = meaning.text;
+    document.getElementById("pair-observation").textContent = "What happened: " + observation.note;
+    document.getElementById("pair-meaning").textContent = "A meaning added: " + meaning.note;
+    document.getElementById("pair-answer").open = false;
+  }
+
+  document.getElementById("pair-next").addEventListener("click", function () {
+    pairIndex = (pairIndex + 2) % CARDS.length;
+    showPair();
+    firstLine.focus();
+  });
+  document.getElementById("pair-stop").addEventListener("click", function () {
+    pair.open = false;
+    pairIndex = 4;
+    showPair();
+    pair.querySelector("summary").focus();
+  });
+  showPair();
+  pair.hidden = false;
+
   function setPressed(kind) {
     var i;
     for (i = 0; i < pickButtons.length; i += 1) {

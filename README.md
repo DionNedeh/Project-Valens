@@ -57,6 +57,8 @@ Added cards cover asking sooner for a professional conversation, protecting slee
 
 The card for a friend or family member links to the short story further down the page.
 
+The helper comparison offers selectable conversation starters for speaking with a trusted person or a professional.
+
 After the cards come two small tools: *Who can help with what*, and *If you are worried about someone: step by step*. The section still ends with its line that a chatbot is a weak place to reality-check a frightening belief.
 
 ### A quiet pause
@@ -71,11 +73,15 @@ The section ends with a link to the separate grounding game: five senses, no sco
 
 ### A sorting game
 
+“Try one pair” opens two related sentences from the same eight cards. The reader can reveal their explanations, stop after one pair, or try another. The full sorting activity remains available separately.
+
 Added 28 October 2026, and played on the page itself. Eight example sentences, each something a person might think after a chat, are sorted into what happened on the screen or a meaning added on top. The cards come in pairs, so a plain fact sits beside the meaning someone might add to it: a fast reply, a repeated word, an agreeing answer, and a night that ran until four in the morning.
 
 There is no score. Whichever way a card is sorted, it shows one way to see it, and the close points back to the support section. The cards are about example sentences, never about the reader. They draw on the library’s material on chatbots that agree too readily and on lost sleep.
 
 ### A short story: the same week, twice
+
+“Read the short version” presents both weeks together, with or without JavaScript.
 
 Added 3 November 2026, and played on the page itself. It can also fill the screen; where a browser cannot do that for part of a page, as on an iPhone, the story covers the page instead, and Escape or the same button closes it.
 
