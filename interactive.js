@@ -131,6 +131,8 @@
         return roleCard(task, entry.roles[i]);
       }));
       summary.textContent = entry.summary;
+      byId("opener-person").hidden = key !== "person";
+      byId("opener-professional").hidden = key !== "professional";
     }
 
     Array.prototype.forEach.call(radios, function (radio) {
