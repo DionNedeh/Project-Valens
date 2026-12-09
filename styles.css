@@ -228,6 +228,9 @@ h3[id] {
 
 /* Hero */
 
+.mobile-sections { display: none; }
+.reader-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1rem; }
+
 .hero {
   padding: clamp(3rem, 7vw, 6rem) 0;
 }
@@ -765,6 +768,12 @@ legend {
 }
 
 @media (max-width: 700px) {
+  .desktop-sections { display: none; }
+  .mobile-sections { display: block; }
+  .mobile-sections summary { cursor: pointer; padding: .55rem; }
+  .mobile-sections nav { display: grid; gap: .15rem; }
+  .mobile-sections a { padding: .5rem; }
+  .mobile-sections[open] { width: 100%; }
   .site-header {
     padding: 0.75rem 0 0.5rem;
   }
@@ -878,6 +887,7 @@ legend {
   }
 
   .hero-mark,
+  .mobile-sections,
   .breath-stage,
   .actions,
   .skip,

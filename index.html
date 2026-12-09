@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dionnedeh.github.io/Project-Valens/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23e7f2eb'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%232f5644'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=dcc3612ccb">
+  <link rel="stylesheet" href="styles.css?v=42b6b7b286">
   <link rel="stylesheet" href="interactive.css?v=47db9b943e">
   <link rel="stylesheet" href="story-game.css?v=14db221d65">
 </head>
@@ -27,7 +27,7 @@
         <span class="wordmark-name">Project Valens</span>
         <span class="wordmark-note">A support resource <span>by Voelori</span></span>
       </a>
-      <nav class="nav" aria-label="On this page">
+      <nav class="nav desktop-sections" aria-label="On this page">
         <a href="#what">What it is</a>
         <a href="#signs">Signs</a>
         <a href="#support">Support</a>
@@ -38,6 +38,20 @@
         <a href="#reading">Further reading</a>
         <a href="#timeline">Timeline</a>
       </nav>
+      <details class="mobile-sections">
+        <summary>All sections</summary>
+        <nav aria-label="On this page">
+          <a href="#what">What it is</a>
+          <a href="#signs">Signs</a>
+          <a href="#support">Support</a>
+          <a href="#pause">A quiet pause</a>
+          <a href="#sorting">Sorting game</a>
+          <a href="#story">A short story</a>
+          <a href="#research">Research</a>
+          <a href="#reading">Further reading</a>
+          <a href="#timeline">Timeline</a>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -45,13 +59,16 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap wide hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Written ahead of time, and here when you need it</p>
           <h1 id="hero-title">When talking with AI starts to feel unreal</h1>
-          <p class="lede">Project Valens is a written support resource for people who feel that time with a chatbot may be feeding distorted beliefs, or a kind of distress sometimes called AI psychosis. The shape of it is set in advance, so you know what you will find. It is not a crisis lifeline, and not a clinic.</p>
-          <p class="status">No staffed line yet. No one is waiting on a phone or a chat. This page is the support that exists today.</p>
+          <p class="lede">If a chat has left you unsettled, you can find words for talking to someone, take a pause, or work through an example.</p>
+          <p class="status">This is a written guide. There is no staffed phone or chat service here. <a href="#immediate-danger">Help in immediate danger</a>.</p>
           <div class="actions">
             <a class="button button-primary" href="#support">Ways to seek support</a>
             <a class="button button-secondary" href="#pause">Take a quiet pause</a>
+          </div>
+          <div class="reader-links">
+            <a href="#supporter-steps">I’m worried about someone else</a>
+            <a href="#trajectory-title">I want to understand what can happen</a>
           </div>
           <p class="hero-note">Project Valens has been a long-running project of Voelori.</p>
         </div>
@@ -572,7 +589,7 @@
     <div class="wrap narrow">
       <p class="footer-name">Project Valens</p>
       <p>This page is general information and a place to reflect. It is not medical advice, a diagnosis, or a treatment, and it does not replace a conversation with a qualified professional.</p>
-      <p class="footer-quiet">If you are in immediate danger, contact local emergency services. In the United States, call or text 988. Elsewhere, <a href="https://findahelpline.com/">Find A Helpline</a> lists free, confidential support lines by country.</p>
+      <p class="footer-quiet" id="immediate-danger" tabindex="-1">If you are in immediate danger, contact local emergency services. In the United States, call or text 988. Elsewhere, <a href="https://findahelpline.com/">Find A Helpline</a> lists free, confidential support lines by country.</p>
     </div>
   </footer>
 

@@ -29,7 +29,7 @@ Every line a character says in the story and the games is written in advance. No
 
 ### Opening
 
-The top of the page says what Project Valens is: a written support resource for when AI conversations start to feel unreal, with the shape of the page set in advance. A status line says there is no staffed line yet. On a phone, the header is a single row of links that scrolls sideways, so the “Ways to seek support” button shows on the first screen. A short note under the buttons says the project is a long-running one of Voelori’s.
+The opening identifies Valens as a written guide and links directly to support, a quiet pause, immediate-danger guidance, the supporter guide, and a short educational example. On phones, “All sections” opens a native list of the same destinations available in the desktop header. These routes work without JavaScript.
 
 Beside the opening, a small card points to The Butterfly Garden, a self-care app from the same Voelori family. The same card appears again after the pause activities. Both open the app’s site in a new tab.
 
