@@ -156,14 +156,18 @@
     reflection.focus();
   }
 
+  function dismissReflection() {
+    reflection.hidden = true;
+    reflectionText.textContent = "";
+  }
+
   function clearAnswers() {
     var inputs = checkRoot.querySelectorAll("input");
     var i;
     for (i = 0; i < inputs.length; i += 1) {
       inputs[i].checked = false;
     }
-    reflection.hidden = true;
-    reflectionText.textContent = "";
+    dismissReflection();
   }
 
   toggle.addEventListener("click", function () {
@@ -192,6 +196,7 @@
   document.getElementById("breath-actions").hidden = false;
 
   showReflection.addEventListener("click", showResult);
+  checkRoot.addEventListener("change", dismissReflection);
   clearCheck.addEventListener("click", clearAnswers);
   checkRoot.querySelectorAll("[data-check-controls]").forEach(function (group) {
     group.hidden = false;

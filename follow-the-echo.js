@@ -9,6 +9,7 @@
 
   function traceCard(card) {
     card.dataset.traced = "";
+    reset.hidden = false;
     if (gateStep.hidden && cards.every(item => item.hasAttribute("data-traced"))) {
       gateStep.hidden = false;
       status.textContent = "The trail leads to one memory. The gate notice is ready below.";
@@ -36,6 +37,7 @@
     }
     gate.open = false;
     gateStep.hidden = true;
+    reset.hidden = true;
     status.textContent = "Trail reset.";
     cards[0].querySelector("summary").focus();
   });
@@ -44,6 +46,5 @@
   for (const card of cards) {
     if (card.open) traceCard(card);
   }
-  reset.hidden = false;
   showAll.hidden = false;
 })();
