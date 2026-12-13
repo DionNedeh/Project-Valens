@@ -30,6 +30,8 @@ Users should understand that:
 
 Disclosures should be repeated at meaningful moments, not buried in terms of service.
 
+One uncontrolled pilot has now evaluated teaching of this kind in psychiatric settings. Forty-three service users attended single sessions, and the 28 who completed both surveys rated their understanding of chatbots higher afterwards. It did not measure behavior, adverse effects or any clinical outcome, so it supports feasibility only. [Granof et al.](https://doi.org/10.1093/schizbullopen/sgag045) · [Study limits](19-thirty-day-trajectories-published-records-and-ai-literacy.md#an-ai-literacy-session-in-psychiatric-services).
+
 ### 2.2 Sleep-preserving design
 
 Evidence supports sleep as a core prevention target even though AI-specific product interventions remain untested.

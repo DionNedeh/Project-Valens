@@ -182,6 +182,8 @@ class Builder:
         self.md.add_render_rule("table_open", self._table_open)
         self.md.add_render_rule("table_close", self._table_close)
         self.md.add_render_rule("heading_close", self._heading_close)
+        self.md.add_render_rule("th_open", self._cell_open)
+        self.md.add_render_rule("td_open", self._cell_open)
 
     @staticmethod
     def _table_open(renderer, tokens, idx, options, env):
@@ -191,6 +193,20 @@ class Builder:
     @staticmethod
     def _table_close(renderer, tokens, idx, options, env):
         return renderer.renderToken(tokens, idx, options, env) + "</div>\n"
+
+    @staticmethod
+    def _cell_open(renderer, tokens, idx, options, env):
+        # markdown-it writes column alignment as style="text-align:…"; the pages' CSP blocks
+        # style attributes, so carry it as a class (library.css) instead.
+        token = tokens[idx]
+        style = token.attrGet("style")
+        if style:
+            match = re.fullmatch(r"text-align:(left|center|right)", style.replace(" ", ""))
+            if not match:
+                raise ValueError(f"unexpected table cell style {style!r}")
+            token.attrs.pop("style")
+            token.attrSet("class", f"align-{match.group(1)}")
+        return renderer.renderToken(tokens, idx, options, env)
 
     @staticmethod
     def _heading_close(renderer, tokens, idx, options, env):
