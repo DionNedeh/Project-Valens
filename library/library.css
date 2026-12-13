@@ -189,6 +189,14 @@
   vertical-align: top;
 }
 
+.prose .align-right {
+  text-align: right;
+}
+
+.prose .align-center {
+  text-align: center;
+}
+
 .prose th {
   background: var(--sage-100);
   font-weight: 600;

@@ -162,7 +162,7 @@ Funding: **none for this study.** Declared conflicts, as stated in the published
 
 This is the **second independent single-region clinical-records screen** to find AI-associated harm, and the first outside the United States. It converges with the Vanderbilt study already in the library ([Bergson et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13278220/), entry 22) on the finding that matters most: **delusions dominate**. Two teams, two countries, two health systems, two different search methods, same leading presentation.
 
-The two are not duplicates and their counts are not additive. Bergson et al. screened for AI-related content and classified the AI's role (Catalyst, Amplifier, Co-Author, Object), finding 28 AI-associated cases of 73 included records with 60.7% first episodes. Olsen et al. screened for product names and classified dominant psychopathology, and is barred from reporting case detail. Neither has an exposed-user denominator.
+The two are not duplicates and their counts are not additive. Bergson et al. screened for AI-related content and classified the AI's role (Catalyst, Amplifier, Co-Author, Object), finding 28 AI-associated cases among 73 included patients with 60.7% first episodes. Olsen et al. screened for product names and classified dominant psychopathology, and is barred from reporting case detail. Neither has an exposed-user denominator.
 
 **The populations differ in a way that matters for Valens.** Bergson et al. found a majority of first psychotic episodes. Olsen et al. drew entirely from patients **already in psychiatric care** — people with established illness and an existing clinical relationship. Valens cannot assume its at-risk population is undiagnosed.
 

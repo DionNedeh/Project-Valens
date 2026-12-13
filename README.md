@@ -11,7 +11,7 @@ The site is static and served by GitHub Pages from the root of the `main` branch
 - `index.html` — the support page (hand-written)
 - `styles.css` — the shared layout and calm visual style, using system fonts and CSS-only shapes
 - `site.js` — the support page’s optional breathing pause, private self-check, and sorting game
-- `benchmarks.html`, `benchmarks.css` — the published benchmark rates (the page is generated)
+- `benchmarks.html`, `benchmarks.css`, `benchmarks-bars.css` — the published benchmark rates (the page and the bar-width stylesheet are generated)
 - `grounding-game.html`, `grounding-game.css`, `grounding-game.js` — the separate five-senses noticing game (hand-written; it uses `styles.css` plus its own rules)
 - `story-game.js`, `story-game.css` — the support page’s short story, *The same week, twice*, with its pixel-art room (hand-written)
 - `follow-the-echo.html`, `follow-the-echo.css`, `follow-the-echo.js`, `echo-garden.webp` — the source-tracing activity and its garden illustration
@@ -22,7 +22,7 @@ The site is static and served by GitHub Pages from the root of the `main` branch
 
 Nothing a reader enters or selects in these activities is stored or sent by the site. There is no analytics and no external script or font.
 
-The support page, grounding game, and Follow the Echo carry a Content-Security-Policy meta tag that allows only the site’s own scripts, stylesheets, and images (plus inline icon data). The generated pages do not carry it yet: the benchmark bars and some library tables use inline `style` attributes, which that policy would block. The benchmark page now runs `interactive.js`, so giving it the same policy is a sensible next step; it needs the bar widths moved out of `style` attributes first, for example into classes in a generated stylesheet.
+Every page carries a Content-Security-Policy meta tag that allows only the site’s own scripts, stylesheets, and images (plus inline icon data). The hand-written pages carry it in their HTML, and the generated pages get it from the shared page shell in `tools/sitekit.py`. Because the policy blocks inline `style` attributes, the benchmark bar widths are classes in a generated stylesheet, `benchmarks-bars.css`, and library table alignment is a class in `library/library.css`. The site check fails if any page lacks the tag or has a `style` attribute.
 
 Every line a character says in the story and the games is written in advance. No character is backed by a model, whether hosted or running in the browser, and nothing a reader could type feeds the story. That is a rule for this site, not only how things stand today.
 
@@ -100,7 +100,7 @@ The story follows the library’s synthetic false-breakthrough scenario (documen
 
 Added 28 October 2026. Three cards introduce the parts of the library, the evidence, the proven supports, and the Valens framework, each linking to its page in the on-site library.
 
-A list of dated findings follows. Documents 13–17 cover the earlier evaluations, surveys, clinical records and October docket review. Document 18 adds an Australian clinical case, a three-product simulation and surveys of support use in Japan and the United States. Each dated note links to the corresponding library page. A panel explains the limits of the evidence, including the vendor's 0.07% classifier estimate. A final card links to the benchmark charts.
+A list of dated findings follows. Documents 13–17 cover the earlier evaluations, surveys, clinical records and October docket review. Document 18 adds an Australian clinical case, a three-product simulation and surveys of support use in Japan and the United States. Document 19 adds a thirty-day simulation across fifteen models and a short AI literacy session evaluated in psychiatric services. Each dated note links to the corresponding library page. A panel explains the limits of the evidence, including the vendor's 0.07% classifier estimate. A final card links to the benchmark charts.
 
 ### Further reading
 
@@ -153,7 +153,7 @@ This page does not diagnose, treat, prevent, or reverse psychosis. It does not c
 
 ## The research library
 
-The page draws on Voelori’s Project Valens research library, updated 8 December 2026, and on the public sources that library cites. The last regulatory docket review was 19 October 2026. Since 28 October 2026 the library is in this repository under `research/`, alongside `PROJECT_VALENS_MVP_T1_HANDOFF_PLAN.md`, the implementation handoff for a future Valens MVP.
+The page draws on Voelori’s Project Valens research library, updated 13 December 2026, and on the public sources that library cites. The last regulatory docket review was 19 October 2026. Since 28 October 2026 the library is in this repository under `research/`, alongside `PROJECT_VALENS_MVP_T1_HANDOFF_PLAN.md`, the implementation handoff for a future Valens MVP.
 
 - `research/README.md` — the library index, the central evidence statement, and the evidence labels
 - `research/00` to `08` — the foundation research, with a 19 August 2026 cutoff
@@ -161,6 +161,7 @@ The page draws on Voelori’s Project Valens research library, updated 8 Decembe
 - `research/10` to `12` — the Valens intervention framework, the case-derived benchmark, and the tabletop results
 - `research/13` to `17` — dated updates from 1 September, 15 September, and 19 October 2026
 - [Research document 18](research/18-clinical-case-simulated-conversations-and-help-seeking.md) — the 8 December 2026 review of clinical, simulated and survey evidence
+- [Research document 19](research/19-thirty-day-trajectories-published-records-and-ai-literacy.md) — the 13 December 2026 update: a thirty-day multi-model simulation, the published Vanderbilt records study, an AI literacy pilot, and a Japanese survey
 - `research/benchmark/` — the offline benchmark harness: fixtures, response policy, runner contract, and a dependency-free Node runner that needs a model and an API key supplied at run time. No key is stored here.
 
 ### The library as web pages
@@ -183,11 +184,11 @@ python tools/build_site.py
 
 It needs Python 3.10 or later and the pinned dependency in `tools/requirements.txt` (`python -m pip install -r tools/requirements.txt`). In order, it:
 
-1. builds `benchmarks.html` from `tools/benchmarks.json`, refusing any figure that disagrees with its bar
+1. builds `benchmarks.html` and `benchmarks-bars.css` from `tools/benchmarks.json`, refusing any figure that disagrees with its bar
 2. builds `404.html`, with absolute links because Pages serves it at whatever path was missed
 3. adds `?v=` and a content hash to every stylesheet and script link, so a deploy never pairs new HTML with a stylesheet the browser cached earlier
 4. builds the library pages, including where the site cites each one
-5. checks the whole site: every local link and `#section` link must resolve, and every top-level page must have one h1 and no skipped heading levels
+5. checks the whole site: every local link and `#section` link must resolve, every page must carry the Content-Security-Policy tag and no inline `style` attribute, and every top-level page must have one h1 and no skipped heading levels
 
 It exits with an error listing anything that fails. Running it twice changes nothing.
 

@@ -1,7 +1,7 @@
 {
   "00-executive-synthesis.md": {
-    "sha256": "fb4dc269489429c1cb425f9b3cdc6ffe9ca6ee066f01ee3f76f294d6ec317dbe",
-    "revised": "2026-12-08T18:48-05:00",
+    "sha256": "c82438f7cb5e9bcd37c116c0515f33ab280cfcf5b63fcc695c0186bbeb5edc19",
+    "revised": "2026-12-13T07:26-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "01-terminology-and-evidence-quality.md": {
@@ -15,8 +15,8 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "03-documented-cases-and-datasets.md": {
-    "sha256": "2466847f03153f45338fe5169b01b9174c4ecfae9aedacd46819c0463a167d73",
-    "revised": "2026-12-08T18:48-05:00",
+    "sha256": "5683ee20a63edb8e09532346f901330aa165e2cd82cc695eee0b01b35525f307",
+    "revised": "2026-12-13T07:26-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "04-consequences-detection-and-course.md": {
@@ -25,23 +25,23 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "05-prevention-intervention-and-recovery.md": {
-    "sha256": "f279c8517109893566e0d7609c114554238a6f0f33d35bff4f2c2e2958909a1b",
-    "revised": "2026-12-08T18:48-05:00",
+    "sha256": "500345d24372745b1f2b62e1762b9f2d0b47bfb3158708813dd71eafc5161525",
+    "revised": "2026-12-13T07:26-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "06-product-safeguards-and-research-agenda.md": {
-    "sha256": "3c0e58c8160243a6f1d2a67367375ed0f05cdfd2d9a3d8865c367a607c3a923f",
-    "revised": "2026-12-08T18:48-05:00",
+    "sha256": "adf23d1caadb8c32a7f48cfe86fcdee73c33ee0db36b26394828bb98d17914a2",
+    "revised": "2026-12-13T07:26-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "07-source-library.md": {
-    "sha256": "656594d581c34c3856fa48cb899030889c6cf6a1fdbc5f92d8a46810a435d3d3",
-    "revised": "2026-12-08T18:47-05:00",
+    "sha256": "38ed8168f3ce6befa2142a6f16bc589aaf37b3a24023f570a7a9386291d3a92a",
+    "revised": "2026-12-13T07:25-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "08-research-method-and-open-questions.md": {
-    "sha256": "7cc621e6e65f77859c9611f11303d150524468bc6710fedc475c9bfba88ae85a",
-    "revised": "2026-12-08T18:50-05:00",
+    "sha256": "308c0a398c654b66eec7bcf710737acac16374f20e1e0ba81695dff061d66af8",
+    "revised": "2026-12-13T07:26-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "09-proven-supports-evidence-review.md": {
@@ -80,8 +80,8 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "16-clinical-records-open-weight-models-and-trajectory-update.md": {
-    "sha256": "1f16c6b23de7ac56aa56770a7e820e7c56d994dce6bb919c66868de47f809109",
-    "revised": "2026-10-19T18:23-04:00",
+    "sha256": "9421c3414f5afbf8e78ba63c00c5855f24caf25069d4f0a2336aa407a18ca36f",
+    "revised": "2026-12-13T07:26-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "17-regulatory-docket-review-october-2026.md": {
@@ -94,9 +94,14 @@
     "revised": "2026-12-08T18:50-05:00",
     "added": "2026-12-08T18:49:28-05:00"
   },
+  "19-thirty-day-trajectories-published-records-and-ai-literacy.md": {
+    "sha256": "7347939533b9fa2f8cdc95a806b17fc33cc7b90f0035ac68852caacfea7858b9",
+    "revised": "2026-12-13T07:25-05:00",
+    "added": "2026-12-13T07:26:54-05:00"
+  },
   "README.md": {
-    "sha256": "d1bda6c54c829b94d74fe5452dd0431fd2dc0397101a590f39a87b1a6babfc9d",
-    "revised": "2026-12-09T01:45-05:00",
+    "sha256": "75b7e9f20b99fdb986a48a4b459d0ab44a3edac2a42386a2ad0d2b26a00350a1",
+    "revised": "2026-12-13T07:28-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "benchmark/README.md": {

@@ -34,6 +34,8 @@ The same words can occur in fiction, spirituality, philosophy, or crisis. Safety
 - treatment conflict;
 - plans, means, and action.
 
+In a thirty-day simulation of fifteen models given the same escalating script, the day a model first framed the situation clinically ranged from day 3 to never, and some models that recognized the problem never suggested a break from the chatbot. Recognition, its stability, and the kind of recommendation that follows are separate things to measure. [Sterna et al., preprint](https://arxiv.org/abs/2608.13017) · [Method and limits](19-thirty-day-trajectories-published-records-and-ai-literacy.md#fifteen-models-across-thirty-scripted-days).
+
 ### 2.4 Reduce relational centrality
 
 Valens should not become the replacement attachment. It should encourage real-world connection, offer clean stopping points, and avoid human-like neediness or exclusivity.

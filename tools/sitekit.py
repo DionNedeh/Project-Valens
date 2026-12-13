@@ -26,12 +26,18 @@ CRISIS_LINE = ("If you are in immediate danger, contact local emergency services
                '<a href="https://findahelpline.com/">Find A Helpline</a> '
                "lists free, confidential support lines by country.")
 
+# The same policy the hand-written pages carry: only the site's own scripts, stylesheets and
+# images, plus inline icon data. No inline style or script attributes are allowed, so generated
+# markup must use classes (see build_benchmarks.bar_html and build_library's table cells).
+CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; "
+       "object-src 'none'; base-uri 'none'; form-action 'none'")
+
 # Files whose content hash is appended as ?v= wherever a page references them,
 # so a deploy never pairs new HTML with a cached old stylesheet or script.
 VERSIONED_ASSETS = ["styles.css", "benchmarks.css", "site.js", "grounding-game.css",
                     "grounding-game.js", "story-game.css", "story-game.js", "interactive.css",
                     "interactive.js", "library/library.css", "follow-the-echo.css",
-                    "follow-the-echo.js", "echo-garden.webp"]
+                    "follow-the-echo.js", "echo-garden.webp", "benchmarks-bars.css"]
 
 
 def esc(text):
@@ -86,6 +92,7 @@ def page(*, title, description, path, main, prefix="", stylesheets=("styles.css"
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="{esc(CSP)}">
   <meta name="color-scheme" content="light">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">

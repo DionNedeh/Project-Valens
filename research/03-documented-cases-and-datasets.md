@@ -64,11 +64,11 @@ Damjanovic and colleagues described a 19-year-old patient with preexisting neuro
 
 ## 2. Aggregate clinical and research evidence
 
-### Vanderbilt medical-record study — 73 records, 28 AI-associated cases
+### Vanderbilt medical-record study — 73 patients, 28 AI-associated cases
 
-**Source:** Bergson et al., Vanderbilt University Medical Center (2026), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13278220/) and [preprint](https://www.medrxiv.org/content/10.64898/2026.06.04.26354939v1).
+**Source:** Bergson et al., Vanderbilt University Medical Center. Published as a research letter in *JAMA Psychiatry*, online 7 October 2026 ([journal article](https://doi.org/10.1001/jamapsychiatry.2026.2923), [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13647186/)); first posted as a [preprint](https://www.medrxiv.org/content/10.64898/2026.06.04.26354939v1) on 8 June 2026 ([PMC copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC13278220/)).
 
-**Method:** Keyword search of electronic health records from 1 December 2022 to 1 April 2026, followed by three-rater review and classification into Catalyst, Amplifier, Co-Author, or Object roles.
+**Method:** Keyword search of electronic health records from 1 December 2022 to 15 April 2026 in the published letter (1 April 2026 in the preprint), followed by three-rater review and classification into Catalyst, Amplifier, Co-Author, or Object roles. The published letter screened 578,058 records from 215,712 patients and retained 187 encounters from 73 patients with a documented psychotic-disorder diagnosis. [Version differences](19-thirty-day-trajectories-published-records-and-ai-literacy.md#the-vanderbilt-records-study-in-its-published-form).
 
 **Findings:** 73 patients met inclusion criteria. Twenty-eight were classified as experiencing AI psychosis, 17 had neutral AI interactions, and 28 had AI-related delusional content without documented conversational-AI use. In the AI-associated group, 60.7% were experiencing a first psychotic episode; Amplifier was the most common classification (64.3%).
 

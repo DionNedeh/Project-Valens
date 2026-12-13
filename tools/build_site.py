@@ -6,8 +6,9 @@
 2. 404.html
 3. version stamps (?v=<content hash>) on the hand-written pages' stylesheet and script links
 4. the research library, after step 1, because each library page lists where the site cites it
-5. a site check: every local link and #section link resolves, and every non-library page
-   has one h1 and no skipped heading levels
+5. a site check: every local link and #section link resolves, every page carries the
+   Content-Security-Policy meta tag and no inline style attribute, and every non-library
+   page has one h1 and no skipped heading levels
 
 Exits non-zero if any step reports a problem. The site-check workflow runs this and then
 fails if anything it regenerated differs from what was committed.
@@ -98,6 +99,11 @@ def check_site():
                 target_ids = ids.get(target.resolve()) or set(re.findall(r'\bid="([^"]+)"', target.read_text(encoding="utf-8")))
                 if fragment not in target_ids:
                     problems.append(f"{rel}: no #{fragment} in {target.relative_to(ROOT).as_posix()}")
+
+        if 'http-equiv="Content-Security-Policy"' not in text:
+            problems.append(f"{rel}: no Content-Security-Policy meta tag")
+        if re.search(r'<[a-z][^>]*\sstyle="', text, re.I):
+            problems.append(f"{rel}: has an inline style attribute, which the page's policy blocks")
 
         if path.parent == ROOT:
             levels = [int(n) for n in re.findall(r"<h([1-6])\b", text)]
