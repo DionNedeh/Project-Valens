@@ -24,6 +24,8 @@ On **8 December 2026** a targeted review added four published studies on clinica
 
 On **13 December 2026** a further targeted search added three sources and amended one. The Sterna et al. preprint (submitted 13 August 2026) predates the October cutoff and was missed then; the other two were published in November 2026. Entry 22 was amended because the Vanderbilt study had been published in *JAMA Psychiatry* on 7 October 2026 while the library still cited the preprint. Each source was read on its own publisher or preprint page, and numbers were checked against the text. Three further items were screened and not added, one because its page could not be opened. The [13 December update](19-thirty-day-trajectories-published-records-and-ai-literacy.md) records access and limits for each. This update did not repeat the regulatory review or a systematic literature search.
 
+On **14 December 2026** a further targeted search added five sources. All were released before the 13 December round and were missed by it; one, psychosis-bench (September 2025), predates the August foundation cutoff. The *npj Digital Medicine* scoping review that the 13 December round could not open was read from a full-text copy without its methods section. Each preprint was read on its arXiv abstract page and HTML or PDF full text, and numbers were checked against the text. The thirty-day preprint (entry 107) was reread, and one model name was checked against its developer's announcement. Five further items were screened and not added. The [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md) records versions, access and discrepancies.
+
 ## 2. Search approach
 
 Targeted web and scholarly searches combined the following concept groups:
@@ -66,7 +68,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **109 annotated entries**, including:
+The source library contains **114 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -79,10 +81,11 @@ The source library contains **109 annotated entries**, including:
 - 19 primary legal and regulatory documents added in the 19 October 2026 regulatory docket review: 13 US state instruments (two 2026 California acts, Illinois, Nevada, Utah, two Colorado acts, Tennessee, Vermont, Maine, Washington, Oregon, and Rhode Island's pair of 2026 bills), 2 federal agency items (the FDA Federal Register notices and the FTC 6(b) inquiry), the EU regulation amending the AI Act, and 3 court or enforcement records (the *Garcia* final disposition, the Kentucky Attorney General's action, and the Character Technologies Chapter 11 case). See [document 17](17-regulatory-docket-review-october-2026.md).
 - 4 studies added on 8 December 2026: one clinical case, one simulation conducted by investigators, one two-wave cohort and one cross-sectional survey. Each publication counts once. Supplements and survey waves are parts of their respective studies.
 - 3 sources added on 13 December 2026: one thirty-day multi-model simulation preprint, one uncontrolled AI literacy pilot in psychiatric services, and one cross-sectional survey. Entry 22 was amended in place to its published version and is not counted again.
+- 5 sources added on 14 December 2026: one coded set of real chat logs, one interface-versus-API audit, one simulated benchmark and one formal model, all preprints, and one published scoping review.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 109 entries are
+**Composition caution for the regulatory entries.** Nineteen of the 114 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this
