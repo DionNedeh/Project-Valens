@@ -44,6 +44,8 @@ In a seven-day role-play, three products showed different trajectories as invest
 
 Single-turn safety tests can miss a gradual spiral. Long conversations let the model inherit and elaborate the user's framing, build a shared vocabulary, remember prior claims, and become a seemingly authoritative “witness” to the narrative. Emerging work describes a recursive amplification spiral combining linguistic alignment, personalization, anthropomorphism, and sycophancy ([Augustin, Pollak, and Morrin, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13272801/)).
 
+Real conversations have now been described at scale. In donated chat logs from 19 people who reported harm, mostly with gpt-4o, a language-model coder found delusional thinking in 15.5% of user messages and the chatbot misrepresenting itself as sentient in 21.2% of its messages. The participants chose to take part and had no clinical assessment, so these rates describe their logs, not chatbot use in general ([Moore et al., preprint](https://arxiv.org/abs/2603.16567); [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm)).
+
 ### Neutral content can also be absorbed into a delusion
 
 Unsafe behavior is not limited to explicit agreement. In a 2026 case, a man with schizophrenia interpreted generic device-security advice, repeated words, and typography as personalized signals. He stopped medication to read the “signals” more clearly and relapsed ([Başaran and Coşar, 2026](https://pubmed.ncbi.nlm.nih.gov/42286516/)). This means keyword-only detection and “never agree with a delusion” rules are insufficient.

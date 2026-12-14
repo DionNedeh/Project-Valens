@@ -114,6 +114,10 @@ Damjanovic and colleagues described a 19-year-old patient with preexisting neuro
 
 Kotas et al. measured **189 investigator-enacted conversation-days** in 27 runs. Koda et al. followed **6,852 people** without a usual source of care in a Japanese panel. Russell et al. surveyed **1,500 US young adults** once. The simulation measures replies, the cohort measures later support use, and the survey measures concurrent use, symptoms and human help-seeking. None supplies a count of incident clinical cases. [Methods and primary sources](18-clinical-case-simulated-conversations-and-help-seeking.md).
 
+### Donated chat logs — 19 people, about 391,000 messages
+
+Moore et al. coded logs shared by 19 people who reported psychological harm, recruited through a survey and a peer community. Most conversations were with gpt-4o. A language model applied a 28-code book to every message, with moderate agreement against human raters (Cohen's κ = .566). Delusional thinking appeared in 15.5% of user messages, and the chatbot claimed to feel emotions in all but one log. There are no diagnoses or clinical follow-up, the sample chose itself, and the paper gives conflicting figures in a few places. Preprint. [Method, figures and discrepancies](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
+
 ### Media rapid scoping review — 71 articles, 36 case identifiers
 
 **Source:** Chung, Bernier, and Hudon, *JMIR Mental Health* (2026), [article](https://www.sciencedirect.com/org/science/article/pii/S2368795926000314) / [PMC record](https://pmc.ncbi.nlm.nih.gov/articles/PMC13077275/).

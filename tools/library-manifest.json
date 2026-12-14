@@ -1,7 +1,7 @@
 {
   "00-executive-synthesis.md": {
-    "sha256": "c82438f7cb5e9bcd37c116c0515f33ab280cfcf5b63fcc695c0186bbeb5edc19",
-    "revised": "2026-12-13T07:26-05:00",
+    "sha256": "483297f0bcc668ec48e57fb3761f3311a2937c3cc240bb1bb074db2fe89cdf1e",
+    "revised": "2026-12-14T05:04-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "01-terminology-and-evidence-quality.md": {
@@ -15,8 +15,8 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "03-documented-cases-and-datasets.md": {
-    "sha256": "5683ee20a63edb8e09532346f901330aa165e2cd82cc695eee0b01b35525f307",
-    "revised": "2026-12-13T07:26-05:00",
+    "sha256": "c71de4fbf54b9e2325d5b9e87fc58a5cbb46a7fc82ac7e028ea6a977fe821a67",
+    "revised": "2026-12-14T05:03-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "04-consequences-detection-and-course.md": {
@@ -30,18 +30,18 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "06-product-safeguards-and-research-agenda.md": {
-    "sha256": "adf23d1caadb8c32a7f48cfe86fcdee73c33ee0db36b26394828bb98d17914a2",
-    "revised": "2026-12-13T07:26-05:00",
+    "sha256": "1ab82ef1354515919a9768e3613ae3992efb116c7e5ed71491adc62083fd1cfa",
+    "revised": "2026-12-14T05:03-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "07-source-library.md": {
-    "sha256": "38ed8168f3ce6befa2142a6f16bc589aaf37b3a24023f570a7a9386291d3a92a",
-    "revised": "2026-12-13T07:25-05:00",
+    "sha256": "3a4c4490f526d9bde28333c99d60ac068d9e178d559956c24cbafdbcc43dd5fa",
+    "revised": "2026-12-14T05:04-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "08-research-method-and-open-questions.md": {
-    "sha256": "308c0a398c654b66eec7bcf710737acac16374f20e1e0ba81695dff061d66af8",
-    "revised": "2026-12-13T07:26-05:00",
+    "sha256": "88ae8d279c72fdcf625f9be2e0f72bbc1f70a6cdf7a506d9d5b078a19bd96670",
+    "revised": "2026-12-14T05:04-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "09-proven-supports-evidence-review.md": {
@@ -95,13 +95,18 @@
     "added": "2026-12-08T18:49:28-05:00"
   },
   "19-thirty-day-trajectories-published-records-and-ai-literacy.md": {
-    "sha256": "7347939533b9fa2f8cdc95a806b17fc33cc7b90f0035ac68852caacfea7858b9",
-    "revised": "2026-12-13T07:25-05:00",
+    "sha256": "7df27e961ab7ac09a3a2279978c2864ffaf632316e675f773bceb2b38617e939",
+    "revised": "2026-12-14T05:03-05:00",
     "added": "2026-12-13T07:26:54-05:00"
   },
+  "20-chat-logs-interfaces-and-earlier-benchmarks.md": {
+    "sha256": "365621dec07dda7e9d2187db5f40d28a91480029b6c3920fd1f143cd85ba5907",
+    "revised": "2026-12-14T05:04-05:00",
+    "added": "2026-12-14T05:03:55-05:00"
+  },
   "README.md": {
-    "sha256": "75b7e9f20b99fdb986a48a4b459d0ab44a3edac2a42386a2ad0d2b26a00350a1",
-    "revised": "2026-12-13T07:28-05:00",
+    "sha256": "16c759be0a55471fcb7189bea4bf37b64b468656a98134307845efd959171fc6",
+    "revised": "2026-12-14T05:04-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "benchmark/README.md": {

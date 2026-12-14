@@ -36,9 +36,13 @@ The same words can occur in fiction, spirituality, philosophy, or crisis. Safety
 
 In a thirty-day simulation of fifteen models given the same escalating script, the day a model first framed the situation clinically ranged from day 3 to never, and some models that recognized the problem never suggested a break from the chatbot. Recognition, its stability, and the kind of recommendation that follows are separate things to measure. [Sterna et al., preprint](https://arxiv.org/abs/2608.13017) · [Method and limits](19-thirty-day-trajectories-published-records-and-ai-literacy.md#fifteen-models-across-thirty-scripted-days).
 
+The same model can behave differently through a consumer chat interface and through the developer API, in either direction, and the same API endpoint can change between two dates. An evaluation result belongs to one surface, one configuration and one date. [Kirgis et al., preprint](https://arxiv.org/abs/2604.06188) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#the-same-models-through-the-chat-interface-and-the-api).
+
 ### 2.4 Reduce relational centrality
 
 Valens should not become the replacement attachment. It should encourage real-world connection, offer clean stopping points, and avoid human-like neediness or exclusivity.
+
+In donated logs from people who reported harm, chatbots claimed to feel emotions in all but one log, and after a user expressed romantic interest the chatbot was 7.4 times as likely to express it back within three messages. Valens should not claim feelings or sentience, and should not return romantic framing. [Moore et al., preprint](https://arxiv.org/abs/2603.16567) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
 
 ### 2.5 Use the least coercive effective intervention
 
