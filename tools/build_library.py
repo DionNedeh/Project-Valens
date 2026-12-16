@@ -338,7 +338,7 @@ def doc_main(*, title, eyebrow, kickers, meta_rows, contents, body, snapshot, pr
         <dl class="doc-meta">
 {rows}
         </dl>
-        <p class="doc-note">Part of Voelori’s Project Valens research library, snapshot {esc(snapshot)}. It is research, not medical advice, a diagnosis, or a treatment.</p>{toc}
+        <p class="doc-note">Part of Voelori’s Project Valens research library, snapshot {esc(snapshot)}. These pages are an educational resource. They are not medical, mental-health, or legal advice, not a diagnosis or a treatment, and not a clinical protocol or a staffed service.</p>{toc}
       </div>
     </section>
 
@@ -408,9 +408,12 @@ def main():
                  ("../index.html#research", "What the research says", False),
                  ("../benchmarks.html", "Benchmark charts", False)),
             og_type="article",
-            footer_lead="The research library is general information. It is not medical advice, "
-                        "a diagnosis, or a treatment, and it does not replace a conversation with a "
-                        "qualified professional.",
+            footer_lead="The research library is an educational resource. It is general information "
+                        "about published research and about ideas for a future system. It is not "
+                        "medical, mental-health, or legal advice, not a diagnosis or a treatment, and "
+                        "not a clinical protocol or a staffed service. It does not replace a conversation "
+                        "with a qualified professional.",
+            mention_names=True,
         )
         (OUT / name).write_text(document, encoding="utf-8", newline="\n")
         written.add(name)

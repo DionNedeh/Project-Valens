@@ -26,6 +26,24 @@ CRISIS_LINE = ("If you are in immediate danger, contact local emergency services
                '<a href="https://findahelpline.com/">Find A Helpline</a> '
                "lists free, confidential support lines by country.")
 
+# What the site itself does with a reader's input, plus the host's own logging.
+# GitHub documents the IP log at the Pages "Data collection" heading.
+# The hand-written pages (index, grounding game, Follow the Echo) repeat this
+# sentence in their footers; keep those copies in step with this constant.
+PRIVACY_NOTE = (
+    "Nothing you type or select on these pages is saved or sent by this site. "
+    "These pages do not use analytics and do not set their own cookies. "
+    "GitHub Pages, which hosts the site, logs a visitor’s IP address for security. "
+    'GitHub describes that in its <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Pages documentation</a> '
+    'and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.'
+)
+
+# Used on pages that name other companies' products. Plain text, escaped on output.
+NAMES_NOTE = (
+    "Names of other companies and products are used to identify published research. "
+    "Project Valens is not affiliated with them, and a mention is not an endorsement."
+)
+
 # The same policy the hand-written pages carry: only the site's own scripts, stylesheets and
 # images, plus inline icon data. No inline style or script attributes are allowed, so generated
 # markup must use classes (see build_benchmarks.bar_html and build_library's table cells).
@@ -63,11 +81,12 @@ def asset(name, prefix=""):
 
 
 def page(*, title, description, path, main, prefix="", stylesheets=("styles.css",),
-         wordmark_note="A support resource", nav_label="Site", nav=(), og_type="website",
-         footer_lead="This page is general information. It is not medical advice, a diagnosis, "
-                     "or a treatment, and it does not replace a conversation with a qualified "
-                     "professional.",
-         scripts=()):
+         wordmark_note="An educational resource", nav_label="Site", nav=(), og_type="website",
+         footer_lead="Project Valens is an educational resource. This page is general information "
+                     "and a place to reflect. It is not medical, mental-health, or legal advice, "
+                     "not a diagnosis or a treatment, and not a crisis line, a clinic, or a staffed "
+                     "service. It does not replace a conversation with a qualified professional.",
+         mention_names=False, scripts=()):
     """A full HTML page in the site's shell.
 
     path is the page's URL path under SITE_URL, used for the canonical link (None: no
@@ -87,6 +106,7 @@ def page(*, title, description, path, main, prefix="", stylesheets=("styles.css"
         url = SITE_URL + path
         place = (f'\n  <link rel="canonical" href="{url}">'
                  f'\n  <meta property="og:url" content="{url}">')
+    names_html = f"\n      <p>{esc(NAMES_NOTE)}</p>" if mention_names else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -126,6 +146,7 @@ def page(*, title, description, path, main, prefix="", stylesheets=("styles.css"
     <div class="wrap narrow">
       <p class="footer-name">Project Valens</p>
       <p>{esc(footer_lead)}</p>
+      <p>{PRIVACY_NOTE}</p>{names_html}
       <p class="footer-quiet">{CRISIS_LINE}</p>
     </div>
   </footer>{script_tags}

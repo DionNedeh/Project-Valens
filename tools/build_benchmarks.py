@@ -312,8 +312,10 @@ def main():
         nav=(("index.html", "Support page", False),
              ("index.html#research", "What the research says", False),
              ("library/index.html", "Research library", False)),
-        footer_lead="These charts report results inside published tests. They are not rates of "
-                    "harm in ordinary use, not psychosis rates, and not medical advice.",
+        footer_lead="These charts are an educational comparison of results inside published tests. "
+                    "They are not rates of harm in ordinary use, not psychosis rates, and not medical "
+                    "or mental-health advice.",
+        mention_names=True,
     )
     OUT.write_text(document, encoding="utf-8", newline="\n")
     print(f"Wrote {OUT.name}")

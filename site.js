@@ -147,7 +147,7 @@
     if (counts.yes <= 2) {
       return "You marked yes to some of these. That is not a diagnosis, and it does not mean something is wrong with you. It can be a reason to slow the conversations down and to talk with someone who knows you outside a chat window. The support section has a few plain ways to do that.";
     }
-    return "You marked yes to several of these. This is still not a diagnosis. It is a sign that you deserve a real conversation with a person — someone you trust, or a doctor or mental-health professional — and that a break from AI may be worth trying. Those ideas are in the support section above.";
+    return "You marked yes to several of these. This is still not a diagnosis, and it is not a screening result. It can be a reason to talk with a person — someone you trust, or a doctor or mental-health professional — and to consider a break from AI. Those ideas are in the support section above. This page cannot tell you what is happening.";
   }
 
   function showResult() {
