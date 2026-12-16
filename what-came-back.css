@@ -218,16 +218,21 @@ button.chip.is-open[data-mark="sure"] {
   color: var(--sage-900);
   font-weight: 600;
   cursor: pointer;
+  list-style: none;
 }
 
 #as-text summary::-webkit-details-marker { display: none; }
 
 #as-text summary::before {
   content: "+";
+  content: "+" / "";
   font: 1.15rem / 1 monospace;
 }
 
-#as-text[open] summary::before { content: "−"; }
+#as-text[open] summary::before {
+  content: "−";
+  content: "−" / "";
+}
 
 .plain-item + .plain-item {
   margin-top: 0.9rem;
@@ -253,7 +258,15 @@ button.chip.is-open[data-mark="sure"] {
   padding-top: 0.4rem;
 }
 
-#follow h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); }
+#follow h2 {
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  scroll-margin-top: 1.25rem;
+}
+
+#follow-title:focus {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
 
 #follow h3 { margin-top: 1.5rem; font-size: 1.35rem; }
 
@@ -290,18 +303,36 @@ body.is-ready #follow.is-held { display: none; }
   .exchange,
   .speech,
   button.chip,
+  button.chip:hover,
+  button.chip:focus-visible,
+  button.chip.is-open[data-mark="said"],
+  button.chip.is-open[data-mark="added"],
+  button.chip.is-open[data-mark="sure"],
   .sample,
+  .legend [data-mark="said"] .sample,
+  .legend [data-mark="added"] .sample,
+  .legend [data-mark="sure"] .sample,
   #live,
   mark {
-    border: 1px solid ButtonText;
-    box-shadow: none;
-    forced-color-adjust: none;
     background: Canvas;
     color: CanvasText;
+    border: 1px solid ButtonText;
+    box-shadow: none;
   }
 
-  button.chip.is-open {
-    outline: 2px solid Highlight;
+  button.chip.is-open[data-mark="said"],
+  button.chip.is-open[data-mark="added"],
+  button.chip.is-open[data-mark="sure"] {
+    border-width: 3px;
+  }
+
+  button.chip:focus-visible,
+  button.chip.is-open[data-mark="said"]:focus-visible,
+  button.chip.is-open[data-mark="added"]:focus-visible,
+  button.chip.is-open[data-mark="sure"]:focus-visible,
+  #follow-title:focus {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
   }
 }
 

@@ -69,7 +69,7 @@
     const already = !follow.classList.contains("is-held");
     follow.classList.remove("is-held");
     follow.classList.add("is-open");
-    if (moveFocus && !already) followTitle.focus();
+    if (moveFocus && !already) followTitle.focus({ focusVisible: true });
   }
 
   function markOpen(button) {
@@ -124,7 +124,7 @@
     follow.classList.remove("is-open");
     announce(opening);
     renderProgress();
-    buttons[0].focus();
+    buttons[0].focus({ focusVisible: true });
   });
 
   let printState = null;
