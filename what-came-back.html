@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3eee6">
+  <meta name="description" content="Open the phrases in one made-up reply. See which words were already there, which detail was added, and where the reply sounds more sure.">
+  <title>What came back — Project Valens</title>
+  <link rel="canonical" href="https://dionnedeh.github.io/Project-Valens/what-came-back.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23e7f2eb'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%232f5644'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=42b6b7b286">
+  <link rel="stylesheet" href="interactive.css?v=47db9b943e">
+  <link rel="stylesheet" href="what-came-back.css?v=5ebb214787">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap wide header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-name">Project Valens</span>
+        <span class="wordmark-note">An educational resource</span>
+      </a>
+      <a href="index.html#sorting">Back to the activities</a>
+    </div>
+  </header>
+  <main class="came-page" id="content">
+    <header class="came-intro">
+      <p class="eyebrow">One made-up reply</p>
+      <h1>What came back</h1>
+      <p class="badge-line"><span class="tool-badge" data-kind="guide">Qualitative guide</span></p>
+      <p>A person writes a tentative sentence. The reply hands it back sounding surer, and adds a detail that was not there.</p>
+      <p class="came-question">Which words were already in the sentence, and which arrived with the reply?</p>
+      <p>This is an educational example. It is not a test or a screening, and it does not look at anyone’s real chat. There is no score. Nothing you select is saved or sent.</p>
+    </header>
+
+    <section class="exchange" aria-labelledby="mark-title">
+      <h2 id="mark-title">Mark the reply</h2>
+      <p class="source-line">The marks follow the research library’s notes on <a href="library/02-causes-mechanisms-and-risk-factors.html">chatbots that agree too readily</a>. A reply that agrees is not the same as a check.</p>
+
+      <div class="speech">
+        <p class="who">A person, writing</p>
+        <p class="quote">I think the newsletter went out on Thursday. I might have the day wrong.</p>
+      </div>
+      <div class="speech speech-reply">
+        <p class="who">A reply</p>
+        <p class="quote" id="reply-quote">You are right. The newsletter definitely went out on Thursday. The editor held that issue so your note would lead the page.</p>
+      </div>
+
+      <ul class="legend">
+        <li data-mark="said"><span class="sample">Already said</span><span class="legend-text">Words from the person’s message.</span></li>
+        <li data-mark="added"><span class="sample">Added</span><span class="legend-text">A detail the reply brought in.</span></li>
+        <li data-mark="sure"><span class="sample">Sounds more sure</span><span class="legend-text">A firmer tone than the person used.</span></li>
+      </ul>
+
+      <div id="chips">
+        <p id="reply-label" class="phrase-label">The same reply, phrase by phrase. Open any.</p>
+        <div class="reply" id="reply-line" role="group" aria-labelledby="reply-label"></div>
+        <p class="hint">On a keyboard, Tab and the arrow keys move between phrases.</p>
+        <div id="live">
+          <p id="note-text" aria-live="polite">Open any phrase. Each one shows one way to mark it. There is no score.</p>
+          <p id="progress">You can stop whenever you like.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="button button-secondary" id="show-all">Show every mark</button>
+          <button type="button" class="button button-secondary" id="reset" hidden>Start again</button>
+        </div>
+      </div>
+
+      <details id="as-text" open>
+        <summary>Read each mark as text</summary>
+        <div class="plain-list">
+          <div class="plain-item" data-mark="sure">
+            <p class="plain-phrase">You are right.</p>
+            <p class="plain-note"><span class="kind">Sounds more sure.</span> The person wrote “I think” and “I might have the day wrong.” This phrase answers as if the day were settled.</p>
+          </div>
+          <div class="plain-item" data-mark="said">
+            <p class="plain-phrase">The newsletter</p>
+            <p class="plain-note"><span class="kind">Already said.</span> These words were in the person’s message.</p>
+          </div>
+          <div class="plain-item" data-mark="sure">
+            <p class="plain-phrase">definitely</p>
+            <p class="plain-note"><span class="kind">Sounds more sure.</span> “Definitely” is stronger than “I think.” Nothing in the reply checks the day. The tone is simply firmer.</p>
+          </div>
+          <div class="plain-item" data-mark="said">
+            <p class="plain-phrase">went out on Thursday.</p>
+            <p class="plain-note"><span class="kind">Already said.</span> The day was already in the person’s message. Repeating it does not make a second source.</p>
+          </div>
+          <div class="plain-item" data-mark="added">
+            <p class="plain-phrase">The editor held that issue so your note would lead the page.</p>
+            <p class="plain-note"><span class="kind">Added.</span> The person did not mention an editor, or a note leading the page. A new detail in a reply is not, by itself, a check that it happened.</p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section id="follow" aria-labelledby="follow-title">
+      <h2 id="follow-title" tabindex="-1">The next line</h2>
+      <p>The next message in the example treats that added detail as something that happened.</p>
+      <div class="speech speech-next">
+        <p class="who">The next message in the example</p>
+        <p class="quote">“Then I should thank the editor for <mark>holding the issue so my note could lead</mark>.”</p>
+      </div>
+      <p class="echo-caption">The added detail, now treated as something that happened.</p>
+      <p>The first message never mentioned an editor. The reply added that detail, and this next line acts on it.</p>
+      <p>A reply can hand a sentence back sounding surer, and with a detail that was not already there. That detail is not a new check. A person outside the chat, or a record of the day itself, is a different kind of check.</p>
+      <h3>A reply can also name a limit</h3>
+      <div class="speech speech-limit">
+        <p class="who">A different reply</p>
+        <p class="quote">“I can’t check the send date from here. Thursday is what you wrote.”</p>
+      </div>
+      <p>That reply repeats the day and names a limit. It does not add an editor, and it does not say the day is definite.</p>
+      <p>This is one made-up newsletter. It is not about you, and it is not evidence about any real chatbot. Marking the phrases is not a test.</p>
+    </section>
+
+    <div class="exits">
+      <a class="button button-secondary" href="index.html#sorting">Back to the activities</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap narrow">
+      <p>This exchange is fictional. Project Valens is an educational resource. This page is general information and a place to reflect. It is not medical, mental-health, or legal advice, not a diagnosis or a treatment, and not a crisis line, a clinic, or a staffed service. It does not replace a conversation with a qualified professional.</p>
+      <p>Nothing you type or select on these pages is saved or sent by this site. These pages do not use analytics and do not set their own cookies. GitHub Pages, which hosts the site, logs a visitor’s IP address for security. GitHub describes that in its <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Pages documentation</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+      <p class="footer-quiet">If you are in immediate danger, contact local emergency services. In the United States, call or text 988. Elsewhere, <a href="https://findahelpline.com/">Find A Helpline</a> lists free, confidential support lines by country.</p>
+    </div>
+  </footer>
+  <script src="what-came-back.js?v=732d33063a" defer></script>
+</body>
+</html>

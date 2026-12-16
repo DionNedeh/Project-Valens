@@ -15,6 +15,7 @@ The site is static and served by GitHub Pages from the root of the `main` branch
 - `grounding-game.html`, `grounding-game.css`, `grounding-game.js` — the separate five-senses noticing game (hand-written; it uses `styles.css` plus its own rules)
 - `story-game.js`, `story-game.css` — the support page’s short story, *The same week, twice*, with its pixel-art room (hand-written)
 - `follow-the-echo.html`, `follow-the-echo.css`, `follow-the-echo.js`, `echo-garden.webp` — the source-tracing activity and its garden illustration
+- `what-came-back.html`, `what-came-back.css`, `what-came-back.js` — the phrase-marking activity, What came back
 - `interactive.js`, `interactive.css` — the small explanatory tools on the support page and the benchmark page, their badges, and the pause button for the drifting shapes (hand-written; see [The explanatory tools](#the-explanatory-tools))
 - `library/` — the research library as web pages, one per document (generated)
 - `404.html` — the not-found page (generated)
@@ -83,6 +84,10 @@ There is no score. Whichever way a card is sorted, it shows one way to see it, a
 ### Follow the Echo
 
 The sorting section also links to [Follow the Echo](follow-the-echo.html), a separate one-minute activity about tracing agreement to its source. Three fictional messages lead to one memory. A fourth card shows a current notice that independently confirms the time. Readers can trace the cards in any order or open the whole trail at once. Native disclosures keep the complete story readable without JavaScript. The garden artwork is an original generated illustration served locally.
+
+### What came back
+
+The sorting section also links to [What came back](what-came-back.html), a separate one-minute activity about a single made-up reply. A person writes that a newsletter may have gone out on Thursday, and that they might have the day wrong. The reply answers as if the day were settled, repeats words from the message, and adds a detail about an editor. Opening a phrase shows one way to mark it: already said, added, or sounding more sure. When every phrase is open, the next message in the example treats the added detail as something that happened. A second, shorter reply names a limit instead. There is no score. The exchange is written out in full for anyone not using the buttons. Nothing a reader selects is saved or sent.
 
 ### A short story: the same week, twice
 

@@ -47,7 +47,8 @@ SPECIAL = {
 HIDDEN_KICKERS = {"Voelori Internal Initiative"}
 
 # Pages whose links into the library are listed on each library page as "Cited on this site".
-CITING_PAGES = {"index.html": "Support page", "benchmarks.html": "Benchmark charts"}
+CITING_PAGES = {"index.html": "Support page", "benchmarks.html": "Benchmark charts",
+                "what-came-back.html": "What came back"}
 
 # Header fields that carry a document's own research date, in order of preference.
 DATE_FIELDS = ("Project Valens research update", "Research snapshot")
