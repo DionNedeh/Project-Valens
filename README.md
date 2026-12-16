@@ -1,6 +1,6 @@
 # Project Valens
 
-Project Valens is a browser page for people who worry that time with a chatbot may be feeding distorted beliefs or distress sometimes called AI psychosis. It is a written support resource, not a staffed phone or chat, not a crisis lifeline, and not a clinic. No one is waiting on the other end. The page is pre-written so a reader knows what they will find.
+Project Valens is an educational browser page for people who worry that time with a chatbot may be feeding distorted beliefs or distress sometimes called AI psychosis. It is written in advance. It is not a staffed phone or chat, not a crisis lifeline, not a clinic, and not medical, mental-health, or legal advice. No one is waiting on the other end. The page is pre-written so a reader knows what they will find.
 
 The live page is [https://dionnedeh.github.io/Project-Valens/](https://dionnedeh.github.io/Project-Valens/).
 
@@ -30,9 +30,9 @@ Every line a character says in the story and the games is written in advance. No
 
 ### Opening
 
-The opening identifies Valens as a written guide and links directly to support, a quiet pause, immediate-danger guidance, the supporter guide, and a short educational example. On phones, “All sections” opens a native list of the same destinations available in the desktop header. These routes work without JavaScript.
+The opening identifies Valens as an educational page, written in advance, and says it is not a clinic, a crisis line, a staffed service, or medical, mental-health, or legal advice. It links directly to support, a quiet pause, immediate-danger guidance, the supporter guide, and a short educational example. On phones, “All sections” opens a native list of the same destinations available in the desktop header. These routes work without JavaScript.
 
-Beside the opening, a small card points to The Butterfly Garden, a self-care app from the same Voelori family. The same card appears again after the pause activities. Both open the app’s site in a new tab.
+Beside the opening, a small card points to The Butterfly Garden, a separate project from the same Voelori family. The card says it is not a clinic and that this page is not recommending it as treatment. The same card appears again after the pause activities. Both open the app’s site in a new tab.
 
 The soft shapes beside the opening drift slowly. A “Pause motion” button under them stops the drift (WCAG 2.2.2), and the drift also pauses while the shapes are off screen. The drift starts only once the script runs, so it never moves without a way to stop it; without JavaScript, and with reduced motion, the shapes stay still and there is no button. The grounding game has the same button in its header, after the link back.
 
@@ -68,7 +68,7 @@ The written breath count and all seven reflection questions can be read without 
 
 A short note was added on sleep and stepping away: night-long chats can push sleep aside, a chatbot will not end the conversation, and pausing until morning is an option rather than a cure.
 
-The private self-check still begins with the original four yes-or-no questions. Three early-warning questions were added, about sleep, a sense of mission or a hidden message, and secrecy or pulling away. Answers stay in the browser tab. The reflection is still not a diagnosis. The original wording of the reflection is unchanged.
+The private self-check still begins with the original four yes-or-no questions. Three early-warning questions were added, about sleep, a sense of mission or a hidden message, and secrecy or pulling away. Answers stay in the browser tab. The questions are labeled as an educational prompt, not a screening test, an assessment, or a diagnosis. The reflection says it only counts marked questions and cannot tell the reader what is happening. The reply shown after several “yes” answers says the same, and points to a person rather than stating a result.
 
 The section ends with a link to the separate five-senses noticing game. A written prompt is available before the game initializes. Finishing or stopping gives the reader a primary link back to the support section, with replay as an option. Restarting or leaving the page clears the optional memory text.
 
@@ -112,7 +112,7 @@ Dated marks from Voelori’s work on Project Valens, written day, month, year. E
 
 ### Footer
 
-The page is general information and a place to reflect. It is not medical advice, a diagnosis, or a treatment, and it does not replace a conversation with a qualified professional. If you are in immediate danger, contact local emergency services. In the United States, call or text 988. Elsewhere, [Find A Helpline](https://findahelpline.com/) lists free, confidential support lines by country. Every page on the site ends with the same safety line.
+Project Valens is an educational resource. The page is general information and a place to reflect. It is not medical, mental-health, or legal advice, not a diagnosis or a treatment, and not a crisis line, a clinic, or a staffed service. It does not replace a conversation with a qualified professional. A second paragraph says the site does not save or send what a reader types or selects, does not use analytics, and does not set its own cookies, and that GitHub Pages logs a visitor’s IP address for security, with links to GitHub’s Pages documentation and privacy statement. On this page, and on the benchmark and library pages, a further line says product names identify published research and are not an affiliation or an endorsement. If you are in immediate danger, contact local emergency services. In the United States, call or text 988. Elsewhere, [Find A Helpline](https://findahelpline.com/) lists free, confidential support lines by country. Every page ends with that safety line. The grounding game and Follow the Echo repeat the educational notice and the privacy paragraph in their own footers.
 
 ## Published benchmark rates
 
@@ -149,7 +149,7 @@ The drifting shapes on the support page and in the grounding game can be paused 
 
 ## Safety boundary
 
-This page does not diagnose, treat, prevent, or reverse psychosis. It does not claim that Project Valens can do those things. It does not give medication advice. The supports it describes are ways to reach other people, protect sleep, and look toward established care. Anyone in immediate danger should contact local emergency services. In the United States, call or text 988; elsewhere, Find A Helpline lists support lines by country.
+This page is an educational resource. It does not diagnose, treat, prevent, or reverse psychosis. It does not claim that Project Valens can do those things. It does not give medication, mental-health, or legal advice, and it is not a crisis line, a clinic, or a staffed service. The supports it describes are ways to reach other people, protect sleep, and look toward established care. Anyone in immediate danger should contact local emergency services. In the United States, call or text 988; elsewhere, Find A Helpline lists support lines by country.
 
 ## The research library
 
@@ -173,7 +173,7 @@ Each page shows the document’s own dates from its header (snapshot, research u
 
 Four of the research documents (the library index and documents 10 to 12) open with an internal “Voelori Internal Initiative” line. The pages leave it out; the documents themselves are unchanged.
 
-The library is evidence-first. It is not a clinical protocol, a diagnosis, or a medical device specification. The page summarizes it; where the two differ, the library document is the fuller account. The library’s own framing is that “AI psychosis” is useful public shorthand, not a recognized diagnosis, and that a chatbot is usually one factor among others rather than a sole cause.
+The library is an educational record of the research. It is evidence-first. It is not a clinical protocol, a diagnosis, a medical device specification, legal advice, or a service this website provides. Each library page says that at the top and again in the footer. The support page summarizes it; where the two differ, the library document is the fuller account. The library’s own framing is that “AI psychosis” is useful public shorthand, not a recognized diagnosis, and that a chatbot is usually one factor among others rather than a sole cause.
 
 ## Building the site
 
@@ -193,7 +193,7 @@ It needs Python 3.10 or later and the pinned dependency in `tools/requirements.t
 
 It exits with an error listing anything that fails. Running it twice changes nothing.
 
-`tools/library-manifest.json` records each document’s “Last revised” time, taken from the file the first time it is built and updated only when the document’s content changes, so a fresh clone keeps the original times. A document’s “added to this site” time is the commit that first added it, or, for a document not yet committed, its first build. `tools/sitekit.py` holds the shared page shell and safety line for generated pages. `library/library.css` is edited by hand.
+`tools/library-manifest.json` records each document’s “Last revised” time, taken from the file the first time it is built and updated only when the document’s content changes, so a fresh clone keeps the original times. A document’s “added to this site” time is the commit that first added it, or, for a document not yet committed, its first build. `tools/sitekit.py` holds the shared page shell, the educational footer, the privacy paragraph, and the safety line for generated pages. The hand-written pages repeat the privacy paragraph so it cannot drift from that file. `library/library.css` is edited by hand.
 
 ### The site check on pull requests
 
