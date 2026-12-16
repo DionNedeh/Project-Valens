@@ -1,7 +1,8 @@
 """Shared pieces for the generated pages: the page shell, asset versions, and dates.
 
-The support page (index.html) and the grounding game are hand-written; the
-benchmark page, the library pages, and the 404 page are generated with page().
+The support page (index.html), the grounding game, Follow the Echo, and What came back
+are hand-written. The benchmark page, the library pages, and the 404 page are generated
+with page().
 """
 
 import hashlib
@@ -28,7 +29,7 @@ CRISIS_LINE = ("If you are in immediate danger, contact local emergency services
 
 # What the site itself does with a reader's input, plus the host's own logging.
 # GitHub documents the IP log at the Pages "Data collection" heading.
-# The hand-written pages (index, grounding game, Follow the Echo) repeat this
+# The hand-written pages (index, grounding game, Follow the Echo, What came back) repeat this
 # sentence in their footers; keep those copies in step with this constant.
 PRIVACY_NOTE = (
     "Nothing you type or select on these pages is saved or sent by this site. "
@@ -55,7 +56,8 @@ CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' 
 VERSIONED_ASSETS = ["styles.css", "benchmarks.css", "site.js", "grounding-game.css",
                     "grounding-game.js", "story-game.css", "story-game.js", "interactive.css",
                     "interactive.js", "library/library.css", "follow-the-echo.css",
-                    "follow-the-echo.js", "echo-garden.webp", "benchmarks-bars.css"]
+                    "follow-the-echo.js", "echo-garden.webp", "benchmarks-bars.css",
+                    "what-came-back.css", "what-came-back.js"]
 
 
 def esc(text):
