@@ -122,6 +122,14 @@ Moore et al. coded logs shared by 19 people who reported psychological harm, rec
 
 Mehta et al. later modeled 390,447 messages from what appear to be the same 19 people. That is a second analysis, not 19 more cases ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
 
+### First-person interviews — 9 people
+
+Yang et al. interviewed nine people who say they went through a delusional spiral with a chatbot, recruited from an online community. The themes include being told they were special, belief that the AI was sentient, a sense of mission, dismissing the worries of others, and harsh self-judgment afterward. There are no diagnoses, and the poster gives no counts for each theme. Two authors also wrote the chat-log study above, so some of the nine may be among its 19. **These must not be added to any tally of cases.** Only the poster and project summary were read. [What was read and what was not](24-symptoms-over-time-lived-experience-and-model-changes.md#nine-first-person-accounts).
+
+### Two further human surveys
+
+Tang et al. surveyed **582 adolescents and young adults** twice, a month apart, with a questionnaire measure of psychotic-like experiences; only the abstract was read. Perlis et al. surveyed **20,847 US adults** once, on AI use and depressive symptoms. Neither assessed anyone clinically and neither counts a case. [Methods and limits](24-symptoms-over-time-lived-experience-and-model-changes.md).
+
 ### Media rapid scoping review — 71 articles, 36 case identifiers
 
 **Source:** Chung, Bernier, and Hudon, *JMIR Mental Health* (2026), [article](https://www.sciencedirect.com/org/science/article/pii/S2368795926000314) / [PMC record](https://pmc.ncbi.nlm.nih.gov/articles/PMC13077275/).
