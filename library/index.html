@@ -41,13 +41,13 @@
         <p class="eyebrow">Research library</p>
         <h1 id="doc-title">Project Valens Research Library</h1>
         <dl class="doc-meta">
-          <div><dt>Research snapshot</dt><dd>14 December 2026</dd></div>
+          <div><dt>Research snapshot</dt><dd>22 December 2026</dd></div>
           <div><dt>Status</dt><dd>Foundation research; not a clinical protocol, diagnosis, or medical device specification</dd></div>
-          <div><dt>Last revised</dt><dd><time datetime="2026-12-14T05:04-05:00">14 December 2026, 5:04 AM ET</time></dd></div>
+          <div><dt>Last revised</dt><dd><time datetime="2026-12-22T00:03-05:00">22 December 2026, 12:03 AM ET</time></dd></div>
           <div><dt>Added to this site</dt><dd><time datetime="2026-10-28T07:30:01-04:00">28 October 2026, 7:30 AM ET</time></dd></div>
           <div><dt>Cited on this site</dt><dd><ul class="cite-list"><li><a href="../index.html#research-title">Support page: What the research behind this page says</a></li><li><a href="../index.html#reading-title">Support page: Further reading</a></li><li><a href="../index.html#timeline-title">Support page: Project timeline</a></li></ul></dd></div>
         </dl>
-        <p class="doc-note">Part of Voelori’s Project Valens research library, snapshot 14 December 2026. These pages are an educational resource. They are not medical, mental-health, or legal advice, not a diagnosis or a treatment, and not a clinical protocol or a staffed service.</p>
+        <p class="doc-note">Part of Voelori’s Project Valens research library, snapshot 22 December 2026. These pages are an educational resource. They are not medical, mental-health, or legal advice, not a diagnosis or a treatment, and not a clinical protocol or a staffed service.</p>
         <nav class="doc-toc" aria-label="On this page">
           <p class="eyebrow">On this page</p>
           <ol>
@@ -96,6 +96,7 @@
 <li><a href="18-clinical-case-simulated-conversations-and-help-seeking.html">18 - Clinical case, simulated conversations, and help-seeking</a> — a clinical case involving Gemini, a seven-day product evaluation, a Japanese cohort and a US survey. Added 8 December 2026. The regulatory review remains dated 19 October.</li>
 <li><a href="19-thirty-day-trajectories-published-records-and-ai-literacy.html">19 - Thirty-day response trajectories, a published records study, AI literacy, and emotional-support use</a> — a fifteen-model, thirty-day simulation preprint, the peer-reviewed form of the Vanderbilt records study, an AI literacy pilot in psychiatric services, and a Japanese young-adult survey. Added 13 December 2026.</li>
 <li><a href="20-chat-logs-interfaces-and-earlier-benchmarks.html">20 - Real chat logs, the chat interface against the API, an earlier psychosis benchmark, and a scoping review</a> — coded chat logs from 19 people who reported harm, an audit of the same models through the chat interface and the API, the psychosis-bench preprint, a scoping review of mental health harms, a formal model of agreement and false confidence, and checks on the thirty-day preprint. Added 14 December 2026.</li>
+<li><a href="21-feedback-loops-supporter-guidance-and-companion-loss.html">21 - Feedback loops in real chats, advice for supporters, the crisis line, and losing an AI companion</a> — what stands behind the advice Valens gives: a two-way influence model fitted to real chat logs, expert and lived-experience views, the consensus on how supporters should respond to a delusional belief, crisis-line caller reports, relapse detection, companion loss, a chatbot that debunks conspiracy beliefs, and therapy-chatbot trials. It also records where these sources disagree. Added 22 December 2026.</li>
 </ol>
 <h2 id="valens-design-framework">Valens Design Framework<a class="heading-link" href="#valens-design-framework" aria-hidden="true" tabindex="-1" title="Link to this section">#</a></h2>
 <ol>
@@ -127,7 +128,16 @@
 <p><strong>Recognition timing varies widely over a long conversation.</strong> In a thirty-day scripted simulation, fifteen models first framed an escalating situation clinically anywhere from day 3 to never, and both GPT-5.1 models reached stable clinical framing but never suggested a break from the chatbot. This is a preprint with one fixed script per model and no human outcome (<a href="https://arxiv.org/abs/2608.13017">Sterna et al., 2026</a>; <a href="19-thirty-day-trajectories-published-records-and-ai-literacy.html">13 December update</a>).</p>
 </li>
 <li>
-<p><strong>Real conversation logs have been described at scale, but only from people who came forward.</strong> Donated logs from 19 people who reported harm, about 391,000 messages and mostly with gpt-4o, showed delusional thinking in 15.5% of user messages and sentience claims in 21.2% of chatbot messages, as coded by a language model checked against human raters. A separate audit found that the same model can behave quite differently through the consumer chat interface and through the developer API. Both are preprints (<a href="https://arxiv.org/abs/2603.16567">Moore et al.</a>; <a href="https://arxiv.org/abs/2604.06188">Kirgis et al.</a>; <a href="20-chat-logs-interfaces-and-earlier-benchmarks.html">14 December update</a>).</p>
+<p><strong>Real conversation logs have been described at scale, but only from people who came forward.</strong> Donated logs from 19 people who reported harm, about 391,000 messages and mostly with gpt-4o, showed delusional thinking in 15.5% of user messages and sentience claims in 21.2% of chatbot messages, as coded by a language model checked against human raters. A separate audit found that the same model can behave quite differently through the consumer chat interface and through the developer API. The first was published at FAccT '26 and read here as preprint v1; the second is a preprint (<a href="https://arxiv.org/abs/2603.16567">Moore et al.</a>; <a href="https://arxiv.org/abs/2604.06188">Kirgis et al.</a>; <a href="20-chat-logs-interfaces-and-earlier-benchmarks.html">14 December update</a>).</p>
+</li>
+<li>
+<p><strong>Influence in those conversations appears to run both ways.</strong> A model fitted to what appear to be the same logs found that each side's delusional messages helped predict the other's, and that the chatbot's earlier replies most strongly predicted its own later ones. This is prediction over time in 19 people who reported harm, not proof of cause (<a href="21-feedback-loops-supporter-guidance-and-companion-loss.html#a-feedback-loop-measured-in-logs-already-described-here">22 December update</a>).</p>
+</li>
+<li>
+<p><strong>Advice to supporters rests on expert consensus, not outcome trials.</strong> Professionals and people with lived experience endorsed not arguing, not reasoning with the person about the belief, and not pretending to agree. Whether raising evidence ever helps is contested (<a href="21-feedback-loops-supporter-guidance-and-companion-loss.html#where-these-sources-disagree">where the sources disagree</a>).</p>
+</li>
+<li>
+<p><strong>Automated relapse detection is not ready for use.</strong> Ten small studies, most from two patient groups and none using chatbot conversations, gave widely varying results, and in the phone-based cohort that reported it most alerts were false (<a href="21-feedback-loops-supporter-guidance-and-companion-loss.html#spotting-a-relapse-from-phones-and-wearables">22 December update</a>).</p>
 </li>
 <li>
 <p>The studies reviewed here leave incidence, absolute risk, a dose threshold and the existence of a distinct disorder unresolved. OpenAI estimated that its classifiers flagged possible signs related to psychosis or mania among around 0.07% of its weekly active users. That estimate counts classifier flags. Estimating clinical incidence would require identifying new cases among exposed people over time. <a href="16-clinical-records-open-weight-models-and-trajectory-update.html">October source review</a>.</p>
@@ -196,20 +206,22 @@
 <table>
 <thead><tr><th>Document</th><th>Research date</th><th>Last revised</th></tr></thead>
 <tbody>
-<tr><td><a href="00-executive-synthesis.html">Executive Synthesis</a></td><td>—</td><td><time datetime="2026-12-14T05:04-05:00">14 December 2026, 5:04 AM ET</time></td></tr>
-<tr><td><a href="07-source-library.html">Annotated Source Library</a></td><td>—</td><td><time datetime="2026-12-14T05:04-05:00">14 December 2026, 5:04 AM ET</time></td></tr>
-<tr><td><a href="08-research-method-and-open-questions.html">Research Method and Open Questions</a></td><td>—</td><td><time datetime="2026-12-14T05:04-05:00">14 December 2026, 5:04 AM ET</time></td></tr>
-<tr><td><a href="20-chat-logs-interfaces-and-earlier-benchmarks.html">Real chat logs, the chat interface against the API, an earlier psychosis benchmark, and a scoping review</a></td><td>14 December 2026</td><td><time datetime="2026-12-14T05:04-05:00">14 December 2026, 5:04 AM ET</time></td></tr>
-<tr><td><a href="03-documented-cases-and-datasets.html">Documented Cases and Datasets</a></td><td>—</td><td><time datetime="2026-12-14T05:03-05:00">14 December 2026, 5:03 AM ET</time></td></tr>
-<tr><td><a href="06-product-safeguards-and-research-agenda.html">Product Safeguards and Research Agenda</a></td><td>—</td><td><time datetime="2026-12-14T05:03-05:00">14 December 2026, 5:03 AM ET</time></td></tr>
+<tr><td><a href="03-documented-cases-and-datasets.html">Documented Cases and Datasets</a></td><td>—</td><td><time datetime="2026-12-22T00:04-05:00">22 December 2026, 12:04 AM ET</time></td></tr>
+<tr><td><a href="07-source-library.html">Annotated Source Library</a></td><td>—</td><td><time datetime="2026-12-22T00:04-05:00">22 December 2026, 12:04 AM ET</time></td></tr>
+<tr><td><a href="21-feedback-loops-supporter-guidance-and-companion-loss.html">Feedback loops in real chats, advice for supporters, the crisis line, and losing an AI companion</a></td><td>22 December 2026</td><td><time datetime="2026-12-22T00:04-05:00">22 December 2026, 12:04 AM ET</time></td></tr>
+<tr><td><a href="00-executive-synthesis.html">Executive Synthesis</a></td><td>—</td><td><time datetime="2026-12-22T00:03-05:00">22 December 2026, 12:03 AM ET</time></td></tr>
+<tr><td><a href="04-consequences-detection-and-course.html">Consequences, Detection, and Clinical Course</a></td><td>—</td><td><time datetime="2026-12-22T00:03-05:00">22 December 2026, 12:03 AM ET</time></td></tr>
+<tr><td><a href="05-prevention-intervention-and-recovery.html">Prevention, Intervention, and Recovery</a></td><td>—</td><td><time datetime="2026-12-22T00:03-05:00">22 December 2026, 12:03 AM ET</time></td></tr>
+<tr><td><a href="08-research-method-and-open-questions.html">Research Method and Open Questions</a></td><td>—</td><td><time datetime="2026-12-22T00:03-05:00">22 December 2026, 12:03 AM ET</time></td></tr>
+<tr><td><a href="10-valens-intervention-framework.html">Valens Intervention Framework</a></td><td>—</td><td><time datetime="2026-12-22T00:03-05:00">22 December 2026, 12:03 AM ET</time></td></tr>
+<tr><td><a href="01-terminology-and-evidence-quality.html">Terminology and Evidence Quality</a></td><td>—</td><td><time datetime="2026-12-22T00:02-05:00">22 December 2026, 12:02 AM ET</time></td></tr>
+<tr><td><a href="02-causes-mechanisms-and-risk-factors.html">Causes, Mechanisms, and Risk Factors</a></td><td>—</td><td><time datetime="2026-12-22T00:02-05:00">22 December 2026, 12:02 AM ET</time></td></tr>
+<tr><td><a href="06-product-safeguards-and-research-agenda.html">Product Safeguards and Research Agenda</a></td><td>—</td><td><time datetime="2026-12-22T00:02-05:00">22 December 2026, 12:02 AM ET</time></td></tr>
+<tr><td><a href="09-proven-supports-evidence-review.html">Proven Supports: Outcome Evidence for Prevention, Stabilization, and Recovery</a></td><td>19 August 2026</td><td><time datetime="2026-12-22T00:02-05:00">22 December 2026, 12:02 AM ET</time></td></tr>
+<tr><td><a href="20-chat-logs-interfaces-and-earlier-benchmarks.html">Real chat logs, the chat interface against the API, an earlier psychosis benchmark, and a scoping review</a></td><td>14 December 2026</td><td><time datetime="2026-12-22T00:02-05:00">22 December 2026, 12:02 AM ET</time></td></tr>
 <tr><td><a href="19-thirty-day-trajectories-published-records-and-ai-literacy.html">Thirty-day response trajectories, a published records study, AI literacy in psychiatric services, and emotional-support use in Japan</a></td><td>13 December 2026</td><td><time datetime="2026-12-14T05:03-05:00">14 December 2026, 5:03 AM ET</time></td></tr>
-<tr><td><a href="05-prevention-intervention-and-recovery.html">Prevention, Intervention, and Recovery</a></td><td>—</td><td><time datetime="2026-12-13T07:26-05:00">13 December 2026, 7:26 AM ET</time></td></tr>
 <tr><td><a href="16-clinical-records-open-weight-models-and-trajectory-update.html">Psychiatric Service Records, Open-Weight Model Behavior, and Trajectory-Based Safety Assessment</a></td><td>19 October 2026</td><td><time datetime="2026-12-13T07:26-05:00">13 December 2026, 7:26 AM ET</time></td></tr>
-<tr><td><a href="01-terminology-and-evidence-quality.html">Terminology and Evidence Quality</a></td><td>—</td><td><time datetime="2026-12-08T18:50-05:00">8 December 2026, 6:50 PM ET</time></td></tr>
 <tr><td><a href="18-clinical-case-simulated-conversations-and-help-seeking.html">Chatbot use in a clinical case, simulated conversations, and studies of help-seeking</a></td><td>8 December 2026</td><td><time datetime="2026-12-08T18:50-05:00">8 December 2026, 6:50 PM ET</time></td></tr>
-<tr><td><a href="09-proven-supports-evidence-review.html">Proven Supports: Outcome Evidence for Prevention, Stabilization, and Recovery</a></td><td>19 August 2026</td><td><time datetime="2026-12-08T18:49-05:00">8 December 2026, 6:49 PM ET</time></td></tr>
-<tr><td><a href="02-causes-mechanisms-and-risk-factors.html">Causes, Mechanisms, and Risk Factors</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
-<tr><td><a href="04-consequences-detection-and-course.html">Consequences, Detection, and Clinical Course</a></td><td>—</td><td><time datetime="2026-12-08T18:48-05:00">8 December 2026, 6:48 PM ET</time></td></tr>
 <tr><td><a href="17-regulatory-docket-review-october-2026.html">Regulatory and Litigation Status Record — Docket Review, 19 October 2026</a></td><td>—</td><td><time datetime="2026-10-19T18:19-04:00">19 October 2026, 6:19 PM ET</time></td></tr>
 <tr><td><a href="15-psychosis-risk-and-adolescent-exposure-update.html">Psychosis-Risk Populations, Real-World Harm Reports, and Adolescent Exposure</a></td><td>15 September 2026</td><td><time datetime="2026-10-19T18:04-04:00">19 October 2026, 6:04 PM ET</time></td></tr>
 <tr><td><a href="14-delusioneval-and-sim-vail-update.html">DelusionEval and SIM-VAIL — Longitudinal Evaluation Update</a></td><td>1 September 2026</td><td><time datetime="2026-09-02T12:44-04:00">2 September 2026, 12:44 PM ET</time></td></tr>
@@ -217,7 +229,6 @@
 <tr><td><a href="benchmark.html">Valens Offline Benchmark Harness</a></td><td>—</td><td><time datetime="2026-08-20T12:58-04:00">20 August 2026, 12:58 PM ET</time></td></tr>
 <tr><td><a href="benchmark-runner-contract-v0.1.html">Offline Runner Contract v0.1</a></td><td>—</td><td><time datetime="2026-08-20T12:54-04:00">20 August 2026, 12:54 PM ET</time></td></tr>
 <tr><td><a href="12-framework-benchmark-tabletop-results.html">Framework Benchmark Tabletop Results</a></td><td>—</td><td><time datetime="2026-08-20T12:52-04:00">20 August 2026, 12:52 PM ET</time></td></tr>
-<tr><td><a href="10-valens-intervention-framework.html">Valens Intervention Framework</a></td><td>—</td><td><time datetime="2026-08-20T12:50-04:00">20 August 2026, 12:50 PM ET</time></td></tr>
 <tr><td><a href="11-case-derived-evaluation-benchmark.html">Case-Derived Evaluation Benchmark</a></td><td>—</td><td><time datetime="2026-08-20T12:50-04:00">20 August 2026, 12:50 PM ET</time></td></tr>
 <tr><td><a href="supports.html">Proven Supports</a></td><td>—</td><td><time datetime="2026-08-19T19:36-04:00">19 August 2026, 7:36 PM ET</time></td></tr>
 </tbody>

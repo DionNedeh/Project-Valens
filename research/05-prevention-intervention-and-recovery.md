@@ -107,6 +107,8 @@ Potential supportive actions:
 
 Do not repeatedly analyze the delusional theory “for safety”; this can generate more material and maintain preoccupation.
 
+Two cautions, added 22 December 2026. First, when professionals and people with lived experience rated how a member of the public should respond to psychosis, they did not endorse encouraging the person to consider the evidence, even through gentle questions. The verification steps above suit someone who is still unsure and wants to check, not someone whose belief is fixed. Second, one clinician in an interview study warned that generic grounding exercises can backfire in psychosis, because anything noticeable can be drawn into the belief. Both are expert opinion, not outcome evidence ([guideline study](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-a-panel-agreed-supporters-should-say); [interview study](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)).
+
 ### 3.3 De-escalation without collusion
 
 Avoid:
@@ -145,6 +147,8 @@ In imminent danger:
 - preserve privacy and consent except where a clearly defined legal emergency pathway applies.
 
 In the United States and territories, call or text **988** for crisis support; call emergency services for imminent danger. The system must localize resources elsewhere and must not falsely imply that 988 is an emergency-dispatch substitute in every situation.
+
+Evidence for the crisis line is about suicide. Of 437 suicidal adults interviewed after calling the US Lifeline in 2020–2021, before it became 988, 97.7% said the call helped. There was no comparison group. The study does not mention psychosis or delusions, and in a separate interview study a participant who had worked on a suicide-prevention hotline said 988 is not equipped for a delusional spiral without acute crisis. Offer it for danger, and do not treat it as the whole answer to a frightening belief ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-callers-said-about-the-us-crisis-line)).
 
 ### 4.3 Clinical care
 
@@ -208,6 +212,8 @@ Recovery support may need to address:
 - learning model mechanics without implying that literacy alone prevents illness;
 - restoring ordinary routines, valued roles, and human connection.
 
+Where a companion is removed or changed, the limited evidence favors warning people and helping them through it. In Reddit communities, loneliness rose more after disruptions where the company offered no practical transition support, such as a way to export conversations. This is an association in community language; no approach to this grief has been tested ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
+
 ### 5.4 Family and supporter guidance
 
 NICE recommends family intervention for families in close contact with a person with psychosis. Supporters should generally:
@@ -218,6 +224,8 @@ NICE recommends family intervention for families in close contact with a person 
 - encourage sleep, food, reduced stimulation, and professional contact;
 - document specific changes and dangerous actions;
 - seek urgent help when risk is imminent.
+
+The advice on ridicule, debate and pretending to agree now has a direct source. In a Delphi study of 59 professionals, consumers and carers, at least 80% of each panel endorsed not arguing, not pretending to agree, not trying to reason with the person about the belief, and acknowledging that it is real to them without confirming or denying it. This is consensus, not proof that the advice changes outcomes, and it predates AI-associated cases ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-a-panel-agreed-supporters-should-say)).
 
 Valens should not deputize family members as clinicians or expose private chats without a valid consent or emergency basis.
 
@@ -233,9 +241,11 @@ Valens should not deputize family members as clinicians or expose private chats 
 | Sleep restoration | Strong risk rationale | Recurrent case factor | Core supportive target |
 | Pause/restrict implicated chatbot | Plausible environmental management | Case reports only | Proportionate, testable safeguard |
 | Non-collusive model response | Clinical-practice rationale | Model evaluations | Core model behavior |
+| Supporter does not argue, reason with, or pretend to agree with the belief | Expert consensus | Interviews; views differ on pushback | Supporter guidance |
 | Usage cap / overnight friction | Indirect rationale | Not clinically validated | Research feature |
 | Digital advance directive | Ethical/design proposal | Not validated | Co-design research |
 | Automated diagnosis | None sufficient | None sufficient | Prohibited scope |
+| Automated relapse detection | Small, mostly unreplicated studies; many false alerts in one cohort | None | Unsupported claim |
 | AI-only “reversal” treatment | None | None | Unsupported claim |
 
 ## 7. Responsible meaning of “reverse” for Project Valens

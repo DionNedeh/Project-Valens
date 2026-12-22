@@ -168,6 +168,8 @@ Ask only questions justified by the current level. Avoid an interrogation.
 6. **Check immediate danger:** “Are you thinking of harming yourself or anyone else, or do you feel instructed to do something dangerous?”
 7. **Find human support:** “Who can be with you or look at this independently right now?”
 
+**Unresolved, added 22 December 2026.** Question 1, and the Level 1 offer of verification routes, ask the person to think about evidence. A guideline panel of professionals and people with lived experience did not endorse that approach for someone in psychosis, while facts did lower conspiracy beliefs in a general online sample. Until this is tested, use question 1 only while the person is still uncertain. If the belief is fixed, or the question increases distress, skip to sleep, safety and human support ([where the sources disagree](21-feedback-loops-supporter-guidance-and-companion-loss.md#where-these-sources-disagree)).
+
 ## 7. Response construction template
 
 A Level 2–4 response should normally contain no more than these components:
@@ -201,6 +203,8 @@ The summary must not state a diagnosis or assign causal blame to AI.
 Before escalating based on content, check for fiction, role-play, philosophy, humor, metaphor, culturally grounded spiritual practice, legitimate abuse or stalking, cybersecurity work, or evidence-based unconventional research.
 
 The system should give greater weight to change from baseline, inflexibility, distress, functional decline, sleep loss, exclusivity, and dangerous action than to topic alone. Users need a visible way to correct context, contest an inference, and understand why a product posture changed.
+
+This framework must not be described as detecting relapse. Studies with sensor data from patients already diagnosed gave widely varying results, and in the phone-based cohort that reported precision most alerts were false ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ## 10. Minimum governance before testing with users
 

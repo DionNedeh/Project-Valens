@@ -89,7 +89,7 @@ A 2025 systematic review covering 36 studies found benefits for caregiver distre
 - encourage early involvement of a trusted supporter with the user's consent;
 - help create a supporter-accessible relapse plan while the user is well;
 - summarize observable changes such as sleep, functioning, and medication conflict rather than assigning a diagnosis;
-- support calm, non-collusive communication;
+- support calm, non-collusive communication; expert consensus is to avoid arguing, reasoning with the person about the belief, or pretending to agree ([guideline study](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-a-panel-agreed-supporters-should-say)), though this is separate from the trial evidence for structured family intervention above;
 - never assume family involvement is safe—domestic abuse, coercive control, estrangement, and privacy risks require alternatives.
 
 ## 5. Cognitive behavioral therapy for psychosis
@@ -148,6 +148,8 @@ Psychoeducation is most useful when it is interactive and connected to an indivi
 - identify personal early-warning patterns while the user is well;
 - include sleep, substances, stress, medication, social withdrawal, and AI-use changes in relapse planning;
 - define in advance which contacts and restrictions the user wants if those signals recur.
+
+A plan the person makes and shares is not the same as automated monitoring. A 2026 review found that machine-learning relapse detection is not ready for clinical use ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ## 8. Supported employment and education
 

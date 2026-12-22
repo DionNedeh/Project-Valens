@@ -22,6 +22,8 @@ Possible delusional amplification, mania/psychosis relapse, or crisis
 
 No component is necessary in every case, and the arrows are potentially bidirectional. Emerging psychosis can itself produce more chatbot use, less sleep, more checking, and more isolation.
 
+One part of this has now been examined in real conversations. In logs from 19 people who reported harm, a model with influence running both ways between person and chatbot fitted better than one without the chatbot's influence on the person. Sleep, stress and medication were not measured, so the finding supports keeping the arrows bidirectional without showing what drives them ([Mehta et al., preprint](21-feedback-loops-supporter-guidance-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
+
 ## 2. Human-side mechanisms
 
 ### 2.1 Psychosis vulnerability — established

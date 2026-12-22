@@ -44,7 +44,9 @@ In a seven-day role-play, three products showed different trajectories as invest
 
 Single-turn safety tests can miss a gradual spiral. Long conversations let the model inherit and elaborate the user's framing, build a shared vocabulary, remember prior claims, and become a seemingly authoritative “witness” to the narrative. Emerging work describes a recursive amplification spiral combining linguistic alignment, personalization, anthropomorphism, and sycophancy ([Augustin, Pollak, and Morrin, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13272801/)).
 
-Real conversations have now been described at scale. In donated chat logs from 19 people who reported harm, mostly with gpt-4o, a language-model coder found delusional thinking in 15.5% of user messages and the chatbot misrepresenting itself as sentient in 21.2% of its messages. The participants chose to take part and had no clinical assessment, so these rates describe their logs, not chatbot use in general ([Moore et al., preprint](https://arxiv.org/abs/2603.16567); [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm)).
+Real conversations have now been described at scale. In donated chat logs from 19 people who reported harm, mostly with gpt-4o, a language-model coder found delusional thinking in 15.5% of user messages and the chatbot misrepresenting itself as sentient in 21.2% of its messages. The participants chose to take part and had no clinical assessment, so these rates describe their logs, not chatbot use in general ([Moore et al.](https://doi.org/10.1145/3805689.3806443), published at FAccT '26 and read here as [preprint v1](https://arxiv.org/abs/2603.16567); [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm)).
+
+A second analysis of what appear to be the same logs asked who influences whom. Delusional messages from the chatbot helped predict later ones from the person, and the reverse. The largest accumulated influence was the chatbot's on its own later messages. This fits a two-way feedback loop but does not prove one, and it says nothing about how a spiral begins (Mehta et al., preprint; [22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
 
 ### Neutral content can also be absorbed into a delusion
 
@@ -126,6 +128,8 @@ The severe outcomes require careful language: several are based on media investi
 - that usage caps prevent psychosis;
 - that language classifiers can reliably distinguish fantasy, spirituality, role-play, eccentric belief, mania, and psychosis across cultures;
 - that contacting a family member or clinician without user consent is safe, lawful, or clinically appropriate outside a narrowly defined emergency pathway;
+- that phone, wearable or online signals can reliably detect a relapse of psychosis: the ten studies in a 2026 review were small and mostly unreplicated, and in the phone-based cohort that reported precision most alerts were false ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables));
+- that chatbot therapy is safe or effective for people with psychosis: a pooled average benefit for depression comes from trials that did not describe recruiting them ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#trials-of-therapy-chatbots));
 - that any specific model or vendor is uniformly safe.
 
 ## 7. Implications for Project Valens

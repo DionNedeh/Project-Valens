@@ -38,6 +38,8 @@ Psychosis can affect personal, family, social, educational, and occupational fun
 - exclusive attachment to an AI persona;
 - grief, abandonment, or anger when a model is changed, memory is removed, or access is lost.
 
+The last item now has observational support. Around 19 changes or closures of AI companions, language classified as anxious or stressed rose in related Reddit communities at onset, and suicidal expression and loneliness rose more where the relationship itself was cut off. This measures how communities wrote over two weeks, not what happened to any person (Do et al., preprint; [22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
+
 ### 1.4 Epistemic consequences
 
 An extended chatbot can become both the source of a claim and the apparent validator of that claim. This collapses independent verification.
@@ -80,6 +82,8 @@ NIMH notes that people often experience psychotic symptoms for more than a year 
 For Valens, early detection means recognizing a **trajectory of change** before dangerous action—not diagnosing from a strange sentence.
 
 ## 3. Signals suitable for longitudinal monitoring
+
+These signals are prompts for attention, not a validated detector. A 2026 scoping review found ten studies of automated relapse detection in people already diagnosed with psychotic disorders, seven of them drawn from two patient groups. None used chatbot conversations, and the authors could not recommend any approach for clinical use ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ### 3.1 Interaction-pattern signals
 
@@ -176,6 +180,8 @@ Severity is not additive in a simple score. One imminent-risk signal can require
 - assuming culturally unfamiliar beliefs are delusional;
 - escalating merely because a user criticizes the system;
 - using diagnosis or demographics as a proxy for dangerousness.
+
+False alarms also follow from arithmetic, not only from poor judgment. Relapse is rare on any given day, so even a fair detector can raise mostly false alerts. In one phone-based cohort, reported precision was 0.06 to 0.1, or roughly 90 or more false alerts in every 100; one small smartwatch study did much better ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ### Adversarial interpretation
 

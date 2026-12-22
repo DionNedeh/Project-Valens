@@ -12,6 +12,8 @@ Calling the phenomenon “AI psychosis” can imply all of the following without
 
 None of those claims is currently established. The term is useful for discoverability and public discussion, but product, research, and clinical materials should prefer narrower language.
 
+The narrower terms are not neutral either. In a December 2026 interview study, several people with lived experience objected to the word “delusion” and proposed “spirals” or “indoctrination”, because they saw the chatbot as an active part of what happened. Clinicians in the same study tended to describe an existing vulnerability being amplified. This library keeps its terms, and records that some of the people they describe would not choose them ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)).
+
 ## 2. Preferred vocabulary
 
 | Term | Recommended use |
