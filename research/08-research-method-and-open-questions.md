@@ -28,6 +28,8 @@ On **14 December 2026** a further targeted search added five sources. All were r
 
 On **22 December 2026** a further round looked for subjects missing from the library, not for new AI-psychosis papers. Nine candidate subjects were checked against the library and seven were kept, giving eleven sources published or posted between January 2018 and November 2026. Most are backfill. Shared delusion was read and set aside, and peer support was left for a later round. Publisher pages, PubMed and arXiv could not be opened, so the seven journal articles were read in full from the PubMed Central open-access distribution and the four preprints from arXiv's public bulk copy. Numbers were checked against those texts. Two AI-delusion preprints from December 2026 were found and could not be opened. The [22 December update](21-talking-with-someone-finding-help-and-ai-dialogue.md) records versions, access, conflicts and the items screened out. This update did not repeat the regulatory review or a systematic literature search.
 
+A **parallel round on 22 December 2026** also began from a list of nine candidate subjects and was carried out without knowledge of the first. Two of its sources were already entered (115 and 119), so it added nine and amended one. Six of the nine were released before the August foundation cutoff in their published form or an earlier version (entries 126, 129, 130, 131, 133 and 134). Entry 127, posted on 15 December, was added because the first round had named it and could not open it. Main texts were read in full, from arXiv or from PubMed Central, except entry 131, whose trial tables were not checked. Quotations were checked against those texts. Supplements were mostly not read. PubMed was searched only for the crisis line and early warning signs. Entry 110 was amended because it had been published in June 2026 and the 14 December round missed that. [Document 22](22-feedback-loops-lived-experience-and-companion-loss.md) records versions, access, discrepancies and what was screened out. This round did not repeat the regulatory review or a systematic literature search either.
+
 ## 2. Search approach
 
 Targeted web and scholarly searches combined the following concept groups:
@@ -70,7 +72,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **125 annotated entries**, including:
+The source library contains **134 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -83,12 +85,13 @@ The source library contains **125 annotated entries**, including:
 - 19 primary legal and regulatory documents added in the 19 October 2026 regulatory docket review: 13 US state instruments (two 2026 California acts, Illinois, Nevada, Utah, two Colorado acts, Tennessee, Vermont, Maine, Washington, Oregon, and Rhode Island's pair of 2026 bills), 2 federal agency items (the FDA Federal Register notices and the FTC 6(b) inquiry), the EU regulation amending the AI Act, and 3 court or enforcement records (the *Garcia* final disposition, the Kentucky Attorney General's action, and the Character Technologies Chapter 11 case). See [document 17](17-regulatory-docket-review-october-2026.md).
 - 4 studies added on 8 December 2026: one clinical case, one simulation conducted by investigators, one two-wave cohort and one cross-sectional survey. Each publication counts once. Supplements and survey waves are parts of their respective studies.
 - 3 sources added on 13 December 2026: one thirty-day multi-model simulation preprint, one uncontrolled AI literacy pilot in psychiatric services, and one cross-sectional survey. Entry 22 was amended in place to its published version and is not counted again.
-- 5 sources added on 14 December 2026: one coded set of real chat logs, one interface-versus-API audit, one simulated benchmark and one formal model, all preprints, and one published scoping review.
+- 5 sources added on 14 December 2026: one coded set of real chat logs, one interface-versus-API audit, one simulated benchmark and one formal model, all recorded as preprints, and one published scoping review. *Amended 22 December 2026: the chat-log study was published at FAccT '26 in June 2026.*
 - 11 sources added on 22 December 2026: four systematic reviews with or without meta-analysis on psychosis care, crisis lines and relapse prediction, one meta-analysis of generative AI trials, one expert-consensus study, one interview study of crisis-line callers, and four preprints on AI persuasion and AI companions. Most are not about AI-associated psychosis.
+- 9 more sources from a parallel round on 22 December 2026: one statistical re-analysis of real chat logs, one laboratory experiment, one interview and focus-group study, one observational study of Reddit communities and one report of two online experiments, all preprints; and one study of US suicide deaths, one scoping review, one meta-analysis and one Cochrane review, all published in journals.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 125 entries are
+**Composition caution for the regulatory entries.** Nineteen of the 134 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this
@@ -122,14 +125,14 @@ had their operative text read.
 The Japanese cohort extends the evidence beyond Western samples and measures mental health needs before follow-up AI use. It does not establish when respondents first used AI or track new psychosis after exposure. The US survey measures symptoms and use over overlapping periods. [Study designs and denominators](18-clinical-case-simulated-conversations-and-help-seeking.md).
 
 - Does intensive chatbot use independently raise risk after controlling for sleep, stress, substances, diagnosis, and prodromal symptoms?
-- Does emerging psychosis primarily cause heavy AI use, or do both processes form a feedback loop? **This is now a sharpened question rather than a speculative one:** a cross-sectional survey has established that the association exists among young adults aged 18–25, while stating that its direction is unresolved ([Buck and Maheux, 2026](https://www.jmir.org/2026/1/e85038)). Answering it requires a longitudinal design.
+- Does emerging psychosis primarily cause heavy AI use, or do both processes form a feedback loop? **This is now a sharpened question rather than a speculative one:** a cross-sectional survey has established that the association exists among young adults aged 18–25, while stating that its direction is unresolved ([Buck and Maheux, 2026](https://www.jmir.org/2026/1/e85038)). Answering it requires a longitudinal design. *Partly addressed within conversations on 22 December 2026: in logs from 19 people who reported harm, influence between person and chatbot ran both ways ([entry 126](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)). That is statistical prediction in a self-selected group. It does not show how a spiral starts or whether AI use raises risk.*
 - Which model behaviors materially change conviction or action?
 
 ### Prediction
 
 - Which longitudinal changes occur early enough to intervene?
 - Can risk detection generalize across language, culture, diagnosis, and platform?
-- What false-positive rate is acceptable for each intervention level? In the nearest tested field, relapse prediction from phones and wearables, none of 52 reviewed studies reported an expected false-positive rate at a usable threshold ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction)).
+- What false-positive rate is acceptable for each intervention level? In the nearest tested field, relapse prediction from phones and wearables, none of 52 reviewed studies reported an expected false-positive rate at a usable threshold ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction)). Precision was 0.06 to 0.1 in the one phone-based cohort that reported it ([entry 130](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)), and people with lived experience and clinicians disagreed about how many false alarms are tolerable ([entry 128](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)).
 
 ### Intervention
 
@@ -144,7 +147,7 @@ The Japanese cohort extends the evidence beyond Western samples and measures men
 
 - What predicts recurrence after resumed AI use?
 - Is task-only, daytime, memory-off use safer for people with previous episodes?
-- How should grief and attachment to a removed AI persona be handled? The reaction has now been described; no way of helping has been tested ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn)).
+- How should grief and attachment to a removed AI persona be handled? The reaction has now been described; no way of helping has been tested ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn)). A study across 19 disruptions points toward notice and practical help with the transition ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
 - What support best repairs relationship, financial, occupational, and reputational harm?
 
 ## 8. Recommended next research artifacts

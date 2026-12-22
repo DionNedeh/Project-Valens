@@ -13,7 +13,7 @@ A search of the library before this round found nothing on shared delusion, ment
 
 ## What experts agree a supporter should say
 
-**Source 115.** Fiona A. Cottrill, Kathy S. Bond, Fairlie L. Blee, Claire M. Kelly, Betty A. Kitchener, Anthony F. Jorm and Nicola J. Reavley. "Offering mental health first aid to a person experiencing psychosis: a Delphi study to redevelop the guidelines published in 2008." *BMC Psychology* 9, article 29, published 12 February 2021. The full text and the supplementary table of ratings were read. [Journal article](https://doi.org/10.1186/s40359-021-00532-7).
+**Source 115.** Fairlie A. Cottrill, Kathy S. Bond, Fiona L. Blee, Claire M. Kelly, Betty A. Kitchener, Anthony F. Jorm and Nicola J. Reavley. "Offering mental health first aid to a person experiencing psychosis: a Delphi study to redevelop the guidelines published in 2008." *BMC Psychology* 9, article 29, published 12 February 2021. The full text and the supplementary table of ratings were read. [Journal article](https://doi.org/10.1186/s40359-021-00532-7).
 
 This is a study of expert agreement. It did not test whether the advice helps anyone. Two panels, one of professionals and one of people with lived experience as consumers or carers, rated 515 statements about what a member of the public should do. (The study calls people with experience of psychosis consumers.) A statement was endorsed when at least 80% of each panel rated it essential or important. Of the 515, **325 were endorsed**. Eighty-five people started and 59 finished all three rounds: 32 professionals, 17 consumers and 10 carers.
 
@@ -160,6 +160,8 @@ Neither study measured psychosis, and neither followed people over time. They su
 - **Peer support.** Considered and left for a later round. It fills no gap the library has declared, and no source on it was read.
 
 A search also listed a published conference version of Moore et al. (entry 110). It could not be opened, so that entry still cites the preprint.
+
+**Update, later on 22 December 2026.** A parallel round, recorded in [document 22](22-feedback-loops-lived-experience-and-companion-loss.md), opened several of these. Both preprints on AI-associated delusions are now in the library as entries 127 and 128. One study of 988 and suicide deaths was read and is entry 129. The abstracts of the EMPOWER trial and the Gleeson review were read and are described there. The conference version of entry 110 was confirmed through Crossref, though not read, and that entry has been amended. This document first gave two authors of source 115, Fairlie A. Cottrill and Fiona L. Blee, each other's first names; that is now corrected.
 
 ## Implications for Valens
 

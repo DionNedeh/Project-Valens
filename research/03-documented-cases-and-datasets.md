@@ -118,7 +118,9 @@ Kotas et al. measured **189 investigator-enacted conversation-days** in 27 runs.
 
 ### Donated chat logs — 19 people, about 391,000 messages
 
-Moore et al. coded logs shared by 19 people who reported psychological harm, recruited through a survey and a peer community. Most conversations were with gpt-4o. A language model applied a 28-code book to every message, with moderate agreement against human raters (Cohen's κ = .566). Delusional thinking appeared in 15.5% of user messages, and the chatbot claimed to feel emotions in all but one log. There are no diagnoses or clinical follow-up, the sample chose itself, and the paper gives conflicting figures in a few places. Preprint. [Method, figures and discrepancies](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
+Moore et al. coded logs shared by 19 people who reported psychological harm, recruited through a survey and a peer community. Most conversations were with gpt-4o. A language model applied a 28-code book to every message, with moderate agreement against human raters (Cohen's κ = .566). Delusional thinking appeared in 15.5% of user messages, and the chatbot claimed to feel emotions in all but one log. There are no diagnoses or clinical follow-up, the sample chose itself, and the paper gives conflicting figures in a few places. Published at FAccT '26 on 25 June 2026; the figures here are from preprint v1. [Method, figures and discrepancies](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
+
+Mehta et al. later modeled 390,447 messages from what appear to be the same 19 people. That is a second analysis, not 19 more cases ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
 
 ### Media rapid scoping review — 71 articles, 36 case identifiers
 

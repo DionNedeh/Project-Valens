@@ -91,7 +91,7 @@ A 2025 systematic review covering 36 studies found benefits for caregiver distre
 - encourage early involvement of a trusted supporter with the user's consent;
 - help create a supporter-accessible relapse plan while the user is well;
 - summarize observable changes such as sleep, functioning, and medication conflict rather than assigning a diagnosis;
-- support calm, non-collusive communication;
+- support calm, non-collusive communication; expert consensus is to avoid arguing, reasoning with the person about the belief, or pretending to agree ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say)), though this is separate from the trial evidence for structured family intervention above;
 - never assume family involvement is safe—domestic abuse, coercive control, estrangement, and privacy risks require alternatives.
 
 ## 5. Cognitive behavioral therapy for psychosis
@@ -141,6 +141,8 @@ OASIS studied students with insomnia, not patients in acute psychosis and not AI
 
 A Cochrane review of 44 trials with 5,142 participants found that psychoeducation added to standard treatment appeared to reduce relapse and readmission and may improve medication adherence and social functioning, although many trials were hospital-based and evidence quality was limited. Short-term nonadherence was lower in psychoeducation groups ([Xia et al., 2011](https://www.cochrane.org/evidence/CD002831_psychoeducation-added-standard-treatment-schizophrenia-reduces-relapse)).
 
+A separate Cochrane review of 34 trials with 3,554 people looked at teaching people to recognize their own early signs of relapse. Fewer relapsed than with usual care (23% versus 43%; 15 trials), but the reviewers graded the evidence very low quality, and only one trial tested the training without other psychological treatment ([Morriss et al., 2013](https://doi.org/10.1002/14651858.CD005147.pub2); [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#when-people-learn-their-own-early-warning-signs)).
+
 Psychoeducation is most useful when it is interactive and connected to an individualized plan—not a one-time warning label.
 
 ### What Valens can inherit
@@ -150,6 +152,8 @@ Psychoeducation is most useful when it is interactive and connected to an indivi
 - identify personal early-warning patterns while the user is well;
 - include sleep, substances, stress, medication, social withdrawal, and AI-use changes in relapse planning;
 - define in advance which contacts and restrictions the user wants if those signals recur.
+
+A plan the person makes and shares is not the same as automated monitoring. A 2026 review found that machine-learning relapse detection is not ready for clinical use ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ## 8. Supported employment and education
 
@@ -204,10 +208,11 @@ The November case adds a further example of overlapping interventions. The clini
 | CBT for psychosis | symptom, global-state, and functioning improvements as adjunctive care | Moderate; outcome certainty varies | None direct |
 | CBT for insomnia / sleep care | improved insomnia; small reductions in paranoia/hallucinations in nonclinical sample | Strong for insomnia; indirect for psychosis | None direct |
 | Psychoeducation | relapse/readmission and adherence benefits | Moderate, older heterogeneous trials | None direct |
+| Learning one's own early warning signs | fewer relapses and readmissions, alongside other treatment | Very low certainty (Cochrane, 2013) | None direct |
 | Supported employment | improved employment during active support | Moderate | None direct |
 | Specialized substance-use treatment | important target, but no uniformly superior intervention | Mixed | None direct |
 | Early-detection programs | small or uncertain cut in time untreated; better functioning at entry | Weak to moderate; two reviews disagree on significance | None direct |
-| Crisis telephone lines | suicidal callers' own reports that the call helped | Weak; mostly high risk of bias; no findings on psychosis | None direct |
+| Crisis telephone lines | suicidal callers' own reports that the call helped; fewer suicide deaths than forecast at ages 15 to 34 after 988 launched | Weak; observational or at high risk of bias; no findings on psychosis | None direct |
 | Generative AI support tools | small short-term drop in depression scores; anxiety inconclusive | Low to very low certainty; no psychosis trial found | None direct |
 | Restrict implicated chatbot | coincided with improvement in clinical cases | Very low; uncontrolled | Case reports only |
 | Automated grounding or usage friction | safer immediate interaction is plausible | Emerging model-level evidence | No clinical outcome trial |

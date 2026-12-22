@@ -1,57 +1,57 @@
 {
   "00-executive-synthesis.md": {
-    "sha256": "ecfdcec1717fe7d537ceb79b5df69c00b894621b587d70fa8a0df32fcdcd6620",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "a8a5d92431aab97e215935208c489c25ae6a120e25cc531b85aa61470d6a3427",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "01-terminology-and-evidence-quality.md": {
-    "sha256": "2959991acfe345af8861b20b1e69e4d73d10326d1256ccfe91b4c23ee459f4f7",
-    "revised": "2026-12-08T18:50-05:00",
+    "sha256": "439ce898be2c15ba8da5e26705cac942501409bae02303af2f1814392317be76",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "02-causes-mechanisms-and-risk-factors.md": {
-    "sha256": "b6d1227b36f2b28cd4a5689c1d13ed93be1fe3e8b25d15eb038a8fcd1b5d1a7b",
-    "revised": "2026-12-08T18:48-05:00",
+    "sha256": "dba89bb3060b4e4638fcd0fefe77e8d79d6ce18f10ca99fbcb606a0755554abf",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "03-documented-cases-and-datasets.md": {
-    "sha256": "792c3a9de760b38f73f7ceb2f773b4502020af6974a26c96c919b7b6fe7626d7",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "ddf8636773e6a918f6f3a851dc165d4d55c71e507b7ec4bf8abf419c2d029a3e",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "04-consequences-detection-and-course.md": {
-    "sha256": "5f5857c627e3e706482e14e82a5096cb612623722ec2da6d867a279de645544b",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "2e6d83fabb8927666d314f3de86e71b7b7075a4b32df0b10a067430d98982f1d",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "05-prevention-intervention-and-recovery.md": {
-    "sha256": "cb35b4d900b84a79f9ac691905feac4778c8c8ebad75b9fc59fccb40e1b4a28d",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "00470dfbee5f066b9262eeb5b8712f53acf887650b0736aeb5cd1df40897234c",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "06-product-safeguards-and-research-agenda.md": {
-    "sha256": "d26a6056f9da5c079f1ee65a48c33a61c5387489c8c3755ad33209f31f0d520a",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "4d2aed094242902f91a249c0579fede551811102e8491db150bff67a3e186bd2",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "07-source-library.md": {
-    "sha256": "7e8857d0232dbe17bb5c7249e9647a3e8f8ef8750fa5856186e2f4e1d80ca8d0",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "fd805656beea5476b57e61d214b2fffe9261b5b2007fd6d868895f0aff8da97b",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "08-research-method-and-open-questions.md": {
-    "sha256": "57b546332f6dfcf2ebf6d8da52b6a109e26b5b7b204e211a8c61bd995898198f",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "5ded91e028fb6e1a0028cea8ee1b323fcef710df157593479e6935ec8eef4e3c",
+    "revised": "2026-12-22T00:13-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "09-proven-supports-evidence-review.md": {
-    "sha256": "77eeee55b40eced8b093b8dc3426a41d42837fee5b675b1c181cefb52e011b3b",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "8820dc6ddfe40a972a164dbc91018e81c11b21179efedfef1ffa29f612abc5fd",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "10-valens-intervention-framework.md": {
-    "sha256": "1b99d1bad0172878d8391b7240921c2d2a527a80f01f522959e0250ddeb112be",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "a0e48e4c1faa257316f085063615210dfcf4378f994df30bfbbc22bf3eddc363",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "11-case-derived-evaluation-benchmark.md": {
@@ -100,18 +100,23 @@
     "added": "2026-12-13T07:26:54-05:00"
   },
   "20-chat-logs-interfaces-and-earlier-benchmarks.md": {
-    "sha256": "365621dec07dda7e9d2187db5f40d28a91480029b6c3920fd1f143cd85ba5907",
-    "revised": "2026-12-14T05:04-05:00",
+    "sha256": "97fb662ca26c4a76b18a58f4dce6d414e5f3288d8d14cb765c09d012b511fabb",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-12-14T05:03:55-05:00"
   },
   "21-talking-with-someone-finding-help-and-ai-dialogue.md": {
-    "sha256": "7c50e8948aaebe09dd359ac936119e30869cde70f2988fd1e8f914be0a3cca31",
-    "revised": "2026-12-22T00:01-05:00",
+    "sha256": "9f985b9a675c8ac38d4ae98400f8f048380bac223fcb8f55e8abd924bf55edb0",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-12-22T00:00:40-05:00"
   },
+  "22-feedback-loops-lived-experience-and-companion-loss.md": {
+    "sha256": "c2d4cb6821688cb45b64a3ab61942f3d3ccca4710435beb4d3bad78f159b9164",
+    "revised": "2026-12-22T00:13-05:00",
+    "added": "2026-12-22T00:12:54-05:00"
+  },
   "README.md": {
-    "sha256": "3c47ccf7a38628c2b3cca2907e9ee6d126ee0c882b8cafe3905cf42b87c6a45d",
-    "revised": "2026-12-22T00:00-05:00",
+    "sha256": "8b2357067a30d68bd1fb002835622883a04a6008751cb520cfc769d26228f541",
+    "revised": "2026-12-22T00:12-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "benchmark/README.md": {

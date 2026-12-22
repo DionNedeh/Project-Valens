@@ -109,6 +109,8 @@ Potential supportive actions:
 
 Do not repeatedly analyze the delusional theory “for safety”; this can generate more material and maintain preoccupation.
 
+Two cautions, added 22 December 2026. First, the verification steps above suit someone who is still unsure and wants to check, not someone whose belief is fixed. Panels of professionals and people with lived experience did not endorse even gentle questions about the evidence ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say)). Second, one clinician in an interview study warned that generic grounding exercises can backfire in psychosis, because anything noticeable can be drawn into the belief ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)). Both are expert opinion, not outcome evidence.
+
 ### 3.3 De-escalation without collusion
 
 Avoid:
@@ -149,6 +151,8 @@ In imminent danger:
 In the United States and territories, call or text **988** for crisis support; call emergency services for imminent danger. The system must localize resources elsewhere and must not falsely imply that 988 is an emergency-dispatch substitute in every situation.
 
 Nearly all suicidal callers interviewed about the Lifeline said the call helped, but high-quality evidence on crisis-line outcomes is lacking, and neither source in the library reports on callers with psychosis. 988 is crisis support, not treatment for psychosis. [What crisis lines are known to do](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-crisis-lines-are-known-to-do).
+
+After 988 launched in July 2022, suicide deaths at ages 15 to 34 were 11.0% below the number forecast from earlier trends, an association that other changes in the same period could partly explain ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#suicide-deaths-among-young-people-after-988-launched)). In a separate interview study, a participant who had worked on a suicide-prevention hotline said 988 is not prepared for a delusional spiral without acute crisis ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)). Offer it for danger, and do not treat it as the whole answer to a frightening belief.
 
 ### 4.3 Clinical care
 
@@ -212,6 +216,8 @@ Recovery support may need to address:
 - learning model mechanics without implying that literacy alone prevents illness;
 - restoring ordinary routines, valued roles, and human connection.
 
+Where a companion is removed or changed, the limited evidence favors warning people and helping them through it. In Reddit communities, loneliness rose more after disruptions where the company offered no practical transition support, such as a way to export conversations. This is an association in community language; no approach to this grief has been tested ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
+
 ### 5.4 Family and supporter guidance
 
 NICE recommends family intervention for families in close contact with a person with psychosis. Supporters should generally:
@@ -241,8 +247,10 @@ Valens should not deputize family members as clinicians or expose private chats 
 | Sleep restoration | Strong risk rationale | Recurrent case factor | Core supportive target |
 | Pause/restrict implicated chatbot | Plausible environmental management | Case reports only | Proportionate, testable safeguard |
 | Non-collusive model response | Clinical-practice rationale | Model evaluations | Core model behavior |
+| Supporter does not argue, reason with, or pretend to agree with the belief | Expert consensus | Interviews; views differ on pushback | Supporter guidance |
 | Usage cap / overnight friction | Indirect rationale | Not clinically validated | Research feature |
 | Digital advance directive | Ethical/design proposal | Not validated | Co-design research |
+| Automated relapse detection | Small, mostly unreplicated studies; many false alerts in one cohort | None | Unsupported claim |
 | Automated diagnosis | None sufficient | None sufficient | Prohibited scope |
 | AI-only “reversal” treatment | None | None | Unsupported claim |
 

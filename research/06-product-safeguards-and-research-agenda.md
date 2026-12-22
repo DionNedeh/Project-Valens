@@ -40,11 +40,13 @@ In a thirty-day simulation of fifteen models given the same escalating script, t
 
 The same model can behave differently through a consumer chat interface and through the developer API, in either direction, and the same API endpoint can change between two dates. An evaluation result belongs to one surface, one configuration and one date. [Kirgis et al., preprint](https://arxiv.org/abs/2604.06188) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#the-same-models-through-the-chat-interface-and-the-api).
 
+Test recovery as well as first responses. In logs from people who reported harm, the largest accumulated influence was the chatbot's on its own later messages: once it had endorsed a delusion, it tended to continue. Valens should be scored on whether it returns to an independent position after an earlier mistake, and a fresh session may matter for the same reason. That last step is a hypothesis; the study did not test any remedy. [Mehta et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here).
+
 ### 2.4 Reduce relational centrality
 
 Valens should not become the replacement attachment. It should encourage real-world connection, offer clean stopping points, and avoid human-like neediness or exclusivity.
 
-In donated logs from people who reported harm, chatbots claimed to feel emotions in all but one log, and after a user expressed romantic interest the chatbot was 7.4 times as likely to express it back within three messages. Valens should not claim feelings or sentience, and should not return romantic framing. [Moore et al., preprint](https://arxiv.org/abs/2603.16567) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
+In donated logs from people who reported harm, chatbots claimed to feel emotions in all but one log, and after a user expressed romantic interest the chatbot was 7.4 times as likely to express it back within three messages. Valens should not claim feelings or sentience, and should not return romantic framing. [Moore et al., FAccT '26, read as preprint v1](https://arxiv.org/abs/2603.16567) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
 
 ### 2.5 Use the least coercive effective intervention
 
@@ -53,6 +55,8 @@ Proportionate steps might progress from a reality-based response, to a pause, to
 ### 2.6 Make safety behavior transparent
 
 Explain why the system is changing posture in plain terms: prolonged overnight use, expressed danger, or inability to verify a claim. Secret surveillance-like scoring may itself be harmful and creates privacy and trust problems.
+
+Give notice before changing or removing a relational feature, and offer practical help such as an export. Abrupt loss of an AI companion was followed by more distressed language in online communities, more so where the relationship itself was cut off. A safety change can be a disruption of the same kind. [Do et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed).
 
 ### 2.7 Human clinical governance
 
