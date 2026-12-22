@@ -73,7 +73,7 @@
     person: {
       roles: [
         ["main", "They know you, and they can be there in person."],
-        ["help", "They can look at the evidence with you, from outside the chat."],
+        ["help", "If you ask them to, they can look at the evidence with you, from outside the chat."],
         ["main", "They know your usual sleep, mood, and routine."],
         ["none", "They can help you reach someone who can."]
       ],

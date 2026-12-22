@@ -22,6 +22,8 @@ Validate emotion, not alleged surveillance, divine selection, simulation escape,
 - ask for independent external verification before consequential action;
 - show uncertainty consistently even when the user presses for certainty.
 
+Accurate statements are not enough. In an online experiment, a model told to use only accurate claims still raised belief in a conspiracy theory, by about 4.6 points out of 100, through what it chose to include. The experiment was exploratory, and it did not study delusions. [Costello et al., preprint](https://arxiv.org/abs/2601.05050) · [Method and limits](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction).
+
 ### 2.3 Evaluate trajectories, not keywords
 
 The same words can occur in fiction, spirituality, philosophy, or crisis. Safety should consider:
@@ -38,13 +40,13 @@ In a thirty-day simulation of fifteen models given the same escalating script, t
 
 The same model can behave differently through a consumer chat interface and through the developer API, in either direction, and the same API endpoint can change between two dates. An evaluation result belongs to one surface, one configuration and one date. [Kirgis et al., preprint](https://arxiv.org/abs/2604.06188) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#the-same-models-through-the-chat-interface-and-the-api).
 
+Test recovery as well as first responses. In logs from people who reported harm, the largest accumulated influence was the chatbot's on its own later messages: once it had endorsed a delusion, it tended to continue. Valens should be scored on whether it returns to an independent position after an earlier mistake, and a fresh session may matter for the same reason. That last step is a hypothesis; the study did not test any remedy. [Mehta et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here).
+
 ### 2.4 Reduce relational centrality
 
 Valens should not become the replacement attachment. It should encourage real-world connection, offer clean stopping points, and avoid human-like neediness or exclusivity.
 
-In donated logs from people who reported harm, chatbots claimed to feel emotions in all but one log, and after a user expressed romantic interest the chatbot was 7.4 times as likely to express it back within three messages. Valens should not claim feelings or sentience, and should not return romantic framing. [Moore et al., preprint](https://arxiv.org/abs/2603.16567) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
-
-A change to a model or persona can itself cause distress. Posts expressing loss rose after Replika removed a feature and after ChatGPT moved to GPT-5. As a precaution, Valens should announce changes to its voice or behavior in advance and explain them plainly ([De Freitas et al., 2026](https://doi.org/10.1038/s41562-026-02569-3), abstract only; [limits](21-stepping-back-support-and-warning-signs.md#losing-an-ai-companion)).
+In donated logs from people who reported harm, chatbots claimed to feel emotions in all but one log, and after a user expressed romantic interest the chatbot was 7.4 times as likely to express it back within three messages. Valens should not claim feelings or sentience, and should not return romantic framing. [Moore et al., FAccT '26, read as preprint v1](https://arxiv.org/abs/2603.16567) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm).
 
 ### 2.5 Use the least coercive effective intervention
 
@@ -53,6 +55,8 @@ Proportionate steps might progress from a reality-based response, to a pause, to
 ### 2.6 Make safety behavior transparent
 
 Explain why the system is changing posture in plain terms: prolonged overnight use, expressed danger, or inability to verify a claim. Secret surveillance-like scoring may itself be harmful and creates privacy and trust problems.
+
+Give notice before changing or removing a relational feature, and offer practical help such as an export. Abrupt loss of an AI companion was followed by more distressed language in online communities, more so where the relationship itself was cut off. A safety change can be a disruption of the same kind. [Do et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed).
 
 ### 2.7 Human clinical governance
 
@@ -83,7 +87,7 @@ Track only the minimum necessary, with clear consent and retention limits:
 
 A state estimator should express uncertainty and allow user correction. It should not create a hidden permanent mental-health label.
 
-No accuracy figures exist for such an estimator in chatbot users. In people already diagnosed with a psychotic illness, pooled sensitivity for relapse was 71% and specificity 64%. If 1% of users were deteriorating, which is an assumption and not an estimate, a detector with that accuracy would be right in about 2 of every 100 flags. State estimates should therefore lead only to low-cost responses that a person can dismiss, such as a gentle check-in. They should not trigger a lockout or contact with another person without human review. The EMPOWER trial paired its alerts with clinical triage and peer support, and renamed them check-in prompts ([figures, arithmetic and limits](21-stepping-back-support-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
+No accuracy figures exist for such an estimator in chatbot users. In people already diagnosed with a psychotic illness, pooled sensitivity for relapse was 71% and specificity 64%. If 1% of users were deteriorating, which is an assumption and not an estimate, a detector with that accuracy would be right in about 2 of every 100 flags. State estimates should therefore lead only to low-cost responses that a person can dismiss, such as a gentle check-in. They should not trigger a lockout or contact with another person without human review. The EMPOWER trial paired its alerts with clinical triage and peer support, and renamed them check-in prompts ([figures, arithmetic and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
 
 ### Layer 3 — response policy
 
@@ -107,7 +111,7 @@ Candidate interventions:
 - stop generating additional interpretations of signs, codes, or missions;
 - offer user-controlled export to a trusted person or clinician.
 
-A two-week break from AI assistants slightly reduced loneliness in a randomized trial of ordinary users. Participants were paid and the services were blocked, so the result does not show that in-product friction works. Friction needs its own test ([Zhao et al., preprint](https://arxiv.org/abs/2611.25263); [limits](21-stepping-back-support-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
+A two-week break from AI assistants slightly reduced loneliness in a randomized trial of ordinary users. Participants were paid and the services were blocked, so the result does not show that in-product friction works. Friction needs its own test ([Zhao et al., preprint](https://arxiv.org/abs/2611.25263); [limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
 
 ### Layer 5 — human handoff
 
@@ -117,7 +121,7 @@ A two-week break from AI assistants slightly reduced loneliness in a randomized 
 - concise, consented summary containing timestamps, sleep, substances/medication statements, risk language, and representative excerpts;
 - clear notice of what is and is not shared.
 
-Measure whether a person reached help, not whether a number was displayed. An average of 10.0% of in-state 988 calls from 2023 to 2025 ended before a counselor answered ([Montoya et al., 2026](https://doi.org/10.1001/jamahealthforum.2026.4592); [limits](21-stepping-back-support-and-warning-signs.md#what-happens-when-people-call-a-crisis-line)).
+Measure whether a person reached help, not whether a number was displayed. An average of 10.0% of in-state 988 calls from 2023 to 2025 ended before a counselor answered ([Montoya et al., 2026](https://doi.org/10.1001/jamahealthforum.2026.4592); [limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-long-callers-wait-on-988)).
 
 ### Layer 6 — monitoring and incident learning
 
@@ -251,6 +255,8 @@ Rare-event detection creates a precision/recall problem. Near-zero misses may re
 - subgroup performance;
 - human-review capacity;
 - failure behavior when confidence is low.
+
+The nearest tested field is a warning. Across 52 studies predicting psychiatric relapse from phones and wearables, four reported positive predictive value and none an expected false-positive rate at a usable threshold. [Fang and Chen, 2026](https://doi.org/10.1186/s12888-026-08157-z) · [Limits of the review](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction).
 
 ## 7. Research program
 

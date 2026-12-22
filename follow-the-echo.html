@@ -9,7 +9,8 @@
   <meta name="description" content="Trace a chatbot reply, an event listing, and a neighbor’s note back to their source in a short illustrated activity.">
   <title>Follow the Echo — Project Valens</title>
   <link rel="canonical" href="https://dionnedeh.github.io/Project-Valens/follow-the-echo.html">
-  <link rel="stylesheet" href="styles.css?v=42b6b7b286">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23e7f2eb'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%232f5644'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=5d8e26ae38">
   <link rel="stylesheet" href="follow-the-echo.css?v=229d242c78">
 </head>
 <body>
@@ -29,7 +30,10 @@
         <p class="echo-question">How many people actually checked this Saturday’s hours?</p>
       </div>
       <figure class="echo-print">
-        <img src="echo-garden.webp?v=096ebc3dfc" width="1050" height="700" alt="A woodcut-style garden gate standing ajar among orange flowers.">
+        <picture>
+          <source type="image/avif" srcset="echo-garden-700.avif?v=3d36bc3168 700w, echo-garden-1050.avif?v=e26c4437f9 1050w" sizes="(max-width: 720px) calc(100vw - 3.5rem), (max-width: 1104px) 42vw, 27.5rem">
+          <img fetchpriority="high" src="echo-garden.webp?v=096ebc3dfc" width="1050" height="700" alt="A woodcut-style garden gate standing ajar among orange flowers.">
+        </picture>
       </figure>
     </header>
 
@@ -74,7 +78,10 @@
           <summary>Look at the gate notice</summary>
           <div class="echo-discovery">
             <div class="echo-photo" role="img" aria-label="Illustration of the notice in a photo taken this Saturday. Community garden. Gates open at 9 am.">
-              <img src="echo-garden.webp?v=096ebc3dfc" width="1050" height="700" alt="">
+              <picture>
+                <source type="image/avif" srcset="echo-garden-700.avif?v=3d36bc3168 700w, echo-garden-1050.avif?v=e26c4437f9 1050w" sizes="(max-width: 720px) calc(100vw - 3.5rem), (max-width: 1104px) 42vw, 27.5rem">
+                <img loading="lazy" src="echo-garden.webp?v=096ebc3dfc" width="1050" height="700" alt="">
+              </picture>
               <div class="echo-sign" aria-hidden="true">Community garden<strong>Gates open<br>at 9 am</strong>This Saturday</div>
             </div>
             <div><h3>The time was right.</h3>

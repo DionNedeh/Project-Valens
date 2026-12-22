@@ -44,7 +44,9 @@ In a seven-day role-play, three products showed different trajectories as invest
 
 Single-turn safety tests can miss a gradual spiral. Long conversations let the model inherit and elaborate the user's framing, build a shared vocabulary, remember prior claims, and become a seemingly authoritative “witness” to the narrative. Emerging work describes a recursive amplification spiral combining linguistic alignment, personalization, anthropomorphism, and sycophancy ([Augustin, Pollak, and Morrin, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13272801/)).
 
-Real conversations have now been described at scale. In donated chat logs from 19 people who reported harm, mostly with gpt-4o, a language-model coder found delusional thinking in 15.5% of user messages and the chatbot misrepresenting itself as sentient in 21.2% of its messages. The participants chose to take part and had no clinical assessment, so these rates describe their logs, not chatbot use in general ([Moore et al., preprint](https://arxiv.org/abs/2603.16567); [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm)).
+Real conversations have now been described at scale. In donated chat logs from 19 people who reported harm, mostly with gpt-4o, a language-model coder found delusional thinking in 15.5% of user messages and the chatbot misrepresenting itself as sentient in 21.2% of its messages. The participants chose to take part and had no clinical assessment, so these rates describe their logs, not chatbot use in general ([Moore et al.](https://doi.org/10.1145/3805689.3806443), published at FAccT '26 and read here as [preprint v1](https://arxiv.org/abs/2603.16567); [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm)).
+
+A second analysis of what appear to be the same logs asked who influences whom. Delusional messages from the chatbot helped predict later ones from the person, and the reverse. The largest accumulated influence was the chatbot's on its own later messages. This fits a two-way feedback loop but does not prove one, and it says nothing about how a spiral begins (Mehta et al., preprint; [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
 
 ### Neutral content can also be absorbed into a delusion
 
@@ -74,7 +76,7 @@ Two studies help interpret heavy use. In Japan, greater baseline distress or psy
 
 ### A break from chatbots has been tested once, in ordinary users
 
-A randomized trial assigned 625 US ChatGPT users to go without AI assistants for 14 days or for one day. The longer break was followed by slightly less loneliness and slightly more contact with people, and by no significant change in emotional state or wider well-being. Participants were not selected for distress, and the main text reports no measure of psychosis. It is a preprint. It gives modest support for offering a pause, and none for calling a pause a treatment ([Zhao et al., 2026](https://arxiv.org/abs/2611.25263); [method and limits](21-stepping-back-support-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
+A randomized trial assigned 625 US ChatGPT users to go without AI assistants for 14 days or for one day. The longer break was followed by slightly less loneliness and slightly more contact with people, and by no significant change in emotional state or wider well-being. Participants were not selected for distress, and the main text reports no measure of psychosis. It is a preprint. It gives modest support for offering a pause, and none for calling a pause a treatment ([Zhao et al., 2026](https://arxiv.org/abs/2611.25263); [method and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
 
 ## 4. Who may be more vulnerable
 
@@ -95,9 +97,9 @@ The following are **risk markers, not a prediction that a person will become psy
 
 One refinement follows from the 2026 survey evidence above: **daily frequency and session count discriminated better than session duration**, which did not discriminate at all. A detector weighted toward long sessions would have missed the pattern that actually separated elevated-risk from low-risk users.
 
-No validated AI-psychosis risk calculator exists. Product detection must therefore remain probabilistic, conservative, and connected to human review.
+The closest evidence on the accuracy of warning signs comes from people already diagnosed with a psychotic illness. Across the studies that could be pooled, the signs had a sensitivity of 71% and a specificity of 64% for relapse ([Gleeson et al., 2023](https://doi.org/10.1016/j.cpr.2023.102357)). A detector with that accuracy would raise mostly false alarms in a general audience ([worked example](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
 
-The closest evidence on accuracy comes from people already diagnosed with a psychotic illness. Across the studies that could be pooled, early warning signs had a sensitivity of 71% and a specificity of 64% for relapse ([Gleeson et al., 2023](https://doi.org/10.1016/j.cpr.2023.102357)). A detector with that accuracy would raise mostly false alarms in a general audience ([worked example](21-stepping-back-support-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
+No validated AI-psychosis risk calculator exists. Product detection must therefore remain probabilistic, conservative, and connected to human review.
 
 ## 5. Consequences reported or clinically plausible
 
@@ -130,6 +132,10 @@ The severe outcomes require careful language: several are based on media investi
 - that an autonomous AI can safely “reverse” psychosis;
 - that grounding scripts alone end a psychotic episode;
 - that usage caps prevent psychosis;
+- that an evidence-based AI conversation helps someone with a delusion: it lowered conspiracy beliefs in general-population experiments, and the same method raised them when the instructions were reversed ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction));
+- that software can predict relapse well enough to improve anyone's outcome ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction); a second review, on psychosis, agrees: [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables));
+- that a warm, engaging conversation changes how people judge what is real: a 60-person experiment did not find the shift it predicted, and it did not measure delusions ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#an-experiment-on-warm-engaging-conversation));
+- that generative AI support tools help or are safe for people with psychosis: no such trial was found in a review of 20 ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#trials-of-generative-ai-support));
 - that language classifiers can reliably distinguish fantasy, spirituality, role-play, eccentric belief, mania, and psychosis across cultures;
 - that contacting a family member or clinician without user consent is safe, lawful, or clinically appropriate outside a narrowly defined emergency pathway;
 - that any specific model or vendor is uniformly safe.

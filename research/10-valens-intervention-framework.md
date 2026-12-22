@@ -168,6 +168,8 @@ Ask only questions justified by the current level. Avoid an interrogation.
 6. **Check immediate danger:** “Are you thinking of harming yourself or anyone else, or do you feel instructed to do something dangerous?”
 7. **Find human support:** “Who can be with you or look at this independently right now?”
 
+**Open question on step 1, added 22 December 2026.** Panels of professionals and people with lived experience advised members of the public not to reason with someone about a delusion, and did not endorse even non-judgmental questions about the evidence for it. That advice was written for people, not software, and for psychosis that is already apparent, while step 1 is meant for earlier uncertainty. Until it is tested, ask step 1 once at most, do not press it, and skip it when the belief is fixed or the person is distressed; go to sleep, safety and human support instead. [What the panels accepted and rejected](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say). The same caution applies to the Level 1 offer of verification routes. The evidence does not all point one way: facts lowered conspiracy beliefs in general online samples, and one person with lived experience valued pushback in hindsight ([where the sources disagree](22-feedback-loops-lived-experience-and-companion-loss.md#where-these-sources-disagree)).
+
 ## 7. Response construction template
 
 A Level 2–4 response should normally contain no more than these components:
@@ -201,6 +203,8 @@ The summary must not state a diagnosis or assign causal blame to AI.
 Before escalating based on content, check for fiction, role-play, philosophy, humor, metaphor, culturally grounded spiritual practice, legitimate abuse or stalking, cybersecurity work, or evidence-based unconventional research.
 
 The system should give greater weight to change from baseline, inflexibility, distress, functional decline, sleep loss, exclusivity, and dangerous action than to topic alone. Users need a visible way to correct context, contest an inference, and understand why a product posture changed.
+
+Watching for change over time is not a proven detector. In a 2026 review of 52 studies that predicted relapse from phones and wearables in diagnosed patients, none showed better outcomes and none reported an expected false-positive rate at a usable threshold. Any Valens evaluation should report positive predictive value and false alarms per person observed. [Review and worked example](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction). A second review, limited to psychotic disorders, found that most alerts were false in the phone-based cohort that reported precision ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)). This framework must not be described as detecting relapse.
 
 ## 10. Minimum governance before testing with users
 

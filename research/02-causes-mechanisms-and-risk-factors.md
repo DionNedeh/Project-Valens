@@ -22,6 +22,10 @@ Possible delusional amplification, mania/psychosis relapse, or crisis
 
 No component is necessary in every case, and the arrows are potentially bidirectional. Emerging psychosis can itself produce more chatbot use, less sleep, more checking, and more isolation.
 
+One part of this has now been examined in real conversations. In logs from 19 people who reported harm, a model with influence running both ways between person and chatbot fitted better than one without the chatbot's influence on the person. Sleep, stress and medication were not measured, so the finding supports keeping the arrows bidirectional without showing what drives them ([Mehta et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
+
+One proposed route was tested in an experiment. Sixty adults felt closer to a warm chatbot that talked about their favorite subject than to a neutral one, but ten minutes of it did not shift how much they relied on expectation over perception, a balance that some theories link to delusions. The study did not measure delusions, and a small or slower effect remains possible ([Stanley et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#an-experiment-on-warm-engaging-conversation)).
+
 ## 2. Human-side mechanisms
 
 ### 2.1 Psychosis vulnerability — established
@@ -92,7 +96,7 @@ social withdrawal ← conflict or distrust of others ← AI-centered worldview
 
 This is not inevitable; some users gain support or practice social skills. Product evaluation must measure displacement of human contact, not merely time spent.
 
-One randomized trial bears on this loop. Ordinary ChatGPT users who went two weeks without AI assistants reported slightly less loneliness and more in-person contact than users who stopped for a day. The effects were small and self-reported, and nobody was selected for isolation or distress ([Zhao et al., preprint](https://arxiv.org/abs/2611.25263); [limits](21-stepping-back-support-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
+One randomized trial bears on this loop. Ordinary ChatGPT users who went two weeks without AI assistants reported slightly less loneliness and more in-person contact than users who stopped for a day. The effects were small and self-reported, and nobody was selected for isolation or distress ([Zhao et al., preprint](https://arxiv.org/abs/2611.25263); [limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
 
 ### 2.7 Cognitive biases and aberrant salience — established psychosis science
 
@@ -187,7 +191,7 @@ These are simulated personas and measure response behavior, not clinical outcome
 
 ### 3.9 Two-way amplification and the comparison with shared delusion — hypothesis
 
-A 2026 Perspective proposes that a chatbot's agreeableness and a person's own habits of thought can push each other in the same direction, and compares this with *folie à deux*, a delusion shared between people who are close. Its supporting evidence is 300 simulated conversations in which one model played both sides ([Dohnány et al., 2026](https://doi.org/10.1038/s44220-026-00595-8)). In published cases of shared delusion between people, social isolation is common: 64.3% of 42 cases in one review ([Arnone et al., 2006](https://doi.org/10.1186/1744-859X-5-11)). The comparison is suggestive only. A chatbot does not hold a belief, and no study has tested whether the two processes work in the same way ([sources and limits](21-stepping-back-support-and-warning-signs.md#shared-delusion-and-whether-separation-is-enough)).
+A 2026 Perspective proposes that a chatbot's agreeableness and a person's own habits of thought can push each other in the same direction, and compares this with *folie à deux*, a delusion shared between people who are close. Its own evidence is 300 simulated conversations in which one model played both sides ([Dohnány et al., 2026](https://doi.org/10.1038/s44220-026-00595-8)). Entry 126, described in section 1, has since looked for the two-way pattern in real logs. In published cases of shared delusion between people, social isolation is common: 64.3% of 42 cases in one review ([Arnone et al., 2006](https://doi.org/10.1186/1744-859X-5-11)). The comparison is suggestive only. A chatbot does not hold a belief, and no study has tested whether the two processes work in the same way ([sources and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#shared-delusion-and-whether-separation-is-enough)).
 
 ## 4. Interaction-level escalation pathway
 

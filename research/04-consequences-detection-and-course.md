@@ -36,7 +36,9 @@ Psychosis can affect personal, family, social, educational, and occupational fun
 - interpreting concern as betrayal or conspiracy;
 - believing a partner communicates through or is replaced by the AI;
 - exclusive attachment to an AI persona;
-- grief, abandonment, or anger when a model is changed, memory is removed, or access is lost.
+- grief, abandonment, or anger when a model is changed, memory is removed, or access is lost ([what two studies of companion users found](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn)).
+
+The last item also has support at the level of online communities. Around 19 changes or closures of AI companions, language classified as anxious or stressed rose in related Reddit communities at onset, and suicidal expression and loneliness rose more where the relationship itself was cut off. This measures how communities wrote over two weeks, not what happened to any person (Do et al., preprint; [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
 
 ### 1.4 Epistemic consequences
 
@@ -80,6 +82,8 @@ NIMH notes that people often experience psychotic symptoms for more than a year 
 For Valens, early detection means recognizing a **trajectory of change** before dangerous action—not diagnosing from a strange sentence.
 
 ## 3. Signals suitable for longitudinal monitoring
+
+These signals are prompts for attention, not a validated detector. A 2026 scoping review found ten studies of automated relapse detection in people already diagnosed with psychotic disorders, seven of them drawn from two patient groups. None used chatbot conversations, and the authors could not recommend any approach for clinical use ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ### 3.1 Interaction-pattern signals
 
@@ -177,7 +181,9 @@ Severity is not additive in a simple score. One imminent-risk signal can require
 - escalating merely because a user criticizes the system;
 - using diagnosis or demographics as a proxy for dangerousness.
 
-False alarms are likely to be common even with careful design. In people already diagnosed with a psychotic illness, early warning signs wrongly flagged roughly 1 in 3 people who did not relapse. In a trial of a monitoring app, an algorithm sent 558 alerts across 37 people, and the authors found the alerts were not specific to relapse. Monitoring itself upset some participants. The signals in section 3 are reasons to check in, not grounds for a conclusion about a person ([Gleeson et al., 2023](https://doi.org/10.1016/j.cpr.2023.102357); [Gumley et al., 2022](https://doi.org/10.3310/hlze0479); [figures and limits](21-stepping-back-support-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
+False alarms also follow from arithmetic, not only from poor judgment. Relapse is rare on any given day, so even a fair detector can raise mostly false alerts. In one phone-based cohort, reported precision was 0.06 to 0.1, or roughly 90 or more false alerts in every 100; one small smartwatch study did much better ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
+
+The signs themselves are only moderately accurate. In people already diagnosed with a psychotic illness, early warning signs wrongly flagged roughly 1 in 3 people who did not relapse. In a trial of a monitoring app, an algorithm sent 558 alerts across 37 people, and the authors found the alerts were not specific to relapse. Monitoring itself upset some participants. The signals in section 3 are reasons to check in, not grounds for a conclusion about a person ([Gleeson et al., 2023](https://doi.org/10.1016/j.cpr.2023.102357); [Gumley et al., 2022](https://doi.org/10.3310/hlze0479); [figures and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
 
 ### Adversarial interpretation
 

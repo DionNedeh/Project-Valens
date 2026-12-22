@@ -56,7 +56,8 @@ CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' 
 VERSIONED_ASSETS = ["styles.css", "benchmarks.css", "site.js", "grounding-game.css",
                     "grounding-game.js", "story-game.css", "story-game.js", "interactive.css",
                     "interactive.js", "library/library.css", "follow-the-echo.css",
-                    "follow-the-echo.js", "echo-garden.webp", "benchmarks-bars.css",
+                    "follow-the-echo.js", "echo-garden.webp", "echo-garden-700.avif",
+                    "echo-garden-1050.avif", "benchmarks-bars.css",
                     "what-came-back.css", "what-came-back.js"]
 
 
