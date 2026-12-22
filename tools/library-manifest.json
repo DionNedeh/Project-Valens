@@ -25,8 +25,8 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "05-prevention-intervention-and-recovery.md": {
-    "sha256": "d70bcf518598d13c52302aff9266e81e79f5e5f9dc0540bbc799ab328da83d83",
-    "revised": "2026-12-22T00:03-05:00",
+    "sha256": "8442b02329016d7f11cd7ca4afecb8367b05cbf837909e7144e65096bcddb718",
+    "revised": "2026-12-22T00:08-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "06-product-safeguards-and-research-agenda.md": {
@@ -35,18 +35,18 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "07-source-library.md": {
-    "sha256": "dacf7c29b6b8822f2ba65b29d1eb12349438daaf14b870f33d887fbaa3fe721b",
-    "revised": "2026-12-22T00:04-05:00",
+    "sha256": "461ed23f10424eb61d819dae1b3b43acb530ef35abaa2f25c23e6f1ca4b4ea6b",
+    "revised": "2026-12-22T00:08-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "08-research-method-and-open-questions.md": {
-    "sha256": "242e1422567bcf82b22a9a88108941e5944a29c13290f9d2f0f40966bf46fecc",
-    "revised": "2026-12-22T00:03-05:00",
+    "sha256": "6681975067c741fb6981c371792c4c73ded12846d76976a730aebc34a8814c48",
+    "revised": "2026-12-22T00:08-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "09-proven-supports-evidence-review.md": {
-    "sha256": "3fc5188a04dd3cd85f82f5173ad5f74f29599045a99ef5ae485a0904ebe29c59",
-    "revised": "2026-12-22T00:02-05:00",
+    "sha256": "8e989ff339dae393b65ead5f199446d8c7f292c364d5d6b740f79e523d1989a7",
+    "revised": "2026-12-22T00:08-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "10-valens-intervention-framework.md": {
@@ -105,13 +105,13 @@
     "added": "2026-12-14T05:03:55-05:00"
   },
   "21-feedback-loops-supporter-guidance-and-companion-loss.md": {
-    "sha256": "7c1799be51635074f0fee548c8645d9a467bd4785588395c0ea0654533e5f5bf",
-    "revised": "2026-12-22T00:04-05:00",
+    "sha256": "1ff0004830857c9fcf4f41c4cac7f798d5ee779c809f84ed280357e22c905949",
+    "revised": "2026-12-22T00:08-05:00",
     "added": "2026-12-22T00:03:39-05:00"
   },
   "README.md": {
-    "sha256": "8211fbe2bff125383101e38e695df51eeb221f6775c724f417c4dcb02cc74f70",
-    "revised": "2026-12-22T00:03-05:00",
+    "sha256": "d409b78f3c28b0ef65ff1633335d7bd536027b5dfc096190a84ae40cc1455dd4",
+    "revised": "2026-12-22T00:08-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "benchmark/README.md": {

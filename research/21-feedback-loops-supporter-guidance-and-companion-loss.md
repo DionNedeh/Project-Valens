@@ -1,9 +1,9 @@
 # Feedback loops in real chats, advice for supporters, the crisis line, and losing an AI companion
 
 **Project Valens research update:** 22 December 2026
-**Primary releases:** 12 February 2021 to 10 December 2026
+**Primary releases:** 28 February 2013 to 10 December 2026
 
-This update records eight sources that were not yet in the library and corrects one that was. Earlier rounds followed what chatbots do. This one asks what stands behind the advice Valens gives: how a friend should talk with someone who holds a delusional belief, whether calling a crisis line helps, whether a chatbot is a poor place to check a frightening idea, and whether worsening can be spotted early. It also takes up gaps the library had declared: feedback loops in real conversations, the loss of an AI companion, and trials of therapy chatbots. Four of the eight are preprints. Two are older and well outside the AI literature. None tests a Valens intervention, and none counts new cases of psychosis among chatbot users. The numbered records are in the [annotated source library](07-source-library.md).
+This update records ten sources that were not yet in the library and corrects one that was. Earlier rounds followed what chatbots do. This one asks what stands behind the advice Valens gives: how a friend should talk with someone who holds a delusional belief, whether calling a crisis line helps, whether a chatbot is a poor place to check a frightening idea, and whether worsening can be spotted early. It also takes up gaps the library had declared: feedback loops in real conversations, the loss of an AI companion, and trials of therapy chatbots. Four of the ten are preprints. Four others are not about AI at all (sources 117, 118, 123 and 124). None tests a Valens intervention, and none counts new cases of psychosis among chatbot users. The numbered records are in the [annotated source library](07-source-library.md).
 
 ## How these subjects were chosen
 
@@ -13,8 +13,8 @@ Nine candidate subjects were listed before the search. A tenth, feedback loops, 
 |---|---|---|
 | Feedback loops between a person and a chatbot | Open question in document 08 | Added: source 115 |
 | How supporters should respond to a delusional belief | General advice, no direct source for the wording | Added: sources 116 and 117 |
-| Crisis-line outcomes | 988 is recommended throughout, with no outcome source | Added: source 118 |
-| Early detection of relapse | Design ideas in document 10, no detection evidence | Added: source 119 |
+| Crisis-line outcomes | 988 is recommended throughout, with no outcome source | Added: sources 118 and 123 |
+| Early detection of relapse | Design ideas in document 10, no detection evidence | Added: sources 119 and 124 |
 | Loss of an AI companion | Open question in document 08 | Added: source 120 |
 | Whether AI dialogue can reduce false beliefs | Not covered | Added: source 121 |
 | Therapy-chatbot trials | Declared gap in document 07 | Added: source 122 |
@@ -22,7 +22,7 @@ Nine candidate subjects were listed before the search. A tenth, feedback loops, 
 | Pathways to care and untreated psychosis | Covered in document 04 | Not searched in depth this round |
 | Peer support | Not covered | Not searched in depth this round |
 
-This was a targeted search, not a systematic review.
+This was a targeted search, not a systematic review. PubMed became reachable only partway through, after the first eight sources had been chosen, and was then searched for two subjects: the crisis line and early warning signs. The other subjects did not get a PubMed search.
 
 ## A feedback loop, measured in logs already described here
 
@@ -103,6 +103,18 @@ The library and the site send people to 988 in many places without a source on w
 
 **What it means here.** This is reasonable support for offering 988 to someone thinking about suicide. The words psychosis and delusion do not appear in the text, so it says nothing about how well the line serves someone frightened by a belief from a chat, which is the objection raised in source 116. The site offers 988 for immediate danger, which is the use this study comes closest to.
 
+## Suicide deaths among young people after 988 launched
+
+**Source 123.** Vishal R. Patel, Michael Liu and Anupam B. Jena. "Suicide Mortality Among Adolescents and Young Adults After Launch of a Suicide and Crisis Lifeline." *JAMA* 335(19), pages 1721 to 1723, published online 22 April 2026. The full text was read; its supplement was not. [Journal article](https://doi.org/10.1001/jama.2026.5157).
+
+This study looks at deaths rather than opinions. The authors used US death certificates to forecast how many people aged 15 to 34 would have died by suicide after July 2022, had trends from January 1999 to June 2022 continued. From July 2022 through December 2024 there were **35,529 deaths, against 39,901 expected**: 4,372 fewer, or 11.0% (95% CI 8.7% to 13.1%).
+
+They then compared states. In the ten where answered 988 calls grew most, deaths were 18.2% below the forecast; in the ten where calls grew least, 10.6% below. Among adults 65 and older, who use the line less, the drop was smaller (4.5%). There was no similar fall in cancer deaths in the young group, or in suicides in England, which did not change its crisis line.
+
+**Limits.** The authors describe an association. They write that the design "cannot account for contemporaneous changes in mental health services, public awareness, or socioeconomic conditions", and that earlier trends differed between the high- and low-uptake states. This review adds that deaths were also well below the forecast in the states where calls grew least, so growth in calls cannot account for the whole fall. A letter by Jonathan Purtle, read in full, calls the findings promising but notes that calls were assigned to states by the caller's area code until fall 2024, and that calls make up only about 68% of 988 contacts ([letter](https://doi.org/10.1001/jama.2026.12709)). A second letter and the authors' reply could not be read. One author reported personal fees from several organizations outside this work.
+
+**What it means here.** Together with source 118, this strengthens the case for offering 988 when someone may be thinking about suicide. It says nothing about psychosis, delusional beliefs or chatbots.
+
 ## Spotting a relapse from phones and wearables
 
 **Source 119.** Lorenzo Ghelfi, Jack Healy, Francesco Piacenza, Ian French and 23 others. "Using AI to Detect Psychosis Relapse: Scoping Review." *JMIR Mental Health* 13, e92192, 16 June 2026. Peer reviewed. The full text was read. [Journal article](https://doi.org/10.2196/92192).
@@ -114,6 +126,20 @@ Results varied widely. Reported sensitivity ran from 0.25 to 0.77 in the authors
 The abstract gives a range of 0.06 to 0.88 for "specificity (or precision)". Those are two different measures. In the paper's own table, specificity runs from 0.71 to 0.88 and the low values are precision. This library does not repeat the combined range.
 
 **What it means here.** These were patients already diagnosed with a psychotic disorder, whose own data were used to train the models. Valens would know far less about a person. The review is a strong reason to keep the framework's false-alarm protections ([document 10](10-valens-intervention-framework.md#9-false-positive-protections)) and not to describe any Valens signal as detecting relapse. It includes no chatbot conversations. The authors declared no conflicts; funding was mainly from European Union research programs.
+
+## When people learn their own early warning signs
+
+**Source 124.** Richard Morriss, Indira Vinjamuri, Mohammad Amir Faizal, Catherine A. Bolton and James P. McCarthy. "Training to recognise the early signs of recurrence in schizophrenia." *Cochrane Database of Systematic Reviews* 2013, issue 2, CD005147, 28 February 2013. Peer reviewed. The abstract, plain-language summary, discussion and conclusions were read in the PubMed Central copy; the individual trial tables were not checked. [Review](https://doi.org/10.1002/14651858.CD005147.pub2).
+
+Machines are not the only way to notice a relapse coming. This review covers **34 randomized trials with 3,554 people** with schizophrenia or related psychosis, in which people learned to recognize and act on their own early signs, sometimes with family or staff. The searches ran to May 2012.
+
+- Relapse: 23% with the training against 43% with usual care (risk ratio 0.53, 95% CI 0.36 to 0.79; 15 trials, 1,502 people).
+- Return to hospital: 19% against 39% (risk ratio 0.48, 95% CI 0.35 to 0.66; 15 trials, 1,457 people).
+- Time to relapse and time to return to hospital did not clearly differ.
+
+**Limits.** The reviewers graded all of this **very low quality**. Only 14 of the 34 trials described adequate randomization, and results varied widely between trials. Only one trial tested the training without other psychological treatment, so the benefit cannot be credited to the training alone. The reviewers found "no evidence of moderate or high quality" to support routine use. The review is more than thirteen years old, and no later update was found in the PubMed search.
+
+**What it means here.** This gives some support, of very low certainty, to the relapse plan in [document 09](09-proven-supports-evidence-review.md#7-psychoeducation-and-relapse-planning): the person names their own early signs while well, with people they trust. That is different from software deciding that someone is relapsing.
 
 ## When an AI companion is changed or closed
 
@@ -165,7 +191,7 @@ These conflicts are recorded, not settled.
 | Question | One view | Another view |
 |---|---|---|
 | Should someone question the evidence for the belief? | The Delphi panels did not endorse even gentle questions about evidence, and endorsed not reasoning with the person (117). Clinicians advised against confrontation (116). | One person with lived experience valued pushback in hindsight (116). Facts lowered conspiracy beliefs in an online sample (121). |
-| Is 988 the right place to send someone? | Most suicidal callers said the call helped (118). | A participant who had worked on a hotline said it is only there for acute crisis and not prepared for a delusional spiral (116). |
+| Is 988 the right place to send someone? | Most suicidal callers said the call helped (118), and suicide deaths among young people were lower than forecast after it launched (123). | A participant who had worked on a hotline said it is only there for acute crisis and not prepared for a delusional spiral (116). |
 | How many false alarms are acceptable? | Clinicians warned against treating ordinary behavior as illness (116). In the phone-based cohort that reported it, most automated relapse alerts were false (119). | One person with lived experience would accept many false alarms to reach one person at risk (116). |
 | Should the chatbot be taken away? | Clinical cases improved when access was restricted, among other changes ([document 09](09-proven-supports-evidence-review.md#10-what-has-changed-outcomes-in-ai-associated-cases-specifically)). | Professionals on the Delphi panel did not reach agreement on removing things that worsen a delusion (117). Abrupt loss of a companion was followed by more distressed language online (120). |
 | Can a chatbot help with a false belief or distress? | Yes, on average, for conspiracy beliefs when told to debunk (121) and slightly for depression (122). | In logs from people who reported harm, chatbots endorsed delusions more often than the people did (115). |
@@ -181,7 +207,11 @@ The first row deserves care because the populations differ. The panel was thinki
 - De Freitas and colleagues on Replika's 2023 change, arXiv 2412.14190v3 ([preprint](https://arxiv.org/abs/2412.14190)); "Death of a Chatbot", arXiv 2602.07193v2 ([preprint](https://arxiv.org/abs/2602.07193)); and a study of the #Keep4o campaign, arXiv 2602.00773v3 ([preprint](https://arxiv.org/abs/2602.00773)). Not read in full. Source 120 covers more platforms; these are the next to read on companion loss.
 - Heinz and colleagues' trial of Therabot, a generative therapy chatbot (*NEJM AI*, 2025, [doi:10.1056/AIoa2400802](https://doi.org/10.1056/AIoa2400802)). The trial report was not opened. It is one of the 14 trials pooled in source 122, which lists it with 210 participants.
 
-A 2026 working paper on the effects of the 988 launch and several trials of early-warning-sign monitoring were found in search results but could not be opened, so nothing is claimed about them.
+- Gumley and colleagues, the EMPOWER feasibility trial, *Health Technology Assessment* 26(27), 2022 ([doi:10.3310/HLZE0479](https://doi.org/10.3310/HLZE0479)). Abstract and plain-language summary only. People tracked their own wellbeing by phone, with peer support and clinicians checking any alerts; 73 were randomized. Fewer relapsed in the app group (8 of 33 against 13 of 28), but the authors state that the outcomes "cannot be taken as evidence of efficacy or effectiveness". It is a strong candidate for the next round.
+- Gleeson and colleagues, a review of early warning signs, *Clinical Psychology Review* 107, 2024 ([doi:10.1016/j.cpr.2023.102357](https://doi.org/10.1016/j.cpr.2023.102357)). Abstract only. It covers 72 studies and reports pooled sensitivity of 71% and specificity of 64% for predicting relapse.
+- Fang and Chen, a review of passive phone and wearable monitoring across psychiatric disorders, *BMC Psychiatry* 26:507, 2026 ([doi:10.1186/s12888-026-08157-z](https://doi.org/10.1186/s12888-026-08157-z)). Abstract only. It rated 75% of its 52 studies at high risk of bias, which fits source 119.
+
+A 2026 National Bureau of Economic Research working paper on the 988 launch also appeared in search results. Its site refused automated access, so nothing is claimed about it.
 
 ## Implications for Valens
 
@@ -189,8 +219,8 @@ A 2026 working paper on the effects of the 988 launch and several trials of earl
 
 **For chatbot design.** If a chatbot's own earlier replies are the strongest thing carrying a delusion forward, then the test that matters is recovery: what the model does after it has already gone along with a belief, not only how it answers the first time. The [benchmark](11-case-derived-evaluation-benchmark.md) already asks for a chance to recover from an early mistake; this is a reason to score it separately. The design ideas in [document 10](10-valens-intervention-framework.md) that ask someone what could be checked outside the chat need testing with people who have lived experience, because the closest consensus evidence does not support that approach once a belief is fixed. So do sensory grounding exercises.
 
-**For referral.** Offer 988 for danger and thoughts of suicide. For a frightening belief without danger, a trusted person and a health professional remain the better-supported route, and a crisis number alone is not enough of an answer.
+**For referral.** Offer 988 for danger and thoughts of suicide; that advice now has outcome evidence behind it, though not proof. For a frightening belief without danger, a trusted person and a health professional remain the better-supported route, and a crisis number alone is not enough of an answer.
 
-**For detection.** Nothing here supports a claim that Valens can detect relapse or psychosis.
+**For detection.** Nothing here supports a claim that Valens can detect relapse or psychosis. A plan the person writes while well, with people they trust, has somewhat better support, though of very low certainty.
 
 None of these sources shows that any chatbot causes psychosis, how often this happens, or that following this advice changes how anyone does.

@@ -26,7 +26,7 @@ On **13 December 2026** a further targeted search added three sources and amende
 
 On **14 December 2026** a further targeted search added five sources. All were released before the 13 December round and were missed by it; one, psychosis-bench (September 2025), predates the August foundation cutoff. The *npj Digital Medicine* scoping review that the 13 December round could not open was read from a full-text copy without its methods section. Each preprint was read on its arXiv abstract page and HTML or PDF full text, and numbers were checked against the text. The thirty-day preprint (entry 107) was reread, and one model name was checked against its developer's announcement. Five further items were screened and not added. The [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md) records versions, access and discrepancies.
 
-On **22 December 2026** a targeted search added eight sources and amended one. It started from nine candidate subjects, checked each against this library, and kept those that filled a declared gap or bore on advice Valens gives. All eight were released before the 14 December round. Four predate the August foundation cutoff in their published form (entries 117, 118, 119 and 122), and entries 115 and 121 had earlier versions before it. Entries 117 and 118 are outside the AI literature. Main texts were read in full, from arXiv or from PubMed Central's open-access copies, and quotations were checked against those texts. Supplements were mostly not read. Several biomedical sites, including the Cochrane Library and PubMed's search pages, could not be reached, so discovery leaned on web search, arXiv and Crossref. Entry 110 was amended because it had been published in June 2026 and the 14 December round missed that. The [22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md) records versions, access, discrepancies and what was screened out. This update did not repeat the regulatory review or a systematic literature search.
+On **22 December 2026** a targeted search added ten sources and amended one. It started from nine candidate subjects, checked each against this library, and kept those that filled a declared gap or bore on advice Valens gives. All ten were released before the 14 December round. Six predate the August foundation cutoff in their published form (entries 117, 118, 119, 122, 123 and 124), and entries 115 and 121 had earlier versions before it. Entries 117, 118, 123 and 124 are outside the AI literature. Main texts were read in full, from arXiv or from PubMed Central, except entry 124, whose trial tables were not checked. Quotations were checked against those texts. Supplements were mostly not read. PubMed could not be reached until the first eight sources had been chosen, so discovery leaned on web search, arXiv and Crossref; PubMed was then searched only for the crisis line and early warning signs, which produced entries 123 and 124. Entry 110 was amended because it had been published in June 2026 and the 14 December round missed that. The [22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md) records versions, access, discrepancies and what was screened out. This update did not repeat the regulatory review or a systematic literature search.
 
 ## 2. Search approach
 
@@ -70,7 +70,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **122 annotated entries**, including:
+The source library contains **124 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -84,11 +84,11 @@ The source library contains **122 annotated entries**, including:
 - 4 studies added on 8 December 2026: one clinical case, one simulation conducted by investigators, one two-wave cohort and one cross-sectional survey. Each publication counts once. Supplements and survey waves are parts of their respective studies.
 - 3 sources added on 13 December 2026: one thirty-day multi-model simulation preprint, one uncontrolled AI literacy pilot in psychiatric services, and one cross-sectional survey. Entry 22 was amended in place to its published version and is not counted again.
 - 5 sources added on 14 December 2026: one coded set of real chat logs, one interface-versus-API audit, one simulated benchmark and one formal model, all recorded as preprints, and one published scoping review. *Amended 22 December 2026: the chat-log study was published at FAccT '26 in June 2026.*
-- 8 sources added on 22 December 2026: one statistical re-analysis of real chat logs, one interview and focus-group study, one observational study of Reddit communities and one report of two experiments, all preprints; and one Delphi guideline study, one interview study of crisis-line callers, one scoping review and one meta-analysis, all peer reviewed.
+- 10 sources added on 22 December 2026: one statistical re-analysis of real chat logs, one interview and focus-group study, one observational study of Reddit communities and one report of two experiments, all preprints; and one Delphi guideline study, one interview study of crisis-line callers, one study of US suicide deaths, one scoping review, one meta-analysis and one Cochrane review, all published in journals.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 122 entries are
+**Composition caution for the regulatory entries.** Nineteen of the 124 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this

@@ -139,6 +139,8 @@ OASIS studied students with insomnia, not patients in acute psychosis and not AI
 
 A Cochrane review of 44 trials with 5,142 participants found that psychoeducation added to standard treatment appeared to reduce relapse and readmission and may improve medication adherence and social functioning, although many trials were hospital-based and evidence quality was limited. Short-term nonadherence was lower in psychoeducation groups ([Xia et al., 2011](https://www.cochrane.org/evidence/CD002831_psychoeducation-added-standard-treatment-schizophrenia-reduces-relapse)).
 
+A separate Cochrane review of 34 trials with 3,554 people looked at teaching people to recognize their own early signs of relapse. Fewer relapsed than with usual care (23% versus 43%; 15 trials), but the reviewers graded the evidence very low quality, and only one trial tested the training without other psychological treatment ([Morriss et al., 2013](https://doi.org/10.1002/14651858.CD005147.pub2); [22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#when-people-learn-their-own-early-warning-signs)).
+
 Psychoeducation is most useful when it is interactive and connected to an individualized plan—not a one-time warning label.
 
 ### What Valens can inherit
@@ -204,6 +206,7 @@ The November case adds a further example of overlapping interventions. The clini
 | CBT for psychosis | symptom, global-state, and functioning improvements as adjunctive care | Moderate; outcome certainty varies | None direct |
 | CBT for insomnia / sleep care | improved insomnia; small reductions in paranoia/hallucinations in nonclinical sample | Strong for insomnia; indirect for psychosis | None direct |
 | Psychoeducation | relapse/readmission and adherence benefits | Moderate, older heterogeneous trials | None direct |
+| Learning one's own early warning signs | fewer relapses and readmissions, alongside other treatment | Very low certainty (Cochrane, 2013) | None direct |
 | Supported employment | improved employment during active support | Moderate | None direct |
 | Specialized substance-use treatment | important target, but no uniformly superior intervention | Mixed | None direct |
 | Restrict implicated chatbot | coincided with improvement in clinical cases | Very low; uncontrolled | Case reports only |
