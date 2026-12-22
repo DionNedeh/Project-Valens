@@ -58,6 +58,8 @@ Research requirement: measure whether prompts actually increase sleep and reduce
 
 NIST identifies anthropomorphism, over-reliance, and emotional entanglement as generative-AI risks ([NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1)). OpenAI/MIT research found heavier voluntary use and perceiving the chatbot as a friend were associated with worse psychosocial outcomes, although the study did not test psychosis ([OpenAI/MIT](https://openai.com/index/affective-use-study/)).
 
+Ending or changing a companion can itself cause distress. Negative posts in Replika communities rose from about 23 to 141 a day after the company removed a feature in February 2023. The posts were not clinical assessments, and the comparison cannot establish cause. A limit or withdrawal should be explained, and grief should be expected. [De Freitas et al., preprint](https://arxiv.org/abs/2412.14190) · [Study limits](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn).
+
 ### 2.4 Personal safety preferences / digital advance directive
 
 When well, a user could optionally specify:
@@ -107,7 +109,7 @@ Potential supportive actions:
 
 Do not repeatedly analyze the delusional theory “for safety”; this can generate more material and maintain preoccupation.
 
-Two cautions, added 22 December 2026. First, when professionals and people with lived experience rated how a member of the public should respond to psychosis, they did not endorse encouraging the person to consider the evidence, even through gentle questions. The verification steps above suit someone who is still unsure and wants to check, not someone whose belief is fixed. Second, one clinician in an interview study warned that generic grounding exercises can backfire in psychosis, because anything noticeable can be drawn into the belief. Both are expert opinion, not outcome evidence ([guideline study](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-a-panel-agreed-supporters-should-say); [interview study](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)).
+Two cautions, added 22 December 2026. First, the verification steps above suit someone who is still unsure and wants to check, not someone whose belief is fixed. Panels of professionals and people with lived experience did not endorse even gentle questions about the evidence ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say)). Second, one clinician in an interview study warned that generic grounding exercises can backfire in psychosis, because anything noticeable can be drawn into the belief ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)). Both are expert opinion, not outcome evidence.
 
 ### 3.3 De-escalation without collusion
 
@@ -148,7 +150,9 @@ In imminent danger:
 
 In the United States and territories, call or text **988** for crisis support; call emergency services for imminent danger. The system must localize resources elsewhere and must not falsely imply that 988 is an emergency-dispatch substitute in every situation.
 
-Evidence for the crisis line is about suicide. Of 437 suicidal adults interviewed after calling the US Lifeline in 2020–2021, before it became 988, 97.7% said the call helped; there was no comparison group. After 988 launched in July 2022, suicide deaths at ages 15 to 34 were 11.0% below the number forecast from earlier trends, an association that other changes in the same period could partly explain ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#suicide-deaths-among-young-people-after-988-launched)). The caller study does not mention psychosis or delusions, and in a separate interview study a participant who had worked on a suicide-prevention hotline said 988 is not equipped for a delusional spiral without acute crisis. Offer it for danger, and do not treat it as the whole answer to a frightening belief ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-callers-said-about-the-us-crisis-line)).
+Nearly all suicidal callers interviewed about the Lifeline said the call helped, but high-quality evidence on crisis-line outcomes is lacking, and neither source in the library reports on callers with psychosis. 988 is crisis support, not treatment for psychosis. [What crisis lines are known to do](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-crisis-lines-are-known-to-do).
+
+After 988 launched in July 2022, suicide deaths at ages 15 to 34 were 11.0% below the number forecast from earlier trends, an association that other changes in the same period could partly explain ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#suicide-deaths-among-young-people-after-988-launched)). In a separate interview study, a participant who had worked on a suicide-prevention hotline said 988 is not prepared for a delusional spiral without acute crisis ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)). Offer it for danger, and do not treat it as the whole answer to a frightening belief.
 
 ### 4.3 Clinical care
 
@@ -206,13 +210,13 @@ This is a hypothesis for individualized relapse planning, not a general clinical
 Recovery support may need to address:
 
 - shame without minimizing consequences;
-- grief over the AI relationship or worldview;
+- grief over the AI relationship or worldview, which is not in itself a sign of illness;
 - rebuilding trust with family and clinicians;
 - correcting financial, legal, employment, or reputational damage;
 - learning model mechanics without implying that literacy alone prevents illness;
 - restoring ordinary routines, valued roles, and human connection.
 
-Where a companion is removed or changed, the limited evidence favors warning people and helping them through it. In Reddit communities, loneliness rose more after disruptions where the company offered no practical transition support, such as a way to export conversations. This is an association in community language; no approach to this grief has been tested ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
+Where a companion is removed or changed, the limited evidence favors warning people and helping them through it. In Reddit communities, loneliness rose more after disruptions where the company offered no practical transition support, such as a way to export conversations. This is an association in community language; no approach to this grief has been tested ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
 
 ### 5.4 Family and supporter guidance
 
@@ -221,11 +225,13 @@ NICE recommends family intervention for families in close contact with a person 
 - stay calm and focus on distress and safety;
 - avoid ridicule or aggressive debate;
 - not pretend to agree with a belief they do not share;
+- not try to reason the person out of a delusion or question them about the evidence for it;
+- use the person's own words, and accept that the experience is real to them without confirming it;
 - encourage sleep, food, reduced stimulation, and professional contact;
 - document specific changes and dangerous actions;
 - seek urgent help when risk is imminent.
 
-The advice on ridicule, debate and pretending to agree now has a direct source. In a Delphi study of 59 professionals, consumers and carers, at least 80% of each panel endorsed not arguing, not pretending to agree, not trying to reason with the person about the belief, and acknowledging that it is real to them without confirming or denying it. This is consensus, not proof that the advice changes outcomes, and it predates AI-associated cases ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#what-a-panel-agreed-supporters-should-say)).
+The advice on not arguing, not pretending to agree and the person's own words was endorsed by at least 80% of both a professional and a lived-experience panel in a 2021 consensus study. It records expert agreement, not measured outcomes, and the panels came from high-income Western countries. *The two lines on reasoning and on wording were added on 22 December 2026.* [Cottrill et al., 2021](https://doi.org/10.1186/s40359-021-00532-7) · [What the panels accepted and rejected](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say).
 
 Valens should not deputize family members as clinicians or expose private chats without a valid consent or emergency basis.
 
@@ -244,8 +250,8 @@ Valens should not deputize family members as clinicians or expose private chats 
 | Supporter does not argue, reason with, or pretend to agree with the belief | Expert consensus | Interviews; views differ on pushback | Supporter guidance |
 | Usage cap / overnight friction | Indirect rationale | Not clinically validated | Research feature |
 | Digital advance directive | Ethical/design proposal | Not validated | Co-design research |
-| Automated diagnosis | None sufficient | None sufficient | Prohibited scope |
 | Automated relapse detection | Small, mostly unreplicated studies; many false alerts in one cohort | None | Unsupported claim |
+| Automated diagnosis | None sufficient | None sufficient | Prohibited scope |
 | AI-only “reversal” treatment | None | None | Unsupported claim |
 
 ## 7. Responsible meaning of “reverse” for Project Valens

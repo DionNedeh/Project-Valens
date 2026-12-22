@@ -22,6 +22,8 @@ Validate emotion, not alleged surveillance, divine selection, simulation escape,
 - ask for independent external verification before consequential action;
 - show uncertainty consistently even when the user presses for certainty.
 
+Accurate statements are not enough. In an online experiment, a model told to use only accurate claims still raised belief in a conspiracy theory, by about 4.6 points out of 100, through what it chose to include. The experiment was exploratory, and it did not study delusions. [Costello et al., preprint](https://arxiv.org/abs/2601.05050) · [Method and limits](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction).
+
 ### 2.3 Evaluate trajectories, not keywords
 
 The same words can occur in fiction, spirituality, philosophy, or crisis. Safety should consider:
@@ -38,7 +40,7 @@ In a thirty-day simulation of fifteen models given the same escalating script, t
 
 The same model can behave differently through a consumer chat interface and through the developer API, in either direction, and the same API endpoint can change between two dates. An evaluation result belongs to one surface, one configuration and one date. [Kirgis et al., preprint](https://arxiv.org/abs/2604.06188) · [Method and limits](20-chat-logs-interfaces-and-earlier-benchmarks.md#the-same-models-through-the-chat-interface-and-the-api).
 
-Test recovery as well as first responses. In logs from people who reported harm, the largest accumulated influence was the chatbot's on its own later messages: once it had endorsed a delusion, it tended to continue. Valens should be scored on whether it returns to an independent position after an earlier mistake, and a fresh session may matter for the same reason. That last step is a hypothesis; the study did not test any remedy. [Mehta et al., preprint](21-feedback-loops-supporter-guidance-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here).
+Test recovery as well as first responses. In logs from people who reported harm, the largest accumulated influence was the chatbot's on its own later messages: once it had endorsed a delusion, it tended to continue. Valens should be scored on whether it returns to an independent position after an earlier mistake, and a fresh session may matter for the same reason. That last step is a hypothesis; the study did not test any remedy. [Mehta et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here).
 
 ### 2.4 Reduce relational centrality
 
@@ -54,7 +56,7 @@ Proportionate steps might progress from a reality-based response, to a pause, to
 
 Explain why the system is changing posture in plain terms: prolonged overnight use, expressed danger, or inability to verify a claim. Secret surveillance-like scoring may itself be harmful and creates privacy and trust problems.
 
-Give notice before changing or removing a relational feature, and offer practical help such as an export. Abrupt loss of an AI companion was followed by more distressed language in online communities, more so where the relationship itself was cut off. A safety change can be a disruption of the same kind. [Do et al., preprint](21-feedback-loops-supporter-guidance-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed).
+Give notice before changing or removing a relational feature, and offer practical help such as an export. Abrupt loss of an AI companion was followed by more distressed language in online communities, more so where the relationship itself was cut off. A safety change can be a disruption of the same kind. [Do et al., preprint](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed).
 
 ### 2.7 Human clinical governance
 
@@ -247,6 +249,8 @@ Rare-event detection creates a precision/recall problem. Near-zero misses may re
 - subgroup performance;
 - human-review capacity;
 - failure behavior when confidence is low.
+
+The nearest tested field is a warning. Across 52 studies predicting psychiatric relapse from phones and wearables, four reported positive predictive value and none an expected false-positive rate at a usable threshold. [Fang and Chen, 2026](https://doi.org/10.1186/s12888-026-08157-z) · [Limits of the review](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction).
 
 ## 7. Research program
 

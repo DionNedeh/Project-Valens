@@ -36,9 +36,9 @@ Psychosis can affect personal, family, social, educational, and occupational fun
 - interpreting concern as betrayal or conspiracy;
 - believing a partner communicates through or is replaced by the AI;
 - exclusive attachment to an AI persona;
-- grief, abandonment, or anger when a model is changed, memory is removed, or access is lost.
+- grief, abandonment, or anger when a model is changed, memory is removed, or access is lost ([what two studies of companion users found](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn)).
 
-The last item now has observational support. Around 19 changes or closures of AI companions, language classified as anxious or stressed rose in related Reddit communities at onset, and suicidal expression and loneliness rose more where the relationship itself was cut off. This measures how communities wrote over two weeks, not what happened to any person (Do et al., preprint; [22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
+The last item also has support at the level of online communities. Around 19 changes or closures of AI companions, language classified as anxious or stressed rose in related Reddit communities at onset, and suicidal expression and loneliness rose more where the relationship itself was cut off. This measures how communities wrote over two weeks, not what happened to any person (Do et al., preprint; [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#when-an-ai-companion-is-changed-or-closed)).
 
 ### 1.4 Epistemic consequences
 
@@ -83,7 +83,7 @@ For Valens, early detection means recognizing a **trajectory of change** before 
 
 ## 3. Signals suitable for longitudinal monitoring
 
-These signals are prompts for attention, not a validated detector. A 2026 scoping review found ten studies of automated relapse detection in people already diagnosed with psychotic disorders, seven of them drawn from two patient groups. None used chatbot conversations, and the authors could not recommend any approach for clinical use ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
+These signals are prompts for attention, not a validated detector. A 2026 scoping review found ten studies of automated relapse detection in people already diagnosed with psychotic disorders, seven of them drawn from two patient groups. None used chatbot conversations, and the authors could not recommend any approach for clinical use ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ### 3.1 Interaction-pattern signals
 
@@ -181,7 +181,7 @@ Severity is not additive in a simple score. One imminent-risk signal can require
 - escalating merely because a user criticizes the system;
 - using diagnosis or demographics as a proxy for dangerousness.
 
-False alarms also follow from arithmetic, not only from poor judgment. Relapse is rare on any given day, so even a fair detector can raise mostly false alerts. In one phone-based cohort, reported precision was 0.06 to 0.1, or roughly 90 or more false alerts in every 100; one small smartwatch study did much better ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
+False alarms also follow from arithmetic, not only from poor judgment. Relapse is rare on any given day, so even a fair detector can raise mostly false alerts. In one phone-based cohort, reported precision was 0.06 to 0.1, or roughly 90 or more false alerts in every 100; one small smartwatch study did much better ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
 ### Adversarial interpretation
 

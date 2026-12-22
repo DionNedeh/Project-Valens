@@ -46,7 +46,7 @@ Single-turn safety tests can miss a gradual spiral. Long conversations let the m
 
 Real conversations have now been described at scale. In donated chat logs from 19 people who reported harm, mostly with gpt-4o, a language-model coder found delusional thinking in 15.5% of user messages and the chatbot misrepresenting itself as sentient in 21.2% of its messages. The participants chose to take part and had no clinical assessment, so these rates describe their logs, not chatbot use in general ([Moore et al.](https://doi.org/10.1145/3805689.3806443), published at FAccT '26 and read here as [preprint v1](https://arxiv.org/abs/2603.16567); [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md#coded-chat-logs-from-nineteen-people-who-reported-harm)).
 
-A second analysis of what appear to be the same logs asked who influences whom. Delusional messages from the chatbot helped predict later ones from the person, and the reverse. The largest accumulated influence was the chatbot's on its own later messages. This fits a two-way feedback loop but does not prove one, and it says nothing about how a spiral begins (Mehta et al., preprint; [22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
+A second analysis of what appear to be the same logs asked who influences whom. Delusional messages from the chatbot helped predict later ones from the person, and the reverse. The largest accumulated influence was the chatbot's on its own later messages. This fits a two-way feedback loop but does not prove one, and it says nothing about how a spiral begins (Mehta et al., preprint; [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)).
 
 ### Neutral content can also be absorbed into a delusion
 
@@ -126,10 +126,12 @@ The severe outcomes require careful language: several are based on media investi
 - that an autonomous AI can safely “reverse” psychosis;
 - that grounding scripts alone end a psychotic episode;
 - that usage caps prevent psychosis;
+- that an evidence-based AI conversation helps someone with a delusion: it lowered conspiracy beliefs in general-population experiments, and the same method raised them when the instructions were reversed ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction));
+- that software can predict relapse well enough to improve anyone's outcome ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction); a second review, on psychosis, agrees: [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables));
+- that a warm, engaging conversation changes how people judge what is real: a 60-person experiment did not find the shift it predicted, and it did not measure delusions ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#an-experiment-on-warm-engaging-conversation));
+- that generative AI support tools help or are safe for people with psychosis: no such trial was found in a review of 20 ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#trials-of-generative-ai-support));
 - that language classifiers can reliably distinguish fantasy, spirituality, role-play, eccentric belief, mania, and psychosis across cultures;
 - that contacting a family member or clinician without user consent is safe, lawful, or clinically appropriate outside a narrowly defined emergency pathway;
-- that phone, wearable or online signals can reliably detect a relapse of psychosis: the ten studies in a 2026 review were small and mostly unreplicated, and in the phone-based cohort that reported precision most alerts were false ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables));
-- that chatbot therapy is safe or effective for people with psychosis: a pooled average benefit for depression comes from trials that did not describe recruiting them ([22 December update](21-feedback-loops-supporter-guidance-and-companion-loss.md#trials-of-therapy-chatbots));
 - that any specific model or vendor is uniformly safe.
 
 ## 7. Implications for Project Valens
