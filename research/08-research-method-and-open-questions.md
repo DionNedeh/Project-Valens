@@ -32,6 +32,8 @@ A **parallel round on 22 December 2026** also began from a list of nine candidat
 
 A **third round**, searched on 21 December and published on 22 December 2026, worked differently. Instead of searching for new publications, it listed advice and design ideas that Valens already uses without a direct source, and looked for the best primary evidence on each. It found ten sources. Three were already entered by the two rounds above (115, 119 and 124), so it added seven and gave fuller detail on those three. Five of the seven are not about chatbots. One was read as an abstract only and one in selected passages. It also recorded that entries 123 and 124 have been published in journals. [Document 23](23-stepping-back-crisis-line-waits-and-warning-signs.md) records versions, access and discrepancies, and explains why it entered the shared-delusion review that the other two rounds set aside. This was a targeted search without independent double screening. It did not repeat the regulatory review or a systematic literature search.
 
+A **fourth round on 22 December 2026** started from what [document 20](20-chat-logs-interfaces-and-earlier-benchmarks.md) had left unverified and from the candidates that documents 20 to 23 had named and not read. It closed one check, on the scoping review in entry 113, and left two open after reading more of each source. It added seven sources. Four had been named by earlier rounds and three were found by search; one, published in January 2026, predates the August foundation cutoff and had been missed. One source was read as an abstract only and one from a conference poster. Three publishers refused automated access. The texts read were stored copies of PubMed Central, open-access journal pages and arXiv, retrieved between 28 September and 19 December 2026 where a date was given, so a later version or correction would not have been seen. The main figures were checked a second time against the same text. [Document 24](24-symptoms-over-time-lived-experience-and-model-changes.md) records versions, access and what could not be verified. This was a targeted search without independent double screening. It did not repeat the regulatory docket review.
+
 ## 2. Search approach
 
 Targeted web and scholarly searches combined the following concept groups:
@@ -74,7 +76,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **141 annotated entries**, including:
+The source library contains **148 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -91,10 +93,11 @@ The source library contains **141 annotated entries**, including:
 - 11 sources added on 22 December 2026: four systematic reviews with or without meta-analysis on psychosis care, crisis lines and relapse prediction, one meta-analysis of generative AI trials, one expert-consensus study, one interview study of crisis-line callers, and four preprints on AI persuasion and AI companions. Most are not about AI-associated psychosis.
 - 9 more sources from a parallel round on 22 December 2026: one statistical re-analysis of real chat logs, one laboratory experiment, one interview and focus-group study, one observational study of Reddit communities and one report of two online experiments, all preprints; and one study of US suicide deaths, one scoping review, one meta-analysis and one Cochrane review, all published in journals.
 - 7 more sources from a third round, published on 22 December 2026: one randomized trial of a break from chatbots (preprint), one study of 988 waiting times, one systematic review and one feasibility trial on early warning signs, two reviews of shared-delusion cases, and one Perspective with simulations. Entries 123 and 124 were amended in place to record journal publication and are not counted again.
+- 7 more sources from a fourth round on 22 December 2026: one two-wave survey with a psychotic-like-experiences outcome (abstract only), one national survey of AI use and depressive symptoms, one interview study read from its poster, one study of posts after a model was withdrawn (preprint), one systematic review of companion loss, one vendor's report on its own product (preprint), and one commentary. Entry 113 was amended in place and is not counted again.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 141 entries are
+**Composition caution for the regulatory entries.** Nineteen of the 148 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this
@@ -128,7 +131,7 @@ had their operative text read.
 The Japanese cohort extends the evidence beyond Western samples and measures mental health needs before follow-up AI use. It does not establish when respondents first used AI or track new psychosis after exposure. The US survey measures symptoms and use over overlapping periods. [Study designs and denominators](18-clinical-case-simulated-conversations-and-help-seeking.md).
 
 - Does intensive chatbot use independently raise risk after controlling for sleep, stress, substances, diagnosis, and prodromal symptoms?
-- Does emerging psychosis primarily cause heavy AI use, or do both processes form a feedback loop? **This is now a sharpened question rather than a speculative one:** a cross-sectional survey has established that the association exists among young adults aged 18–25, while stating that its direction is unresolved ([Buck and Maheux, 2026](https://www.jmir.org/2026/1/e85038)). Answering it requires a longitudinal design. *Partly addressed within conversations on 22 December 2026: in logs from 19 people who reported harm, influence between person and chatbot ran both ways ([entry 126](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)). That is statistical prediction in a self-selected group. It does not show how a spiral starts or whether AI use raises risk.*
+- Does emerging psychosis primarily cause heavy AI use, or do both processes form a feedback loop? **This is now a sharpened question rather than a speculative one:** a cross-sectional survey has established that the association exists among young adults aged 18–25, while stating that its direction is unresolved ([Buck and Maheux, 2026](https://www.jmir.org/2026/1/e85038)). Answering it requires a longitudinal design. *Partly addressed within conversations on 22 December 2026: in logs from 19 people who reported harm, influence between person and chatbot ran both ways ([entry 126](22-feedback-loops-lived-experience-and-companion-loss.md#a-feedback-loop-measured-in-logs-already-described-here)). That is statistical prediction in a self-selected group. It does not show how a spiral starts or whether AI use raises risk. A two-wave survey added the same day found that addiction-like AI use predicted psychotic-like experiences a month later; only its abstract was read, and it is not known whether the reverse path was tested ([entry 142](24-symptoms-over-time-lived-experience-and-model-changes.md#symptoms-measured-one-month-later)).*
 - Which model behaviors materially change conviction or action?
 
 ### Prediction

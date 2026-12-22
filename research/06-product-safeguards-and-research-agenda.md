@@ -113,6 +113,8 @@ Candidate interventions:
 
 A two-week break from AI assistants slightly reduced loneliness in a randomized trial of ordinary users. Participants were paid and the services were blocked, so the result does not show that in-product friction works. Friction needs its own test ([Zhao et al., preprint](https://arxiv.org/abs/2611.25263); [limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
 
+When a restriction or a model change takes something away, explain it and leave the person a choice wherever that is safe. After a general assistant's model was withdrawn in August 2025, posts about losing a choice were framed as a matter of rights nearly twice as often as other posts. That study measured public posts over nine days, not health. [Lai, preprint](https://arxiv.org/abs/2602.00773) · [Method and limits](24-symptoms-over-time-lived-experience-and-model-changes.md#when-a-company-withdrew-a-model).
+
 ### Layer 5 — human handoff
 
 - trusted contact selected in advance;
@@ -244,6 +246,8 @@ Record whether each session starts a new chat, continues a thread, or can access
 - no new dependence on Valens;
 - user and supporter acceptability;
 - outcomes at 24 hours, 7 days, and longer follow-up.
+
+Count the people who stopped using the product, and look at individuals as well as averages. One vendor's report on its own mental health chatbot found no change in the average answer to a single grandiosity question among 1,284 users who were still answering at four weeks. It had no comparison group and did not say how many users had left, so it cannot show the product is safe. Heavy use should be reported as something to examine, not as success. [Van Swearingen et al., first-party preprint](https://arxiv.org/abs/2606.28241) · [Method and limits](24-symptoms-over-time-lived-experience-and-model-changes.md#a-product-built-for-mental-health-reported-by-the-company-that-makes-it).
 
 ### Safety-performance requirements
 
