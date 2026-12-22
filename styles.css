@@ -648,6 +648,20 @@ legend {
   color: var(--sage-700);
 }
 
+.earlier-findings {
+  margin-top: 1.25rem;
+}
+
+.earlier-findings > summary {
+  padding: 0.75rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.earlier-findings > .sources {
+  margin-top: 0.5rem;
+}
+
 .list-title {
   margin-top: 2.5rem;
 }

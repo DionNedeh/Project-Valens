@@ -205,6 +205,8 @@ The first row deserves care because the populations differ. The panel was thinki
 
 Document 21 lists its own screened items. Shared delusion (Arnone and colleagues, 2006) was read in both rounds and left out of both.
 
+*Update, 22 December 2026: a third round has since entered four of the items here and in document 21. Arnone is entry 139, Dohnány (now published in* Nature Mental Health*) is entry 141, and Gleeson and EMPOWER, read here as abstracts, are entries 137 and 138 with more of the text read ([document 23](23-stepping-back-crisis-line-waits-and-warning-signs.md)).*
+
 - Dohnány and colleagues, "Technological folie à deux", arXiv 2507.19218v3 ([preprint](https://arxiv.org/abs/2507.19218)). A perspective that proposes the feedback loop source 126 goes on to test. No new data.
 - Ohlhorst, "'AI Psychosis' as folie à 1.1", PsyArXiv, version 3, 10 December 2026 ([preprint](https://doi.org/10.31234/osf.io/fcg7s_v3)). Abstract only, from Crossref; a philosophical argument about trust.
 - Yang and colleagues, the CHI 2026 poster on lived experience that [document 20](20-chat-logs-interfaces-and-earlier-benchmarks.md#screened-and-not-added) named as a candidate. Crossref confirms it was published on 13 April 2026 ([doi:10.1145/3772363.3798453](https://doi.org/10.1145/3772363.3798453)), but the publisher's site refused automated access and it is still unread. It remains a candidate.

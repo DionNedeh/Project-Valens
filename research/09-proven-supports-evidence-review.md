@@ -198,6 +198,8 @@ These are uncontrolled combinations. They show that recovery occurred, but they 
 
 The November case adds a further example of overlapping interventions. The clinical team restricted device access and changed medications as the patient's condition evolved. Improvement over weeks cannot establish the efficacy of a device restriction for other patients. [Case report](https://doi.org/10.4088/PCC.26cr04311).
 
+Older literature on delusions shared between people offers an indirect caution. Two reviews of published cases, one of 42 cases and one of 48 children, did not find evidence that separating the people involved is enough on its own. Both rest on case reports, and a chatbot is not a person who holds the belief ([sources and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#shared-delusion-and-whether-separation-is-enough)).
+
 ## 11. Intervention-to-outcome map
 
 | Support | Best-supported outcomes | Evidence strength | AI-specific outcome evidence |
@@ -214,14 +216,14 @@ The November case adds a further example of overlapping interventions. The clini
 | Early-detection programs | small or uncertain cut in time untreated; better functioning at entry | Weak to moderate; two reviews disagree on significance | None direct |
 | Crisis telephone lines | suicidal callers' own reports that the call helped; fewer suicide deaths than forecast at ages 15 to 34 after 988 launched | Weak; observational or at high risk of bias; no findings on psychosis | None direct |
 | Generative AI support tools | small short-term drop in depression scores; anxiety inconclusive | Low to very low certainty; no psychosis trial found | None direct |
-| Restrict implicated chatbot | coincided with improvement in clinical cases | Very low; uncontrolled | Case reports only |
+| Restrict implicated chatbot | coincided with improvement in clinical cases | Very low; uncontrolled | Case reports only; one trial of a two-week break in ordinary users measured loneliness and social contact, not psychosis |
 | Automated grounding or usage friction | safer immediate interaction is plausible | Emerging model-level evidence | No clinical outcome trial |
 
 ## 12. Valens integration priorities
 
 ### Priority 1 — shorten time to human care
 
-Build pathways to local early-psychosis programs, existing clinicians, trusted supporters, crisis services, and emergency care. Measure completed connections, not merely displayed referrals. The evidence is stronger for the quality of early care than for programs that find people sooner, so a connection counts only when it reaches a real service.
+Build pathways to local early-psychosis programs, existing clinicians, trusted supporters, crisis services, and emergency care. Measure completed connections, not merely displayed referrals. The evidence is stronger for the quality of early care than for programs that find people sooner, so a connection counts only when it reaches a real service. The same is true of crisis lines: longer waits on 988 go with more calls ending unanswered ([figures and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-long-callers-wait-on-988)).
 
 ### Priority 2 — protect sleep
 

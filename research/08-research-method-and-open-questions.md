@@ -30,6 +30,8 @@ On **22 December 2026** a further round looked for subjects missing from the lib
 
 A **parallel round on 22 December 2026** also began from a list of nine candidate subjects and was carried out without knowledge of the first. Two of its sources were already entered (115 and 119), so it added nine and amended one. Six of the nine were released before the August foundation cutoff in their published form or an earlier version (entries 126, 129, 130, 131, 133 and 134). Entry 127, posted on 15 December, was added because the first round had named it and could not open it. Main texts were read in full, from arXiv or from PubMed Central, except entry 131, whose trial tables were not checked. Quotations were checked against those texts. Supplements were mostly not read. PubMed was searched only for the crisis line and early warning signs. Entry 110 was amended because it had been published in June 2026 and the 14 December round missed that. [Document 22](22-feedback-loops-lived-experience-and-companion-loss.md) records versions, access, discrepancies and what was screened out. This round did not repeat the regulatory review or a systematic literature search either.
 
+A **third round**, searched on 21 December and published on 22 December 2026, worked differently. Instead of searching for new publications, it listed advice and design ideas that Valens already uses without a direct source, and looked for the best primary evidence on each. It found ten sources. Three were already entered by the two rounds above (115, 119 and 124), so it added seven and gave fuller detail on those three. Five of the seven are not about chatbots. One was read as an abstract only and one in selected passages. It also recorded that entries 123 and 124 have been published in journals. [Document 23](23-stepping-back-crisis-line-waits-and-warning-signs.md) records versions, access and discrepancies, and explains why it entered the shared-delusion review that the other two rounds set aside. This was a targeted search without independent double screening. It did not repeat the regulatory review or a systematic literature search.
+
 ## 2. Search approach
 
 Targeted web and scholarly searches combined the following concept groups:
@@ -72,7 +74,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **134 annotated entries**, including:
+The source library contains **141 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -88,10 +90,11 @@ The source library contains **134 annotated entries**, including:
 - 5 sources added on 14 December 2026: one coded set of real chat logs, one interface-versus-API audit, one simulated benchmark and one formal model, all recorded as preprints, and one published scoping review. *Amended 22 December 2026: the chat-log study was published at FAccT '26 in June 2026.*
 - 11 sources added on 22 December 2026: four systematic reviews with or without meta-analysis on psychosis care, crisis lines and relapse prediction, one meta-analysis of generative AI trials, one expert-consensus study, one interview study of crisis-line callers, and four preprints on AI persuasion and AI companions. Most are not about AI-associated psychosis.
 - 9 more sources from a parallel round on 22 December 2026: one statistical re-analysis of real chat logs, one laboratory experiment, one interview and focus-group study, one observational study of Reddit communities and one report of two online experiments, all preprints; and one study of US suicide deaths, one scoping review, one meta-analysis and one Cochrane review, all published in journals.
+- 7 more sources from a third round, published on 22 December 2026: one randomized trial of a break from chatbots (preprint), one study of 988 waiting times, one systematic review and one feasibility trial on early warning signs, two reviews of shared-delusion cases, and one Perspective with simulations. Entries 123 and 124 were amended in place to record journal publication and are not counted again.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 134 entries are
+**Composition caution for the regulatory entries.** Nineteen of the 141 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this
@@ -132,7 +135,7 @@ The Japanese cohort extends the evidence beyond Western samples and measures men
 
 - Which longitudinal changes occur early enough to intervene?
 - Can risk detection generalize across language, culture, diagnosis, and platform?
-- What false-positive rate is acceptable for each intervention level? In the nearest tested field, relapse prediction from phones and wearables, none of 52 reviewed studies reported an expected false-positive rate at a usable threshold ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction)). Precision was 0.06 to 0.1 in the one phone-based cohort that reported it ([entry 130](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)), and people with lived experience and clinicians disagreed about how many false alarms are tolerable ([entry 128](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)).
+- What false-positive rate is acceptable for each intervention level? In the nearest tested field, relapse prediction from phones and wearables, none of 52 reviewed studies reported an expected false-positive rate at a usable threshold ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction)). Precision was 0.06 to 0.1 in the one phone-based cohort that reported it ([entry 130](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)), and people with lived experience and clinicians disagreed about how many false alarms are tolerable ([entry 128](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)). In people already diagnosed, early warning signs flagged about 7 in 10 relapses and wrongly flagged roughly 1 in 3 people who did not relapse ([entry 137](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)). In a general audience, where deterioration is rarer, a larger share of flags would be wrong.
 
 ### Intervention
 
@@ -140,7 +143,7 @@ The Japanese cohort extends the evidence beyond Western samples and measures men
 - Does an evidence-based AI conversation help, harm or do nothing for someone with a delusional belief? It lowered conspiracy beliefs in general-population experiments, which did not study delusions ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction)).
 - **Can a locally hosted open-weight model be made safe enough to carry a Valens deployment?** Delusion confirmation ran at 41–61% of turns for open-weight models versus under 5% for two current frontier models in one simulated evaluation ([document 16](16-clinical-records-open-weight-models-and-trajectory-update.md) §2). This sets privacy-preserving local hosting against measured safety behavior, and the trade-off is currently unquantified for any Valens design.
 - When should the system pause, restrict, or end an interaction?
-- Do prompts to sleep or contact others change real behavior?
+- Do prompts to sleep or contact others change real behavior? One trial found that two weeks without chatbots slightly increased social contact in ordinary users ([document 23](23-stepping-back-crisis-line-waits-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)). It paid people to stop and blocked the services, so it does not show that a prompt would do the same.
 - Can clinician handoff be made useful without creating surveillance or privacy harm?
 
 ### Recovery

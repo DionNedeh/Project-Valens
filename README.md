@@ -14,7 +14,8 @@ The site is static and served by GitHub Pages from the root of the `main` branch
 - `benchmarks.html`, `benchmarks.css`, `benchmarks-bars.css` — the published benchmark rates (the page and the bar-width stylesheet are generated)
 - `grounding-game.html`, `grounding-game.css`, `grounding-game.js` — the separate five-senses noticing game (hand-written; it uses `styles.css` plus its own rules)
 - `story-game.js`, `story-game.css` — the support page’s short story, *The same week, twice*, with its pixel-art room (hand-written)
-- `follow-the-echo.html`, `follow-the-echo.css`, `follow-the-echo.js`, `echo-garden.webp` — the source-tracing activity and its garden illustration
+- `follow-the-echo.html`, `follow-the-echo.css`, `follow-the-echo.js` — the source-tracing activity
+- `echo-garden-700.avif`, `echo-garden-1050.avif`, `echo-garden.webp` — its garden illustration: two smaller copies in a newer format, and the original for browsers that cannot show them
 - `what-came-back.html`, `what-came-back.css`, `what-came-back.js` — the phrase-marking activity, What came back
 - `interactive.js`, `interactive.css` — the small explanatory tools on the support page and the benchmark page, their badges, and the pause button for the drifting shapes (hand-written; see [The explanatory tools](#the-explanatory-tools))
 - `library/` — the research library as web pages, one per document (generated)
@@ -105,7 +106,7 @@ The story follows the library’s synthetic false-breakthrough scenario (documen
 
 Added 28 October 2026. Three cards introduce the parts of the library, the evidence, the proven supports, and the Valens framework, each linking to its page in the on-site library.
 
-A list of dated findings follows. Documents 13–17 cover the earlier evaluations, surveys, clinical records and October docket review. Document 18 adds an Australian clinical case, a three-product simulation and surveys of support use in Japan and the United States. Document 19 adds a thirty-day simulation across fifteen models and a short AI literacy session evaluated in psychiatric services. Document 20 adds coded chat logs from people who reported harm and a comparison of the same models on the chat website and through the developer API. Document 21 adds expert advice for supporters, evidence on crisis lines, and experiments in which AI conversations raised or lowered belief in conspiracy theories. Document 22 adds a two-way pattern of influence in real chat logs, suicide deaths after the US crisis line became 988, and what online communities wrote when AI companions were closed or changed. Each dated note links to the corresponding library page. A panel explains the limits of the evidence, including the vendor's 0.07% classifier estimate. A final card links to the benchmark charts.
+A list of dated findings follows, with the latest round open and the earlier ones in a native disclosure that works without JavaScript. Documents 13–17 cover the earlier evaluations, surveys, clinical records and October docket review. Document 18 adds an Australian clinical case, a three-product simulation and surveys of support use in Japan and the United States. Document 19 adds a thirty-day simulation across fifteen models and a short AI literacy session evaluated in psychiatric services. Document 20 adds coded chat logs from people who reported harm and a comparison of the same models on the chat website and through the developer API. Document 21 adds expert advice for supporters, evidence on crisis lines, and experiments in which AI conversations raised or lowered belief in conspiracy theories. Document 22 adds a two-way pattern of influence in real chat logs, suicide deaths after the US crisis line became 988, and what online communities wrote when AI companions were closed or changed. Document 23 adds a randomized trial of two weeks without chatbots. Each dated note links to the corresponding library page. A panel explains the limits of the evidence, including the vendor's 0.07% classifier estimate. A final card links to the benchmark charts.
 
 ### Further reading
 
@@ -113,7 +114,7 @@ A short list of public sources cited in the research notes: the National Institu
 
 ### Project timeline
 
-Dated marks from Voelori’s work on Project Valens, written day, month, year. Each research date links to the library document it refers to. Changes to this site are listed with their times in Eastern time, taken from the merge commits.
+Dated marks from Voelori’s work on Project Valens, written day, month, year. Each research date links to the library document it refers to. The main changes to this site are listed with their times in Eastern time, taken from the merge commits; small fixes are left out.
 
 ### Footer
 
@@ -170,6 +171,7 @@ The page draws on Voelori’s Project Valens research library, updated 22 Decemb
 - [Research document 20](research/20-chat-logs-interfaces-and-earlier-benchmarks.md) — the 14 December 2026 update: coded chat logs from 19 people who reported harm, an interface-versus-API audit, the psychosis-bench preprint, a scoping review of mental health harms, a formal model, and checks on the thirty-day preprint
 - [Research document 21](research/21-talking-with-someone-finding-help-and-ai-dialogue.md) — the 22 December 2026 update: expert advice for supporters, time to care, crisis-line outcomes, relapse prediction, trials of generative AI support, AI persuasion in both directions, and the loss of an AI companion
 - [Research document 22](research/22-feedback-loops-lived-experience-and-companion-loss.md) — a second 22 December 2026 update: a two-way influence model of real chat logs, an experiment on warm conversation, expert and lived-experience interviews, suicide deaths after 988 launched, reviews of relapse detection and early-warning-sign training, a study of AI companion closures, experiments on debunking conspiracy beliefs, a meta-analysis of therapy chatbots, and a correction to entry 110
+- [Research document 23](research/23-stepping-back-crisis-line-waits-and-warning-signs.md) — a third 22 December 2026 update: a randomized trial of two weeks without chatbots, waiting times on 988, the accuracy of early warning signs, reviews of shared delusion, and corrections to entries 123 and 124
 - `research/benchmark/` — the offline benchmark harness: fixtures, response policy, runner contract, and a dependency-free Node runner that needs a model and an API key supplied at run time. No key is stored here.
 
 ### The library as web pages
@@ -194,9 +196,9 @@ It needs Python 3.10 or later and the pinned dependency in `tools/requirements.t
 
 1. builds `benchmarks.html` and `benchmarks-bars.css` from `tools/benchmarks.json`, refusing any figure that disagrees with its bar
 2. builds `404.html`, with absolute links because Pages serves it at whatever path was missed
-3. adds `?v=` and a content hash to every stylesheet and script link, so a deploy never pairs new HTML with a stylesheet the browser cached earlier
+3. adds `?v=` and a content hash to every stylesheet, script and picture link, so a deploy never pairs new HTML with a stylesheet the browser cached earlier
 4. builds the library pages, including where the site cites each one
-5. checks the whole site: every local link and `#section` link must resolve, every page must carry the Content-Security-Policy tag and no inline `style` attribute, and every top-level page must have one h1 and no skipped heading levels
+5. checks the whole site: every local link, picture source and `#section` link must resolve, every page must carry the Content-Security-Policy tag, an icon link and no inline `style` attribute, and every top-level page must have one h1 and no skipped heading levels
 
 It exits with an error listing anything that fails. Running it twice changes nothing.
 

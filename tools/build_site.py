@@ -6,9 +6,9 @@
 2. 404.html
 3. version stamps (?v=<content hash>) on the hand-written pages' stylesheet and script links
 4. the research library, after step 1, because each library page lists where the site cites it
-5. a site check: every local link and #section link resolves, every page carries the
-   Content-Security-Policy meta tag and no inline style attribute, and every non-library
-   page has one h1 and no skipped heading levels
+5. a site check: every local link, picture source and #section link resolves, every page
+   carries the Content-Security-Policy meta tag, an icon link and no inline style attribute,
+   and every non-library page has one h1 and no skipped heading levels
 
 Exits non-zero if any step reports a problem. The site-check workflow runs this and then
 fails if anything it regenerated differs from what was committed.
@@ -55,10 +55,13 @@ def build_404():
 def stamp_hand_written():
     names = "|".join(re.escape(a) for a in VERSIONED_ASSETS)
     pattern = re.compile(rf'((?:href|src)="(?:\.\./)?)({names})(?:\?v=[0-9a-f]+)?"')
+    candidate = re.compile(rf'({names})(?:\?v=[0-9a-f]+)?(?=[\s,]|$)')
     for name in HAND_WRITTEN:
         path = ROOT / name
         text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
         stamped = pattern.sub(lambda m: f'{m.group(1)}{m.group(2)}?v={asset_version(m.group(2))}"', text)
+        stamped = re.sub(r'srcset="([^"]*)"', lambda m: 'srcset="' + candidate.sub(
+            lambda c: f"{c.group(1)}?v={asset_version(c.group(1))}", m.group(1)) + '"', stamped)
         if stamped != text:
             path.write_text(stamped, encoding="utf-8", newline="\n")
             print(f"Stamped asset versions in {name}")
@@ -79,7 +82,10 @@ def check_site():
 
     for path, text in texts.items():
         rel = path.relative_to(ROOT).as_posix()
-        for href in re.findall(r'(?:href|src)="([^"]*)"', text):
+        links = re.findall(r'(?:href|src)="([^"]*)"', text)
+        for srcset in re.findall(r'srcset="([^"]*)"', text):
+            links += [part.split()[0] for part in srcset.split(",") if part.strip()]
+        for href in links:
             if not href or re.match(r"^[a-z][a-z0-9+.-]*:", href, re.I):
                 continue  # external, mailto:, data:
             url, _, fragment = href.partition("#")
@@ -102,6 +108,8 @@ def check_site():
 
         if 'http-equiv="Content-Security-Policy"' not in text:
             problems.append(f"{rel}: no Content-Security-Policy meta tag")
+        if '<link rel="icon"' not in text:
+            problems.append(f"{rel}: no icon link, so browsers ask for a favicon.ico that does not exist")
         if re.search(r'<[a-z][^>]*\sstyle="', text, re.I):
             problems.append(f"{rel}: has an inline style attribute, which the page's policy blocks")
 

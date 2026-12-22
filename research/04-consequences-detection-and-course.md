@@ -183,6 +183,8 @@ Severity is not additive in a simple score. One imminent-risk signal can require
 
 False alarms also follow from arithmetic, not only from poor judgment. Relapse is rare on any given day, so even a fair detector can raise mostly false alerts. In one phone-based cohort, reported precision was 0.06 to 0.1, or roughly 90 or more false alerts in every 100; one small smartwatch study did much better ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#spotting-a-relapse-from-phones-and-wearables)).
 
+The signs themselves are only moderately accurate. In people already diagnosed with a psychotic illness, early warning signs wrongly flagged roughly 1 in 3 people who did not relapse. In a trial of a monitoring app, an algorithm sent 558 alerts across 37 people, and the authors found the alerts were not specific to relapse. Monitoring itself upset some participants. The signals in section 3 are reasons to check in, not grounds for a conclusion about a person ([Gleeson et al., 2023](https://doi.org/10.1016/j.cpr.2023.102357); [Gumley et al., 2022](https://doi.org/10.3310/hlze0479); [figures and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
+
 ### Adversarial interpretation
 
 Once a user believes a system is censoring or testing them, warnings can become evidence. A heavy-handed banner, abrupt persona switch, or unexplained refusal may intensify persecution beliefs. Responses need consistent identity, plain language, transparent limits, and paths to a real person.

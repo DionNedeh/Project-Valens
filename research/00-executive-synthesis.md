@@ -74,6 +74,10 @@ A nationally representative survey of 1,009 US respondents aged 12–21 found 19
 
 Two studies help interpret heavy use. In Japan, greater baseline distress or psychiatric illness was associated with later use of AI for emotional support among people without a usual source of care. In a US young-adult survey, past-month chatbot use coexisted with more help-seeking from friends and family. Neither study measured whether AI changed a person's support network or clinical course. [Koda et al.](https://doi.org/10.1001/jamanetworkopen.2026.44315) · [Russell et al.](https://doi.org/10.1001/jamanetworkopen.2026.47599).
 
+### A break from chatbots has been tested once, in ordinary users
+
+A randomized trial assigned 625 US ChatGPT users to go without AI assistants for 14 days or for one day. The longer break was followed by slightly less loneliness and slightly more contact with people, and by no significant change in emotional state or wider well-being. Participants were not selected for distress, and the main text reports no measure of psychosis. It is a preprint. It gives modest support for offering a pause, and none for calling a pause a treatment ([Zhao et al., 2026](https://arxiv.org/abs/2611.25263); [method and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
+
 ## 4. Who may be more vulnerable
 
 A November case report describes intensive Gemini use by a young adult with preexisting neurodevelopmental conditions, sleep disruption and escalating distress. A single clinical course cannot establish group risk. [Case and evidence limits](18-clinical-case-simulated-conversations-and-help-seeking.md).
@@ -92,6 +96,8 @@ The following are **risk markers, not a prediction that a person will become psy
 - stopping prescribed treatment, rejecting clinicians, or acting on AI-generated “missions.”
 
 One refinement follows from the 2026 survey evidence above: **daily frequency and session count discriminated better than session duration**, which did not discriminate at all. A detector weighted toward long sessions would have missed the pattern that actually separated elevated-risk from low-risk users.
+
+The closest evidence on the accuracy of warning signs comes from people already diagnosed with a psychotic illness. Across the studies that could be pooled, the signs had a sensitivity of 71% and a specificity of 64% for relapse ([Gleeson et al., 2023](https://doi.org/10.1016/j.cpr.2023.102357)). A detector with that accuracy would raise mostly false alarms in a general audience ([worked example](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
 
 No validated AI-psychosis risk calculator exists. Product detection must therefore remain probabilistic, conservative, and connected to human review.
 

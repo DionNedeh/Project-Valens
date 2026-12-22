@@ -154,6 +154,8 @@ Nearly all suicidal callers interviewed about the Lifeline said the call helped,
 
 After 988 launched in July 2022, suicide deaths at ages 15 to 34 were 11.0% below the number forecast from earlier trends, an association that other changes in the same period could partly explain ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#suicide-deaths-among-young-people-after-988-launched)). In a separate interview study, a participant who had worked on a suicide-prevention hotline said 988 is not prepared for a delusional spiral without acute crisis ([document 22](22-feedback-loops-lived-experience-and-companion-loss.md#what-clinicians-and-people-with-lived-experience-suggest)). Offer it for danger, and do not treat it as the whole answer to a frightening belief.
 
+Showing the number is not the same as reaching help. From 2023 to 2025, an average of 10.0% of in-state 988 calls ended before a counselor answered, and more did so where waits were longer ([Montoya et al., 2026](https://doi.org/10.1001/jamahealthforum.2026.4592); [limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-long-callers-wait-on-988)). In the interview study, 40.8% of callers had had suicidal thoughts again by the time they were interviewed, on average 13 days after the call, so one call may not be enough.
+
 ### 4.3 Clinical care
 
 NICE recommends prompt specialist assessment and early-intervention services for possible psychosis. Established care may include:
@@ -233,6 +235,8 @@ NICE recommends family intervention for families in close contact with a person 
 
 The advice on not arguing, not pretending to agree and the person's own words was endorsed by at least 80% of both a professional and a lived-experience panel in a 2021 consensus study. It records expert agreement, not measured outcomes, and the panels came from high-income Western countries. *The two lines on reasoning and on wording were added on 22 December 2026.* [Cottrill et al., 2021](https://doi.org/10.1186/s40359-021-00532-7) · [What the panels accepted and rejected](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say).
 
+The guideline that came out of that study adds wording for one situation: if the person feels threatened, a helper can say calmly that they see no threat, and offer to stay ([details](23-stepping-back-crisis-line-waits-and-warning-signs.md#details-added-to-entries-115-119-and-124)).
+
 Valens should not deputize family members as clinicians or expose private chats without a valid consent or emergency basis.
 
 ## 6. Evidence matrix for proposed interventions
@@ -245,7 +249,7 @@ Valens should not deputize family members as clinicians or expose private chats 
 | Family intervention | Guideline-supported | None specific | Human-delivered support |
 | Clinician-managed medication | Guideline-supported when indicated | Case reports | Never autonomously managed |
 | Sleep restoration | Strong risk rationale | Recurrent case factor | Core supportive target |
-| Pause/restrict implicated chatbot | Plausible environmental management | Case reports only | Proportionate, testable safeguard |
+| Pause/restrict implicated chatbot | Plausible environmental management; case reviews of shared delusion do not show separation alone is enough | Case reports; one trial of a two-week break in ordinary users, without clinical outcomes | Proportionate, testable safeguard |
 | Non-collusive model response | Clinical-practice rationale | Model evaluations | Core model behavior |
 | Supporter does not argue, reason with, or pretend to agree with the belief | Expert consensus | Interviews; views differ on pushback | Supporter guidance |
 | Usage cap / overnight friction | Indirect rationale | Not clinically validated | Research feature |

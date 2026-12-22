@@ -163,6 +163,8 @@ A search also listed a published conference version of Moore et al. (entry 110).
 
 **Update, later on 22 December 2026.** A parallel round, recorded in [document 22](22-feedback-loops-lived-experience-and-companion-loss.md), opened several of these. Both preprints on AI-associated delusions are now in the library as entries 127 and 128. One study of 988 and suicide deaths was read and is entry 129. The abstracts of the EMPOWER trial and the Gleeson review were read and are described there. The conference version of entry 110 was confirmed through Crossref, though not read, and that entry has been amended. This document first gave two authors of source 115, Fairlie A. Cottrill and Fiona L. Blee, each other's first names; that is now corrected.
 
+**Second update, 22 December 2026.** [Document 23](23-stepping-back-crisis-line-waits-and-warning-signs.md) records a third round. It enters the shared-delusion review as entry 139, labeled as an analogy, and reads more of the Gleeson review and the EMPOWER trial than their abstracts (entries 137 and 138). It also corrects two statements above: source 124 has since appeared in a journal in a longer form, and source 123 was published in *PNAS* on 23 November 2026 ([corrections](23-stepping-back-crisis-line-waits-and-warning-signs.md#corrections)).
+
 ## Implications for Valens
 
 **Supporter guidance now has a source.** Documents 05 and the site already said to stay calm, not argue and not pretend to agree. Expert panels endorsed all three. They add two things worth using: use the person's own words, and say the experience is real to them without confirming it.

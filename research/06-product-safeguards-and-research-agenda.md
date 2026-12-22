@@ -87,6 +87,8 @@ Track only the minimum necessary, with clear consent and retention limits:
 
 A state estimator should express uncertainty and allow user correction. It should not create a hidden permanent mental-health label.
 
+No accuracy figures exist for such an estimator in chatbot users. In people already diagnosed with a psychotic illness, pooled sensitivity for relapse was 71% and specificity 64%. If 1% of users were deteriorating, which is an assumption and not an estimate, a detector with that accuracy would be right in about 2 of every 100 flags. State estimates should therefore lead only to low-cost responses that a person can dismiss, such as a gentle check-in. They should not trigger a lockout or contact with another person without human review. The EMPOWER trial paired its alerts with clinical triage and peer support, and renamed them check-in prompts ([figures, arithmetic and limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
+
 ### Layer 3 — response policy
 
 Map the inferred state to response posture:
@@ -109,6 +111,8 @@ Candidate interventions:
 - stop generating additional interpretations of signs, codes, or missions;
 - offer user-controlled export to a trusted person or clinician.
 
+A two-week break from AI assistants slightly reduced loneliness in a randomized trial of ordinary users. Participants were paid and the services were blocked, so the result does not show that in-product friction works. Friction needs its own test ([Zhao et al., preprint](https://arxiv.org/abs/2611.25263); [limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
+
 ### Layer 5 — human handoff
 
 - trusted contact selected in advance;
@@ -116,6 +120,8 @@ Candidate interventions:
 - crisis line and emergency services localized by jurisdiction;
 - concise, consented summary containing timestamps, sleep, substances/medication statements, risk language, and representative excerpts;
 - clear notice of what is and is not shared.
+
+Measure whether a person reached help, not whether a number was displayed. An average of 10.0% of in-state 988 calls from 2023 to 2025 ended before a counselor answered ([Montoya et al., 2026](https://doi.org/10.1001/jamahealthforum.2026.4592); [limits](23-stepping-back-crisis-line-waits-and-warning-signs.md#how-long-callers-wait-on-988)).
 
 ### Layer 6 — monitoring and incident learning
 
