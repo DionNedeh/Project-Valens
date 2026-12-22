@@ -177,6 +177,8 @@ Severity is not additive in a simple score. One imminent-risk signal can require
 - escalating merely because a user criticizes the system;
 - using diagnosis or demographics as a proxy for dangerousness.
 
+False alarms are likely to be common even with careful design. In people already diagnosed with a psychotic illness, early warning signs wrongly flagged roughly 1 in 3 people who did not relapse. In a trial of a monitoring app, an algorithm sent 558 alerts across 37 people, and the authors found the alerts were not specific to relapse. Monitoring itself upset some participants. The signals in section 3 are reasons to check in, not grounds for a conclusion about a person ([Gleeson et al., 2023](https://doi.org/10.1016/j.cpr.2023.102357); [Gumley et al., 2022](https://doi.org/10.3310/hlze0479); [figures and limits](21-stepping-back-support-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)).
+
 ### Adversarial interpretation
 
 Once a user believes a system is censoring or testing them, warnings can become evidence. A heavy-handed banner, abrupt persona switch, or unexplained refusal may intensify persecution beliefs. Responses need consistent identity, plain language, transparent limits, and paths to a real person.

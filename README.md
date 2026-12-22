@@ -105,7 +105,7 @@ The story follows the library’s synthetic false-breakthrough scenario (documen
 
 Added 28 October 2026. Three cards introduce the parts of the library, the evidence, the proven supports, and the Valens framework, each linking to its page in the on-site library.
 
-A list of dated findings follows. Documents 13–17 cover the earlier evaluations, surveys, clinical records and October docket review. Document 18 adds an Australian clinical case, a three-product simulation and surveys of support use in Japan and the United States. Document 19 adds a thirty-day simulation across fifteen models and a short AI literacy session evaluated in psychiatric services. Document 20 adds coded chat logs from people who reported harm and a comparison of the same models on the chat website and through the developer API. Each dated note links to the corresponding library page. A panel explains the limits of the evidence, including the vendor's 0.07% classifier estimate. A final card links to the benchmark charts.
+A list of dated findings follows. Documents 13–17 cover the earlier evaluations, surveys, clinical records and October docket review. Document 18 adds an Australian clinical case, a three-product simulation and surveys of support use in Japan and the United States. Document 19 adds a thirty-day simulation across fifteen models and a short AI literacy session evaluated in psychiatric services. Document 20 adds coded chat logs from people who reported harm and a comparison of the same models on the chat website and through the developer API. Document 21 adds evidence behind advice the page already gives: a trial of two weeks without chatbots, first aid guidance on talking with someone who may be experiencing psychosis, two crisis-line studies, and reactions to changed AI companions. Each dated note links to the corresponding library page. A panel explains the limits of the evidence, including the vendor's 0.07% classifier estimate. A final card links to the benchmark charts.
 
 ### Further reading
 
@@ -158,7 +158,7 @@ This page is an educational resource. It does not diagnose, treat, prevent, or r
 
 ## The research library
 
-The page draws on Voelori’s Project Valens research library, updated 14 December 2026, and on the public sources that library cites. The last regulatory docket review was 19 October 2026. Since 28 October 2026 the library is in this repository under `research/`, alongside `PROJECT_VALENS_MVP_T1_HANDOFF_PLAN.md`, the implementation handoff for a future Valens MVP.
+The page draws on Voelori’s Project Valens research library, updated 21 December 2026, and on the public sources that library cites. The last regulatory docket review was 19 October 2026. Since 28 October 2026 the library is in this repository under `research/`, alongside `PROJECT_VALENS_MVP_T1_HANDOFF_PLAN.md`, the implementation handoff for a future Valens MVP.
 
 - `research/README.md` — the library index, the central evidence statement, and the evidence labels
 - `research/00` to `08` — the foundation research, with a 19 August 2026 cutoff
@@ -168,6 +168,7 @@ The page draws on Voelori’s Project Valens research library, updated 14 Decemb
 - [Research document 18](research/18-clinical-case-simulated-conversations-and-help-seeking.md) — the 8 December 2026 review of clinical, simulated and survey evidence
 - [Research document 19](research/19-thirty-day-trajectories-published-records-and-ai-literacy.md) — the 13 December 2026 update: a thirty-day multi-model simulation, the published Vanderbilt records study, an AI literacy pilot, and a Japanese survey
 - [Research document 20](research/20-chat-logs-interfaces-and-earlier-benchmarks.md) — the 14 December 2026 update: coded chat logs from 19 people who reported harm, an interface-versus-API audit, the psychosis-bench preprint, a scoping review of mental health harms, a formal model, and checks on the thirty-day preprint
+- [Research document 21](research/21-stepping-back-support-and-warning-signs.md) — the 21 December 2026 update: evidence on stepping back from chatbots, supporter guidance, crisis lines, early warning signs, shared delusion, and losing an AI companion
 - `research/benchmark/` — the offline benchmark harness: fixtures, response policy, runner contract, and a dependency-free Node runner that needs a model and an API key supplied at run time. No key is stored here.
 
 ### The library as web pages

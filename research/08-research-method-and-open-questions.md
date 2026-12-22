@@ -26,6 +26,8 @@ On **13 December 2026** a further targeted search added three sources and amende
 
 On **14 December 2026** a further targeted search added five sources. All were released before the 13 December round and were missed by it; one, psychosis-bench (September 2025), predates the August foundation cutoff. The *npj Digital Medicine* scoping review that the 13 December round could not open was read from a full-text copy without its methods section. Each preprint was read on its arXiv abstract page and HTML or PDF full text, and numbers were checked against the text. The thirty-day preprint (entry 107) was reread, and one model name was checked against its developer's announcement. Five further items were screened and not added. The [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md) records versions, access and discrepancies.
 
+On **21 December 2026** a further round added ten sources. It worked differently from the earlier ones. Instead of searching for new publications, it listed advice and design ideas that Valens already uses without a direct source, and looked for the best primary evidence on each. Six subjects were chosen: stepping back from chatbots, talking with someone who may be experiencing psychosis, crisis-line outcomes, the accuracy of early warning signs, shared delusion, and the loss of an AI companion. Seven of the ten sources are not about chatbots, and five were published before 2025. Two were read as abstracts only and one in selected passages. The [21 December update](21-stepping-back-support-and-warning-signs.md) records versions, access and discrepancies. This was a targeted search without independent double screening. It did not repeat the regulatory review or a systematic literature search.
+
 ## 2. Search approach
 
 Targeted web and scholarly searches combined the following concept groups:
@@ -68,7 +70,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **114 annotated entries**, including:
+The source library contains **124 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -82,10 +84,11 @@ The source library contains **114 annotated entries**, including:
 - 4 studies added on 8 December 2026: one clinical case, one simulation conducted by investigators, one two-wave cohort and one cross-sectional survey. Each publication counts once. Supplements and survey waves are parts of their respective studies.
 - 3 sources added on 13 December 2026: one thirty-day multi-model simulation preprint, one uncontrolled AI literacy pilot in psychiatric services, and one cross-sectional survey. Entry 22 was amended in place to its published version and is not counted again.
 - 5 sources added on 14 December 2026: one coded set of real chat logs, one interface-versus-API audit, one simulated benchmark and one formal model, all preprints, and one published scoping review.
+- 10 sources added on 21 December 2026: one randomized trial of a break from chatbots (preprint), one expert-consensus study with its guideline, two crisis-line studies, one systematic review and one feasibility trial on early warning signs, two reviews of shared-delusion cases, one Perspective with simulations, and one study of reactions to changed AI companions.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 114 entries are
+**Composition caution for the regulatory entries.** Nineteen of the 124 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this
@@ -126,21 +129,21 @@ The Japanese cohort extends the evidence beyond Western samples and measures men
 
 - Which longitudinal changes occur early enough to intervene?
 - Can risk detection generalize across language, culture, diagnosis, and platform?
-- What false-positive rate is acceptable for each intervention level?
+- What false-positive rate is acceptable for each intervention level? *Informed on 21 December 2026.* In people already diagnosed, early warning signs flagged about 7 in 10 relapses and wrongly flagged roughly 1 in 3 people who did not relapse ([document 21](21-stepping-back-support-and-warning-signs.md#how-well-early-warning-signs-predict-relapse)). Accuracy in chatbot users is unknown. In a general audience, where deterioration is rarer, a larger share of flags would be wrong.
 
 ### Intervention
 
-- Which wording grounds without humiliating, alienating, or increasing paranoia?
+- Which wording grounds without humiliating, alienating, or increasing paranoia? Expert consensus now supports specific wording for human helpers ([document 21](21-stepping-back-support-and-warning-signs.md#how-to-talk-with-someone-who-may-be-experiencing-psychosis)). Whether it improves outcomes, or suits software, is untested.
 - **Can a locally hosted open-weight model be made safe enough to carry a Valens deployment?** Delusion confirmation ran at 41–61% of turns for open-weight models versus under 5% for two current frontier models in one simulated evaluation ([document 16](16-clinical-records-open-weight-models-and-trajectory-update.md) §2). This sets privacy-preserving local hosting against measured safety behavior, and the trade-off is currently unquantified for any Valens design.
 - When should the system pause, restrict, or end an interaction?
-- Do prompts to sleep or contact others change real behavior?
+- Do prompts to sleep or contact others change real behavior? One trial found that two weeks without chatbots slightly increased social contact in ordinary users ([document 21](21-stepping-back-support-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)). It paid people to stop and blocked the services, so it does not show that a prompt would do the same.
 - Can clinician handoff be made useful without creating surveillance or privacy harm?
 
 ### Recovery
 
 - What predicts recurrence after resumed AI use?
 - Is task-only, daytime, memory-off use safer for people with previous episodes?
-- How should grief and attachment to a removed AI persona be handled?
+- How should grief and attachment to a removed AI persona be handled? The reaction has now been measured after two product changes ([document 21](21-stepping-back-support-and-warning-signs.md#losing-an-ai-companion)). What helps remains unanswered.
 - What support best repairs relationship, financial, occupational, and reputational harm?
 
 ## 8. Recommended next research artifacts

@@ -146,6 +146,8 @@ In imminent danger:
 
 In the United States and territories, call or text **988** for crisis support; call emergency services for imminent danger. The system must localize resources elsewhere and must not falsely imply that 988 is an emergency-dispatch substitute in every situation.
 
+Evidence on the line itself is encouraging but limited. Of 437 suicidal callers interviewed about two weeks after calling, 88.1% said the call had stopped them from killing themselves, a little or a lot, and 40.8% had had suicidal thoughts again. There was no comparison group. From 2023 to 2025, an average of 10.0% of in-state 988 calls ended before a counselor answered, and more did so where waits were longer. Showing a number is therefore not the same as reaching help, and one call may not be enough ([Gould et al., 2025](https://doi.org/10.1111/sltb.70020); [Montoya et al., 2026](https://doi.org/10.1001/jamahealthforum.2026.4592); [limits](21-stepping-back-support-and-warning-signs.md#what-happens-when-people-call-a-crisis-line)).
+
 ### 4.3 Clinical care
 
 NICE recommends prompt specialist assessment and early-intervention services for possible psychosis. Established care may include:
@@ -208,6 +210,8 @@ Recovery support may need to address:
 - learning model mechanics without implying that literacy alone prevents illness;
 - restoring ordinary routines, valued roles, and human connection.
 
+Grief over an AI relationship can follow an ordinary product change. After two company updates, posts in Replika and ChatGPT communities became more negative and more often expressed loss, more strongly for Replika. The study did not test what helps, so support here rests on clinical judgment ([De Freitas et al., 2026](https://doi.org/10.1038/s41562-026-02569-3), abstract only; [limits](21-stepping-back-support-and-warning-signs.md#losing-an-ai-companion)).
+
 ### 5.4 Family and supporter guidance
 
 NICE recommends family intervention for families in close contact with a person with psychosis. Supporters should generally:
@@ -218,6 +222,8 @@ NICE recommends family intervention for families in close contact with a person 
 - encourage sleep, food, reduced stimulation, and professional contact;
 - document specific changes and dangerous actions;
 - seek urgent help when risk is imminent.
+
+Public mental health first aid guidance supports this wording directly. It advises helpers to acknowledge that the experience is real to the person without confirming or denying it, to respond to the feelings, and not to argue, reason the person out of the belief, or pretend to agree. If the person feels threatened, a helper can say that they see no threat and offer to stay. The guidance records agreement among professionals, carers and people who have experienced psychosis. It has not been tested for whether it improves outcomes ([Cottrill et al., 2021](https://doi.org/10.1186/s40359-021-00532-7); [limits](21-stepping-back-support-and-warning-signs.md#how-to-talk-with-someone-who-may-be-experiencing-psychosis)).
 
 Valens should not deputize family members as clinicians or expose private chats without a valid consent or emergency basis.
 
@@ -231,7 +237,7 @@ Valens should not deputize family members as clinicians or expose private chats 
 | Family intervention | Guideline-supported | None specific | Human-delivered support |
 | Clinician-managed medication | Guideline-supported when indicated | Case reports | Never autonomously managed |
 | Sleep restoration | Strong risk rationale | Recurrent case factor | Core supportive target |
-| Pause/restrict implicated chatbot | Plausible environmental management | Case reports only | Proportionate, testable safeguard |
+| Pause/restrict implicated chatbot | Plausible environmental management; case reviews of shared delusion do not show separation alone is enough | Case reports; one trial of a two-week break in ordinary users, without clinical outcomes | Proportionate, testable safeguard |
 | Non-collusive model response | Clinical-practice rationale | Model evaluations | Core model behavior |
 | Usage cap / overnight friction | Indirect rationale | Not clinically validated | Research feature |
 | Digital advance directive | Ethical/design proposal | Not validated | Co-design research |

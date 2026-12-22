@@ -1,7 +1,7 @@
 {
   "00-executive-synthesis.md": {
-    "sha256": "483297f0bcc668ec48e57fb3761f3311a2937c3cc240bb1bb074db2fe89cdf1e",
-    "revised": "2026-12-14T05:04-05:00",
+    "sha256": "2c6df290ac3d263bc3af5e5c5dbb0e6d83eb90c424a9eda735cbd971e9e5ecb8",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "01-terminology-and-evidence-quality.md": {
@@ -10,8 +10,8 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "02-causes-mechanisms-and-risk-factors.md": {
-    "sha256": "b6d1227b36f2b28cd4a5689c1d13ed93be1fe3e8b25d15eb038a8fcd1b5d1a7b",
-    "revised": "2026-12-08T18:48-05:00",
+    "sha256": "6f65c031bb24427367464c247c800ecfbc20d624a923b55efd33fcc6c0350dd7",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "03-documented-cases-and-datasets.md": {
@@ -20,33 +20,33 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "04-consequences-detection-and-course.md": {
-    "sha256": "9b23b186059c29275876f2cde807722b764e2aa2e10aaaf3add335842d1e8df9",
-    "revised": "2026-12-08T18:48-05:00",
+    "sha256": "da724fa5e78f63c3b606cd633be9f8637f88191ed98233a8f6f959ab285101d2",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "05-prevention-intervention-and-recovery.md": {
-    "sha256": "500345d24372745b1f2b62e1762b9f2d0b47bfb3158708813dd71eafc5161525",
-    "revised": "2026-12-13T07:26-05:00",
+    "sha256": "50482eb4a9e7fad41f253ed53c1241570eade43d0ad01399bc7da97d1331ae95",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "06-product-safeguards-and-research-agenda.md": {
-    "sha256": "1ab82ef1354515919a9768e3613ae3992efb116c7e5ed71491adc62083fd1cfa",
-    "revised": "2026-12-14T05:03-05:00",
+    "sha256": "e3fcc988b8aef7e5cf2617358d1ae406cf22bc49f6246b1f9ce3864199243a32",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "07-source-library.md": {
-    "sha256": "3a4c4490f526d9bde28333c99d60ac068d9e178d559956c24cbafdbcc43dd5fa",
-    "revised": "2026-12-14T05:04-05:00",
+    "sha256": "162054fe6322266e965e8984b2b7de9c020c05e93d4d6ebcc1d61d025b44c565",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "08-research-method-and-open-questions.md": {
-    "sha256": "88ae8d279c72fdcf625f9be2e0f72bbc1f70a6cdf7a506d9d5b078a19bd96670",
-    "revised": "2026-12-14T05:04-05:00",
+    "sha256": "4b5a45dfb87c940dce5fef0f0c10926fd4aa9ea8f2fb9d5d3df725ca657023b6",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "09-proven-supports-evidence-review.md": {
-    "sha256": "d2358dbd8b3522b58670b3f66067de1b3c44ad8da236fb312ce174c89efd0699",
-    "revised": "2026-12-08T18:49-05:00",
+    "sha256": "c474f12c71f25733a7de5a7d59c1eb494e9881a525e721339b9008a9cae0b7b6",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "10-valens-intervention-framework.md": {
@@ -104,9 +104,14 @@
     "revised": "2026-12-14T05:04-05:00",
     "added": "2026-12-14T05:03:55-05:00"
   },
+  "21-stepping-back-support-and-warning-signs.md": {
+    "sha256": "abb504a0fa03fd66c726c0b3ffc0bbd3b240013db6b42c569cd124389cee5492",
+    "revised": "2026-12-22T00:00-05:00",
+    "added": "2026-12-21T23:58:47-05:00"
+  },
   "README.md": {
-    "sha256": "16c759be0a55471fcb7189bea4bf37b64b468656a98134307845efd959171fc6",
-    "revised": "2026-12-14T05:04-05:00",
+    "sha256": "f4e35ddcee0d0899fa2cc3e81e4e3166b7de98e3676dbd806d19195ca6723467",
+    "revised": "2026-12-21T23:58-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "benchmark/README.md": {

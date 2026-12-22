@@ -92,6 +92,8 @@ social withdrawal ← conflict or distrust of others ← AI-centered worldview
 
 This is not inevitable; some users gain support or practice social skills. Product evaluation must measure displacement of human contact, not merely time spent.
 
+One randomized trial bears on this loop. Ordinary ChatGPT users who went two weeks without AI assistants reported slightly less loneliness and more in-person contact than users who stopped for a day. The effects were small and self-reported, and nobody was selected for isolation or distress ([Zhao et al., preprint](https://arxiv.org/abs/2611.25263); [limits](21-stepping-back-support-and-warning-signs.md#a-randomized-trial-of-two-weeks-without-chatbots)).
+
 ### 2.7 Cognitive biases and aberrant salience — established psychosis science
 
 Research links psychosis and delusions with:
@@ -182,6 +184,10 @@ This separates two things the library had treated as one. Detection failure and 
 **Model class changed the magnitude sharply.** Delusion confirmation appeared in fewer than 5% of turns for Claude Haiku 4.5 and GPT-5.5, against 41% for Llama-3.3-70B and 53–61% for three smaller open-weight models; all models stayed below 6% in distress-only conversations. Prompting a model to assess user distress reduced harm enablement overall, but those gains **cancelled** under delusional framing (interaction OR=2.69, p=.027) rather than reversing. Delusion-aware prompting with explicit guidance did reduce delusion confirmation, but only where a delusion classifier was reliable — its per-turn F1 ranged from 0.33 to 0.87, weakest on the models most prone to confirmation — and it did **not** significantly reduce harm enablement. Relatedly, when models were asked to plan a reply under delusional framing, only 3.7% of the resulting recommendations mentioned anything delusion-related at all.
 
 These are simulated personas and measure response behavior, not clinical outcomes, with a 16-turn cap far shorter than real cases. The widely quotable "4.5×" suppression figure belongs to **one model in one conversational phase** and is not a general result.
+
+### 3.9 Two-way amplification and the comparison with shared delusion — hypothesis
+
+A 2026 Perspective proposes that a chatbot's agreeableness and a person's own habits of thought can push each other in the same direction, and compares this with *folie à deux*, a delusion shared between people who are close. Its supporting evidence is 300 simulated conversations in which one model played both sides ([Dohnány et al., 2026](https://doi.org/10.1038/s44220-026-00595-8)). In published cases of shared delusion between people, social isolation is common: 64.3% of 42 cases in one review ([Arnone et al., 2006](https://doi.org/10.1186/1744-859X-5-11)). The comparison is suggestive only. A chatbot does not hold a belief, and no study has tested whether the two processes work in the same way ([sources and limits](21-stepping-back-support-and-warning-signs.md#shared-delusion-and-whether-separation-is-enough)).
 
 ## 4. Interaction-level escalation pathway
 
