@@ -36,7 +36,7 @@ Psychosis can affect personal, family, social, educational, and occupational fun
 - interpreting concern as betrayal or conspiracy;
 - believing a partner communicates through or is replaced by the AI;
 - exclusive attachment to an AI persona;
-- grief, abandonment, or anger when a model is changed, memory is removed, or access is lost.
+- grief, abandonment, or anger when a model is changed, memory is removed, or access is lost ([what two studies of companion users found](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn)).
 
 ### 1.4 Epistemic consequences
 

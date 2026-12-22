@@ -36,6 +36,8 @@ Coordinated specialty care, or CSC, is a recovery-oriented, team-based model for
 
 The United States RAISE Early Treatment Program compared NAVIGATE, a manualized CSC program, with community care across 34 clinics and 404 participants. Over two years, NAVIGATE participants remained in treatment longer and showed greater improvements in quality of life, symptoms, and participation in work or school ([Kane et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4981493/)). Benefits were greater when the duration of untreated psychosis was shorter, supporting rapid connection to care.
 
+*Added 22 December 2026.* Shortening the wait is harder to show than treating people well once they arrive. A 2018 meta-analysis found no clear evidence that programs shorten untreated psychosis; a 2024 one found a small reduction (g = 0.168, 95% CI 0.055 to 0.283). In the 2024 review, early intervention improved eight of ten outcomes, while early detection improved functioning at entry only. Nearly half the studies were rated weak. [Oliver et al., 2018](https://doi.org/10.1093/schbul/sbx166) · [Salazar de Pablo et al., 2024](https://doi.org/10.1093/schbul/sbae017) · [How the two reviews differ](21-talking-with-someone-finding-help-and-ai-dialogue.md#shortening-the-time-before-care).
+
 A Cochrane review concluded that specialized early-intervention teams probably reduce disengagement, may modestly reduce hospitalization, may improve global functioning, and increase service satisfaction during treatment, while longer-term effects after specialized care ends are less certain ([Puntis et al., 2020](https://www.cochrane.org/evidence/CD013288_recent-onset-psychosis-best-treated-specialist-mental-health-team)).
 
 A later meta-analysis found that, at the end of early-intervention care, patients were less likely to be hospitalized, spent fewer days in hospital, were less likely to disengage, and had lower positive and negative symptom severity than patients receiving usual or modular care. Some benefits weakened after transition out of specialist care, which supports continuity rather than a short one-time referral ([Correll et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12805053/)).
@@ -204,6 +206,9 @@ The November case adds a further example of overlapping interventions. The clini
 | Psychoeducation | relapse/readmission and adherence benefits | Moderate, older heterogeneous trials | None direct |
 | Supported employment | improved employment during active support | Moderate | None direct |
 | Specialized substance-use treatment | important target, but no uniformly superior intervention | Mixed | None direct |
+| Early-detection programs | small or uncertain cut in time untreated; better functioning at entry | Weak to moderate; two reviews disagree on significance | None direct |
+| Crisis telephone lines | suicidal callers' own reports that the call helped | Weak; mostly high risk of bias; no findings on psychosis | None direct |
+| Generative AI support tools | small short-term drop in depression scores; anxiety inconclusive | Low to very low certainty; no psychosis trial found | None direct |
 | Restrict implicated chatbot | coincided with improvement in clinical cases | Very low; uncontrolled | Case reports only |
 | Automated grounding or usage friction | safer immediate interaction is plausible | Emerging model-level evidence | No clinical outcome trial |
 
@@ -211,7 +216,7 @@ The November case adds a further example of overlapping interventions. The clini
 
 ### Priority 1 — shorten time to human care
 
-Build pathways to local early-psychosis programs, existing clinicians, trusted supporters, crisis services, and emergency care. Measure completed connections, not merely displayed referrals.
+Build pathways to local early-psychosis programs, existing clinicians, trusted supporters, crisis services, and emergency care. Measure completed connections, not merely displayed referrals. The evidence is stronger for the quality of early care than for programs that find people sooner, so a connection counts only when it reaches a real service.
 
 ### Priority 2 — protect sleep
 

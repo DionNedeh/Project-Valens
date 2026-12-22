@@ -124,6 +124,9 @@ The severe outcomes require careful language: several are based on media investi
 - that an autonomous AI can safely “reverse” psychosis;
 - that grounding scripts alone end a psychotic episode;
 - that usage caps prevent psychosis;
+- that an evidence-based AI conversation helps someone with a delusion: it lowered conspiracy beliefs in general-population experiments, and the same method raised them when the instructions were reversed ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction));
+- that software can predict relapse well enough to improve anyone's outcome ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction));
+- that generative AI support tools help or are safe for people with psychosis: no such trial was found in a review of 20 ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#trials-of-generative-ai-support));
 - that language classifiers can reliably distinguish fantasy, spirituality, role-play, eccentric belief, mania, and psychosis across cultures;
 - that contacting a family member or clinician without user consent is safe, lawful, or clinically appropriate outside a narrowly defined emergency pathway;
 - that any specific model or vendor is uniformly safe.
