@@ -4,6 +4,8 @@
 
 This file separates **clinician-authored cases**, **aggregate clinical studies**, **structured media reviews**, and **individual media/legal reports**. A temporal sequence or a persuasive transcript does not by itself prove that AI caused an episode. The cases remain important because they identify repeatable failure modes and severe possible outcomes.
 
+One published article that reads like a case is left out on purpose. Palaniyappan and Krishnadas (2026) state that their patient "represents composite data compiled from multiple individuals", so it must not be counted here ([22 December 2026 screening note](21-talking-with-someone-finding-help-and-ai-dialogue.md#screened-and-not-added)).
+
 ## 1. Peer-reviewed clinical cases
 
 ### Case A — new-onset AI-associated psychosis after sleep loss

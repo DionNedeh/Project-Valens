@@ -58,6 +58,8 @@ Research requirement: measure whether prompts actually increase sleep and reduce
 
 NIST identifies anthropomorphism, over-reliance, and emotional entanglement as generative-AI risks ([NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1)). OpenAI/MIT research found heavier voluntary use and perceiving the chatbot as a friend were associated with worse psychosocial outcomes, although the study did not test psychosis ([OpenAI/MIT](https://openai.com/index/affective-use-study/)).
 
+Ending or changing a companion can itself cause distress. Negative posts in Replika communities rose from about 23 to 141 a day after the company removed a feature in February 2023. The posts were not clinical assessments, and the comparison cannot establish cause. A limit or withdrawal should be explained, and grief should be expected. [De Freitas et al., preprint](https://arxiv.org/abs/2412.14190) · [Study limits](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn).
+
 ### 2.4 Personal safety preferences / digital advance directive
 
 When well, a user could optionally specify:
@@ -146,6 +148,8 @@ In imminent danger:
 
 In the United States and territories, call or text **988** for crisis support; call emergency services for imminent danger. The system must localize resources elsewhere and must not falsely imply that 988 is an emergency-dispatch substitute in every situation.
 
+Nearly all suicidal callers interviewed about the Lifeline said the call helped, but high-quality evidence on crisis-line outcomes is lacking, and neither source in the library reports on callers with psychosis. 988 is crisis support, not treatment for psychosis. [What crisis lines are known to do](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-crisis-lines-are-known-to-do).
+
 ### 4.3 Clinical care
 
 NICE recommends prompt specialist assessment and early-intervention services for possible psychosis. Established care may include:
@@ -202,7 +206,7 @@ This is a hypothesis for individualized relapse planning, not a general clinical
 Recovery support may need to address:
 
 - shame without minimizing consequences;
-- grief over the AI relationship or worldview;
+- grief over the AI relationship or worldview, which is not in itself a sign of illness;
 - rebuilding trust with family and clinicians;
 - correcting financial, legal, employment, or reputational damage;
 - learning model mechanics without implying that literacy alone prevents illness;
@@ -215,9 +219,13 @@ NICE recommends family intervention for families in close contact with a person 
 - stay calm and focus on distress and safety;
 - avoid ridicule or aggressive debate;
 - not pretend to agree with a belief they do not share;
+- not try to reason the person out of a delusion or question them about the evidence for it;
+- use the person's own words, and accept that the experience is real to them without confirming it;
 - encourage sleep, food, reduced stimulation, and professional contact;
 - document specific changes and dangerous actions;
 - seek urgent help when risk is imminent.
+
+The advice on not arguing, not pretending to agree and the person's own words was endorsed by at least 80% of both a professional and a lived-experience panel in a 2021 consensus study. It records expert agreement, not measured outcomes, and the panels came from high-income Western countries. *The two lines on reasoning and on wording were added on 22 December 2026.* [Cottrill et al., 2021](https://doi.org/10.1186/s40359-021-00532-7) · [What the panels accepted and rejected](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say).
 
 Valens should not deputize family members as clinicians or expose private chats without a valid consent or emergency basis.
 

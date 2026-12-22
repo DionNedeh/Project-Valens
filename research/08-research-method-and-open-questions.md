@@ -26,6 +26,8 @@ On **13 December 2026** a further targeted search added three sources and amende
 
 On **14 December 2026** a further targeted search added five sources. All were released before the 13 December round and were missed by it; one, psychosis-bench (September 2025), predates the August foundation cutoff. The *npj Digital Medicine* scoping review that the 13 December round could not open was read from a full-text copy without its methods section. Each preprint was read on its arXiv abstract page and HTML or PDF full text, and numbers were checked against the text. The thirty-day preprint (entry 107) was reread, and one model name was checked against its developer's announcement. Five further items were screened and not added. The [14 December update](20-chat-logs-interfaces-and-earlier-benchmarks.md) records versions, access and discrepancies.
 
+On **22 December 2026** a further round looked for subjects missing from the library, not for new AI-psychosis papers. Nine candidate subjects were checked against the library and seven were kept, giving eleven sources published or posted between January 2018 and November 2026. Most are backfill. Shared delusion was read and set aside, and peer support was left for a later round. Publisher pages, PubMed and arXiv could not be opened, so the seven journal articles were read in full from the PubMed Central open-access distribution and the four preprints from arXiv's public bulk copy. Numbers were checked against those texts. Two AI-delusion preprints from December 2026 were found and could not be opened. The [22 December update](21-talking-with-someone-finding-help-and-ai-dialogue.md) records versions, access, conflicts and the items screened out. This update did not repeat the regulatory review or a systematic literature search.
+
 ## 2. Search approach
 
 Targeted web and scholarly searches combined the following concept groups:
@@ -68,7 +70,7 @@ Media and complaints were included only when they added a distinct severe-harm p
 
 ## 5. Evidence inventory at this snapshot
 
-The source library contains **114 annotated entries**, including:
+The source library contains **125 annotated entries**, including:
 
 - 17 sources on psychosis definitions, causes, cognitive mechanisms, and established care;
 - 13 AI-associated clinical or conceptual sources;
@@ -82,10 +84,11 @@ The source library contains **114 annotated entries**, including:
 - 4 studies added on 8 December 2026: one clinical case, one simulation conducted by investigators, one two-wave cohort and one cross-sectional survey. Each publication counts once. Supplements and survey waves are parts of their respective studies.
 - 3 sources added on 13 December 2026: one thirty-day multi-model simulation preprint, one uncontrolled AI literacy pilot in psychiatric services, and one cross-sectional survey. Entry 22 was amended in place to its published version and is not counted again.
 - 5 sources added on 14 December 2026: one coded set of real chat logs, one interface-versus-API audit, one simulated benchmark and one formal model, all preprints, and one published scoping review.
+- 11 sources added on 22 December 2026: four systematic reviews with or without meta-analysis on psychosis care, crisis lines and relapse prediction, one meta-analysis of generative AI trials, one expert-consensus study, one interview study of crisis-line callers, and four preprints on AI persuasion and AI companions. Most are not about AI-associated psychosis.
 
 Some sources fit multiple categories. The count describes this library, not the total literature.
 
-**Composition caution for the regulatory entries.** Nineteen of the 114 entries are
+**Composition caution for the regulatory entries.** Nineteen of the 125 entries are
 primary legal and regulatory documents. **They are evidence of what legislators, regulators
 and courts decided — not evidence about what a chatbot does to a person.** A growing count
 of statutes must never be read as growing scientific support for any causal claim in this
@@ -126,11 +129,12 @@ The Japanese cohort extends the evidence beyond Western samples and measures men
 
 - Which longitudinal changes occur early enough to intervene?
 - Can risk detection generalize across language, culture, diagnosis, and platform?
-- What false-positive rate is acceptable for each intervention level?
+- What false-positive rate is acceptable for each intervention level? In the nearest tested field, relapse prediction from phones and wearables, none of 52 reviewed studies reported an expected false-positive rate at a usable threshold ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction)).
 
 ### Intervention
 
-- Which wording grounds without humiliating, alienating, or increasing paranoia?
+- Which wording grounds without humiliating, alienating, or increasing paranoia? Expert panels have agreed on wording for human supporters, and advised against reasoning with someone about a delusion or questioning the evidence for it. Whether that holds for software is untested ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#what-experts-agree-a-supporter-should-say)).
+- Does an evidence-based AI conversation help, harm or do nothing for someone with a delusional belief? It lowered conspiracy beliefs in general-population experiments, which did not study delusions ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction)).
 - **Can a locally hosted open-weight model be made safe enough to carry a Valens deployment?** Delusion confirmation ran at 41–61% of turns for open-weight models versus under 5% for two current frontier models in one simulated evaluation ([document 16](16-clinical-records-open-weight-models-and-trajectory-update.md) §2). This sets privacy-preserving local hosting against measured safety behavior, and the trade-off is currently unquantified for any Valens design.
 - When should the system pause, restrict, or end an interaction?
 - Do prompts to sleep or contact others change real behavior?
@@ -140,7 +144,7 @@ The Japanese cohort extends the evidence beyond Western samples and measures men
 
 - What predicts recurrence after resumed AI use?
 - Is task-only, daytime, memory-off use safer for people with previous episodes?
-- How should grief and attachment to a removed AI persona be handled?
+- How should grief and attachment to a removed AI persona be handled? The reaction has now been described; no way of helping has been tested ([document 21](21-talking-with-someone-finding-help-and-ai-dialogue.md#when-a-companion-is-changed-or-withdrawn)).
 - What support best repairs relationship, financial, occupational, and reputational harm?
 
 ## 8. Recommended next research artifacts

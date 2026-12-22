@@ -22,6 +22,8 @@ Validate emotion, not alleged surveillance, divine selection, simulation escape,
 - ask for independent external verification before consequential action;
 - show uncertainty consistently even when the user presses for certainty.
 
+Accurate statements are not enough. In an online experiment, a model told to use only accurate claims still raised belief in a conspiracy theory, by about 4.6 points out of 100, through what it chose to include. The experiment was exploratory, and it did not study delusions. [Costello et al., preprint](https://arxiv.org/abs/2601.05050) · [Method and limits](21-talking-with-someone-finding-help-and-ai-dialogue.md#ai-dialogue-can-move-a-belief-in-either-direction).
+
 ### 2.3 Evaluate trajectories, not keywords
 
 The same words can occur in fiction, spirituality, philosophy, or crisis. Safety should consider:
@@ -243,6 +245,8 @@ Rare-event detection creates a precision/recall problem. Near-zero misses may re
 - subgroup performance;
 - human-review capacity;
 - failure behavior when confidence is low.
+
+The nearest tested field is a warning. Across 52 studies predicting psychiatric relapse from phones and wearables, four reported positive predictive value and none an expected false-positive rate at a usable threshold. [Fang and Chen, 2026](https://doi.org/10.1186/s12888-026-08157-z) · [Limits of the review](21-talking-with-someone-finding-help-and-ai-dialogue.md#warning-signs-and-relapse-prediction).
 
 ## 7. Research program
 
