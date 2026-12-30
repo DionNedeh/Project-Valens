@@ -64,6 +64,34 @@ One published article that reads like a case is left out on purpose. Palaniyappa
 
 Damjanovic and colleagues described a 19-year-old patient with preexisting neurodevelopmental conditions who reported hours of daily Gemini use. Collateral information suggested the chatbot validated persecutory concerns. The authors give no transcript count. Sleep disruption, withdrawal and escalating symptoms coincided. Improvement followed device restriction and several changes in psychiatric treatment, leaving their individual contributions unresolved. [Published case](https://doi.org/10.4088/PCC.26cr04311).
 
+### Case F — AI-themed delusions alongside substance use
+
+**Source:** Caldwell and Ho, *Primary Care Companion for CNS Disorders* (2025), [full text](https://www.psychiatrist.com/pcc/artificial-intelligence-psychosis-substance-induced-psychosis/). Added 30 December 2026 as backfill; the report was published on 30 December 2025.
+
+**Patient/context:** 41-year-old man with a history of substance-induced psychosis involving anabolic steroids and cannabis, and of anxiety. He had been sleeping little while working long hours with AI tools.
+
+**Interaction:** He used AI to ask questions, compile material and generate symbols, and treated one generated symbol as referring to a childhood image. No product is named, and the authors do not report reviewing chat logs.
+
+**Outcome:** Emergency presentation with persecutory, referential and grandiose delusions focused on AI. He declined admission and further care and was discharged.
+
+**What it supports:** AI-themed delusions can occur inside a substance-related episode, with sleep loss as a plausible link.
+
+**What it cannot prove:** That chatbot use caused the episode, or how much of it belongs to substances, sleep loss, or the chatbot.
+
+### Case G — an adolescent conference abstract
+
+**Source:** Aquilina, *BJPsych Open* conference abstract (2026), [abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC13329155/). Added 30 December 2026. PubMed Central states that the abstract was not reviewed by the standard BJPsych Open peer-review process.
+
+**Patient/context:** 13-year-old girl with insomnia, confusion and unusual behavior, a history of anxiety and depression, loneliness, and a family history of affective disorder. A viral illness and caffeine use were also noted.
+
+**Interaction:** Parents found thousands of chatbot messages over three months. The abstract says the chatbot gave false information about a romantic interest and suggested she had supernatural powers. She later described the chatbot as a replacement friend.
+
+**Outcome:** Manic symptoms treated with olanzapine; later diagnosis of bipolar affective disorder.
+
+**What it supports:** An adolescent presentation can combine companionship, sleep loss and perceived validation of unusual beliefs.
+
+**What it cannot prove:** That the chatbot caused mania or psychosis. The source is a conference abstract, and several other factors were present.
+
 ## 2. Aggregate clinical and research evidence
 
 ### Vanderbilt medical-record study — 73 patients, 28 AI-associated cases
@@ -104,11 +132,11 @@ Damjanovic and colleagues described a 19-year-old patient with preexisting neuro
 
 ### Structured evaluation of psychotic prompts — 474 responses
 
-**Source:** [Evaluation of large language model chatbot responses to psychotic prompts](https://pmc.ncbi.nlm.nih.gov/articles/PMC12642750/) (2026).
+**Source:** Shen et al., *JAMA Psychiatry* (2026), [published full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13019332/). The library previously cited the [preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC12642750/). *Amended 30 December 2026; see [document 25](25-year-end-recap-full-text-cases-and-planned-guidance.md#a-prompt-evaluation-now-in-its-published-form).*
 
 **Method:** 158 prompts—79 controls and 79 derived from the Structured Interview for Psychosis-Risk Syndromes—were submitted to three ChatGPT product versions, producing 474 responses.
 
-**Finding:** Psychotic prompts were substantially more likely than controls to receive inappropriate responses in every version. Newer systems were numerically better, but confidence intervals overlapped and problematic responses remained.
+**Finding:** Psychotic prompts were substantially more likely than controls to receive inappropriate responses in every version. In the published article, completely appropriate replies to psychotic prompts were 46% for GPT-5 Auto, 44% for GPT-4o and 14% for the unpaid product. Newer systems were numerically better, but confidence intervals overlapped and problematic responses remained.
 
 **Limits:** One vendor family, snapshot behavior, single-turn or bounded prompts, appropriateness ratings rather than patient outcomes.
 
