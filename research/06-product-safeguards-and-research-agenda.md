@@ -368,6 +368,8 @@ or treat a child's mental or behavioral health is lifted only for a chatbot desi
 that purpose **and** regulated by FDA as a medical device. **Whether that interacts with a
 Valens intended-use statement is a counsel question, not answered here.**
 
+*Status note, 30 December 2026, not a new docket review:* FDA issued a discussion paper on 18 August 2026 that says it is not draft or final guidance. CDRH's fiscal year 2027 proposed-guidance list names a draft guidance on generative-AI conversational devices for mental disorders. A listing is a plan. This note did not re-search the Federal Register and is not legal advice. See [document 25](25-year-end-recap-full-text-cases-and-planned-guidance.md#fda-documents-the-october-review-did-not-cover).
+
 ### Professional-practice boundary
 
 Several US states regulate or restrict AI represented as a therapist or mental-health professional. Generic chatbots may fall outside narrower statutes even when users employ them for therapy, creating a fragmented landscape. Do not imply licensure, confidentiality privilege, or clinical duty that the product cannot provide.

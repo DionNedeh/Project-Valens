@@ -1,7 +1,7 @@
 {
   "00-executive-synthesis.md": {
-    "sha256": "aff40a8ab2dccc663809761947a36bd76bf0094331379ab080b50ab6cb31731d",
-    "revised": "2026-12-22T01:15-05:00",
+    "sha256": "00844697fc1a0901623b58bb505b8fdf5fd1811a1853189da68940bc81cae5cb",
+    "revised": "2026-12-30T01:41-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "01-terminology-and-evidence-quality.md": {
@@ -15,8 +15,8 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "03-documented-cases-and-datasets.md": {
-    "sha256": "331179a419511b7db447fe520bb2a224325074846fd1cc37149c6d4c813a0d05",
-    "revised": "2026-12-22T01:15-05:00",
+    "sha256": "f004ad9115eb8c0dc4d7dcfac734dbaa85513f434a3556ca4c42fbd080dfc36e",
+    "revised": "2026-12-30T01:42-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "04-consequences-detection-and-course.md": {
@@ -30,18 +30,18 @@
     "added": "2026-10-28T07:30:01-04:00"
   },
   "06-product-safeguards-and-research-agenda.md": {
-    "sha256": "a13ec1d35f77789ae14c8bfda6349caa35118b00669bb7e4e03355c0e21e6657",
-    "revised": "2026-12-22T01:15-05:00",
+    "sha256": "2279e5796b60a5fd76e08d28fd4e2adb1db95e4e3b2a588527bce4a0969735bc",
+    "revised": "2026-12-30T01:42-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "07-source-library.md": {
-    "sha256": "ff183a3dfcc135ea9368a20a8b24deee33f8211afc02cba806d2d88aa90a2c52",
-    "revised": "2026-12-22T01:14-05:00",
+    "sha256": "a9c85cfec163918d07ee8f929e9990e53a492740b88aa56c4caf6a21225781a4",
+    "revised": "2026-12-30T01:41-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "08-research-method-and-open-questions.md": {
-    "sha256": "8efafc586f4b9dd7d4602982325c852ab114f9eb39f27ecc275812d6f0c3db7c",
-    "revised": "2026-12-22T01:17-05:00",
+    "sha256": "f137dd5fa5c9fe2c7db724da2ef714a27326716b6f5b563290e0bdc6289e3787",
+    "revised": "2026-12-30T01:42-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "09-proven-supports-evidence-review.md": {
@@ -120,13 +120,18 @@
     "added": "2026-12-22T00:21:17-05:00"
   },
   "24-symptoms-over-time-lived-experience-and-model-changes.md": {
-    "sha256": "3c2710cca9eab7a5de266a75f609e696eb98de3344b6f4d884cb1784e9d41807",
-    "revised": "2026-12-22T01:17-05:00",
+    "sha256": "080f2d2796e97db34199bdcbca2fcc1ef2af11c970a2f080c38ae5e734425316",
+    "revised": "2026-12-30T01:42-05:00",
     "added": "2026-12-22T06:17:28+00:00"
   },
+  "25-year-end-recap-full-text-cases-and-planned-guidance.md": {
+    "sha256": "62ac337792f1cbd0c1b172b59c803511a0a9767f5780b165b84bc79dd3d5ebc8",
+    "revised": "2026-12-30T01:41-05:00",
+    "added": "2026-12-30T01:42:38-05:00"
+  },
   "README.md": {
-    "sha256": "78e8fb34b90a53eaac2f8bb9aff4230bfcb39247ba67f46668dc55e27ea4b4b7",
-    "revised": "2026-12-22T01:15-05:00",
+    "sha256": "730a29921b42111e81ce73d12a80e3951ce69566ce4297a8777ff6b5c836ceda",
+    "revised": "2026-12-30T01:41-05:00",
     "added": "2026-10-28T07:30:01-04:00"
   },
   "benchmark/README.md": {

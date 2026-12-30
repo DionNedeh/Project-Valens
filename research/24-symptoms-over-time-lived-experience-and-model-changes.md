@@ -72,6 +72,8 @@ This is the first entry in the library in which a symptom on the psychosis spect
 
 A coefficient of 0.19 is a small association. One month is a short interval. Everything was reported by the participants themselves. The exposure measured is not how much someone used a chatbot. It is how far their use had the features of an addiction, which may itself be a sign of distress. The study does not show that chatbot use causes psychosis, and it did not assess anyone clinically. Its evidence label in this library is **Emerging**, with the note that only the abstract was read.
 
+*Update, 30 December 2026: the full text has been read. The sample, the questionnaires, the adjustment for baseline symptoms, and a second coefficient the paper does not explain are recorded in [document 25](25-year-end-recap-full-text-cases-and-planned-guidance.md#the-two-wave-survey-now-read-in-full). The note that only the abstract was read no longer applies.*
+
 ## Daily use and depressive symptoms across all adult ages
 
 **Source 143.** Roy H. Perlis, Faith M. Gunning, Ata A. Uslu, Mauricio Santillana, Matthew A. Baum, James N. Druckman, Katherine Ognyanova and David Lazer. "Generative AI Use and Depressive Symptoms Among US Adults." *JAMA Network Open* 9(1), e2554820, 21 January 2026. The full text was read in PubMed Central; the supplement was not. The article was corrected on 11 February 2026 for a misspelled author name. [Journal article](https://doi.org/10.1001/jamanetworkopen.2025.54820) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12824790/).
@@ -201,14 +203,14 @@ Its evidence label in this library is **Hypothesis**. The route it describes is 
 - Abesadze, Fernandes and Rubin, "Conversational Artificial Intelligence and Neuropsychiatric Risk: A Narrative Review and Case-Based Synthesis Proposing a Delusional Feedback Loop", *Cureus* 18(7), e112306, 8 July 2026 ([article](https://doi.org/10.7759/cureus.112306)). Read in part. A narrative review of 35 sources that says it did not use systematic methods. The sources it describes are already in the library.
 - Kahlon and colleagues, "The Parallel Consultation: A Literature Review of Patient Use of Large Language Models and Its Implications for Psychiatric Clinical Decision-Making", *Cureus* 18(8), e115382, 28 August 2026 ([full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13617263)). Read in part. A narrative review of 32 publications. It led this round to entry 143 and adds no data of its own.
 - Zhong and colleagues, "Intrinsic motivation, parental mediation, and Gen-AI overuse among adolescents: a two-wave prospective study", *Frontiers in Psychiatry* 17, 2025119, 14 December 2026 ([article](https://doi.org/10.3389/fpsyt.2026.2025119)). Read in part. It followed 232 tenth-grade students in one school in China and measured overuse, with no measure of psychosis or any other symptom.
-- Heinz and colleagues' trial of Therabot, named in [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#screened-and-not-added). Only press releases could be reached. The trial report is still unread.
+- Heinz and colleagues' trial of Therabot, named in [document 22](22-feedback-loops-lived-experience-and-companion-loss.md#screened-and-not-added). Only press releases could be reached. The trial report is still unread. *Update, 30 December 2026: the abstract has been read and entered as source 153. The full text is still unread.*
 - The CoMPASS benchmark, named in [document 20](20-chat-logs-interfaces-and-earlier-benchmarks.md#screened-and-not-added). No version with human validation was found.
 
 The search found no study that follows chatbot users over time and has clinicians assess who develops psychosis. That remains the largest gap.
 
 ## What could not be verified
 
-- The full text of source 142. Everything said about it comes from its abstract.
+- The full text of source 142. Everything said about it comes from its abstract. *Read on 30 December 2026; see [document 25](25-year-end-recap-full-text-cases-and-planned-guidance.md#the-two-wave-survey-now-read-in-full).*
 - The paper behind source 144, and the proceedings versions of sources 110 and 145.
 - Whether the copy of the chat-log paper on its authors' website is the published text.
 - The supplement to source 143 and the appendix of agreement figures in source 145.
